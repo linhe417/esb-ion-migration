@@ -1,0 +1,102 @@
+{
+ "UMA-final": 1180,
+ "UMA-dev": 1999,
+ "UMA-disc": 822,
+ "LiTraj": 1681,
+ "Lit": 424,
+ "checks": {
+  "LiTraj vs round 20 ESB": 0.9999999968421734,
+  "Lit vs round 22 ESB": 0.9999992915657,
+  "UMA-final vs round 15 C2": 0.9971942729595297
+ }
+}
+      set                                variant   rho  lo95  hi95    AUC    n
+UMA-final               Full ESB, optimised path 0.754 0.680 0.802 81.490 1180
+UMA-final                Full ESB, straight path 0.762 0.692 0.809 83.621 1180
+UMA-final     Electrostatic only, optimised path 0.612 0.516 0.695 72.719 1180
+UMA-final      Electrostatic only, straight path 0.653 0.560 0.726 74.497 1180
+UMA-final            Steric only, optimised path 0.737 0.665 0.785 81.363 1180
+UMA-final             Steric only, straight path 0.734 0.661 0.785 81.993 1180
+UMA-final                       baseline: Δd_lin 0.564 0.461 0.663 73.199 1180
+UMA-final baseline: Δd screening (authors' code) 0.325 0.227 0.420 59.645  842
+ UMA-disc               Full ESB, optimised path 0.719 0.652 0.774 80.423  822
+ UMA-disc                Full ESB, straight path 0.692 0.613 0.758 79.458  822
+ UMA-disc     Electrostatic only, optimised path 0.656 0.553 0.730 74.127  822
+ UMA-disc      Electrostatic only, straight path 0.638 0.538 0.715 73.385  822
+ UMA-disc            Steric only, optimised path 0.682 0.614 0.744 79.175  822
+ UMA-disc             Steric only, straight path 0.643 0.561 0.714 77.755  822
+ UMA-disc       baseline: Δd at NEB TS (authors) 0.639 0.562 0.703 79.188  822
+   LiTraj               Full ESB, optimised path 0.617 0.573 0.657 76.486 1681
+   LiTraj                Full ESB, straight path 0.559 0.511 0.601 74.526 1681
+   LiTraj     Electrostatic only, optimised path 0.657 0.614 0.699 78.413 1681
+   LiTraj      Electrostatic only, straight path 0.578 0.532 0.620 76.105 1681
+   LiTraj            Steric only, optimised path 0.589 0.543 0.630 75.343 1681
+   LiTraj             Steric only, straight path 0.543 0.492 0.586 73.699 1681
+   LiTraj             baseline: Δd at DFT-NEB TS 0.498 0.442 0.551 70.301 1681
+   LiTraj             baseline: BVSE-NEB barrier 0.665 0.620 0.706 79.499 1681
+      Lit               Full ESB, optimised path 0.419 0.310 0.509 70.993  424
+      Lit                Full ESB, straight path 0.344 0.223 0.447 68.200  424
+      Lit     Electrostatic only, optimised path 0.430 0.322 0.510 73.388  424
+      Lit      Electrostatic only, straight path 0.413 0.290 0.512 68.718  424
+      Lit            Steric only, optimised path 0.353 0.231 0.449 65.879  424
+      Lit             Steric only, straight path 0.307 0.180 0.415 64.787  424
+      Lit baseline: Δd screening (authors' code) 0.185 0.051 0.309 63.094  411
+      Lit                       baseline: Δd_lin 0.273 0.154 0.364 65.863  424
+      set     by                           level    n  full ESB  electrostatic only  steric only  full ESB, straight path                     baseline  baseline rho  ESB − baseline   lo95  hi95
+UMA-final    ion                               K  291     0.732               0.494        0.732                    0.760                       Δd_lin         0.557           0.175  0.034 0.281
+UMA-final    ion                              Li  472     0.738               0.653        0.704                    0.776                       Δd_lin         0.629           0.109 -0.009 0.203
+UMA-final    ion                              Mg  131     0.780               0.645        0.789                    0.745                       Δd_lin         0.591           0.190  0.035 0.318
+UMA-final    ion                              Na  286     0.791               0.650        0.772                    0.746                       Δd_lin         0.454           0.336 -0.031 0.582
+UMA-final   chem                          halide   92     0.548               0.168        0.584                    0.668                       Δd_lin         0.643          -0.094 -0.743 0.309
+UMA-final   chem                       mixed O/S   58     0.653               0.140        0.669                    0.742                       Δd_lin         0.678          -0.025 -0.208 0.213
+UMA-final   chem                           oxide  920     0.779               0.713        0.765                    0.772                       Δd_lin         0.540           0.240  0.119 0.362
+UMA-final   chem                         sulfide  110     0.653               0.517        0.655                    0.715                       Δd_lin         0.613           0.041 -0.143 0.234
+UMA-final hopbin                   3 ≤ hop < 4 Å  487     0.483               0.430        0.472                    0.503                       Δd_lin         0.357           0.126 -0.073 0.346
+UMA-final hopbin                       hop < 3 Å  221     0.602               0.430        0.594                    0.614                       Δd_lin         0.173           0.429  0.151 0.648
+UMA-final hopbin                       hop ≥ 4 Å  472     0.735               0.557        0.695                    0.708                       Δd_lin         0.537           0.199  0.063 0.337
+UMA-final    sym asymmetric (|ΔE_end| ≥ 0.05 eV)  771     0.744               0.601        0.743                    0.751                       Δd_lin         0.573           0.171  0.041 0.285
+UMA-final    sym  symmetric (|ΔE_end| < 0.05 eV)  409     0.720               0.600        0.677                    0.735                       Δd_lin         0.497           0.222  0.085 0.354
+ UMA-disc    ion                               K  256     0.835               0.610        0.828                    0.823       Δd at NEB TS (authors)         0.644           0.191  0.067 0.341
+ UMA-disc    ion                              Li  326     0.744               0.730        0.673                    0.761       Δd at NEB TS (authors)         0.703           0.041 -0.019 0.125
+ UMA-disc    ion                              Mg   78     0.499               0.561        0.497                    0.410       Δd at NEB TS (authors)         0.426           0.073 -0.115 0.244
+ UMA-disc    ion                              Na  162     0.590               0.625        0.558                    0.483       Δd at NEB TS (authors)         0.606          -0.015 -0.189 0.195
+ UMA-disc   chem                          halide   93     0.715               0.579        0.700                    0.673       Δd at NEB TS (authors)         0.684           0.031 -0.214 0.180
+ UMA-disc   chem                       mixed O/S   52     0.776               0.021        0.871                    0.740       Δd at NEB TS (authors)         0.826          -0.050 -0.171 0.008
+ UMA-disc   chem                           oxide  489     0.733               0.706        0.716                    0.695       Δd at NEB TS (authors)         0.657           0.076 -0.017 0.195
+ UMA-disc   chem                         sulfide  188     0.743               0.660        0.734                    0.725       Δd at NEB TS (authors)         0.733           0.010 -0.094 0.135
+ UMA-disc hopbin                   3 ≤ hop < 4 Å  254     0.369               0.497        0.317                    0.420       Δd at NEB TS (authors)         0.450          -0.080 -0.282 0.138
+ UMA-disc hopbin                       hop < 3 Å  113     0.299               0.401        0.271                    0.329       Δd at NEB TS (authors)         0.471          -0.172 -0.458 0.077
+ UMA-disc hopbin                       hop ≥ 4 Å  455     0.747               0.650        0.680                    0.694       Δd at NEB TS (authors)         0.598           0.150  0.060 0.227
+ UMA-disc    sym asymmetric (|ΔE_end| ≥ 0.05 eV)  220     0.747               0.525        0.711                    0.752       Δd at NEB TS (authors)         0.637           0.110 -0.006 0.218
+ UMA-disc    sym  symmetric (|ΔE_end| < 0.05 eV)  602     0.730               0.703        0.690                    0.692       Δd at NEB TS (authors)         0.650           0.080  0.010 0.157
+   LiTraj   chem                          halide   77     0.559               0.568        0.552                    0.250             Δd at DFT-NEB TS         0.275           0.283  0.027 0.581
+   LiTraj   chem                         nitride   54     0.704               0.719        0.680                    0.733             Δd at DFT-NEB TS         0.682           0.022 -0.142 0.176
+   LiTraj   chem                           oxide 1443     0.625               0.657        0.597                    0.583             Δd at DFT-NEB TS         0.508           0.117  0.070 0.165
+   LiTraj   chem                         sulfide   83     0.179               0.050        0.188                    0.120             Δd at DFT-NEB TS         0.137           0.042 -0.202 0.207
+   LiTraj hopbin                   3 ≤ hop < 4 Å  683     0.333               0.455        0.269                    0.133             Δd at DFT-NEB TS         0.190           0.143  0.040 0.248
+   LiTraj hopbin                       hop < 3 Å  493     0.289               0.355        0.265                    0.159             Δd at DFT-NEB TS         0.264           0.026 -0.108 0.155
+   LiTraj hopbin                       hop ≥ 4 Å  505     0.812               0.795        0.771                    0.686             Δd at DFT-NEB TS         0.711           0.101  0.048 0.155
+   LiTraj  tsloc                 TS at end image  215     0.423               0.474        0.386                    0.212             Δd at DFT-NEB TS         0.013           0.411  0.140 0.652
+   LiTraj  tsloc            TS at interior image 1466     0.642               0.680        0.614                    0.601             Δd at DFT-NEB TS         0.551           0.091  0.042 0.131
+      Lit    ion                               K   36     0.278               0.106        0.275                    0.071 Δd screening (authors' code)         0.356          -0.078 -0.318 0.159
+      Lit    ion                              Li  173     0.372               0.569        0.292                    0.259 Δd screening (authors' code)         0.140           0.232  0.071 0.385
+      Lit    ion                              Mg  107     0.622               0.432        0.492                    0.659 Δd screening (authors' code)         0.067           0.555  0.335 0.806
+      Lit    ion                              Na  108     0.342               0.315        0.340                    0.258 Δd screening (authors' code)         0.311           0.031 -0.161 0.244
+      Lit   chem                           oxide  315     0.409               0.381        0.370                    0.275 Δd screening (authors' code)         0.248           0.161  0.051 0.274
+      Lit   chem                         sulfide   87     0.130               0.079       -0.135                    0.169 Δd screening (authors' code)        -0.292           0.422  0.112 0.857
+      Lit hopbin                   3 ≤ hop < 4 Å  201     0.313               0.356        0.253                    0.208 Δd screening (authors' code)         0.042           0.271  0.121 0.423
+      Lit hopbin                       hop < 3 Å   64     0.540               0.543        0.429                    0.224 Δd screening (authors' code)         0.149           0.391 -0.005 0.691
+      Lit hopbin                       hop ≥ 4 Å  159     0.316               0.394        0.168                    0.333 Δd screening (authors' code)         0.247           0.069 -0.096 0.253
+      Lit     xc                             GGA  377     0.456               0.463        0.386                    0.371 Δd screening (authors' code)         0.218           0.238  0.128 0.345
+      Lit     xc              GGA+U / SCAN / LDA   47     0.192               0.244        0.154                    0.139 Δd screening (authors' code)        -0.060           0.253 -0.253 0.514
+      Lit     tm       no redox transition metal  151     0.366               0.551        0.315                    0.344 Δd screening (authors' code)         0.187           0.179 -0.095 0.375
+      Lit     tm          redox transition metal  273     0.369               0.336        0.327                    0.271 Δd screening (authors' code)         0.208           0.161  0.040 0.281
+      set  v1.0  in-sample best          in-sample best params  fair estimate                                                                                           fair estimate params  v1.0 on the same folds
+UMA-final 0.754           0.767 ρ=1.5 Å, λ=0.03, straight path          0.747                                                              tuned on UMA dev: ρ=1.0 Å, λ=0.01, optimised path                     NaN
+   LiTraj 0.617           0.657   ρ=1.5 Å, λ=0, optimised path          0.641 5-fold CV; chosen: ρ=1.0 Å, λ=0, optimised path; ρ=1.5 Å, λ=0, optimised path; ρ=1.5 Å, λ=0.01, optimised path                   0.615
+      Lit 0.419           0.486   ρ=1.0 Å, λ=0, optimised path          0.394                                                                5-fold CV; chosen: ρ=1.0 Å, λ=0, optimised path                   0.359
+     tuned on                          params  UMA-final  LiTraj   Lit
+          UMA ρ=1.0 Å, λ=0.01, optimised path      0.747   0.605 0.382
+       LiTraj    ρ=1.5 Å, λ=0, optimised path      0.612   0.657 0.430
+          Lit    ρ=1.0 Å, λ=0, optimised path      0.627   0.655 0.486
+v1.0 (frozen)  ρ=1.5 Å, λ=0.1, optimised path      0.754   0.617 0.419

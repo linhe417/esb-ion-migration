@@ -1,0 +1,4 @@
+uma ok 3179 errors 0 []
+litraj ok 1681 errors 0 []
+lit ok 424 errors 0 []
+EXIT 0

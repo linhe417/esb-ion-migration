@@ -1,0 +1,42 @@
+{
+ "n_formulas": 118,
+ "n_fast (\u03c3\u22651e-4)": 11,
+ "base rate": 0.09322033898305085,
+ "n_selected": 10,
+ "true positives": 3,
+ "precision": 0.3,
+ "recall": 0.2727272727272727,
+ "precision of BVSE-only top-k (same k)": 0.2,
+ "AUC -ESB_3D (percolating only)": 0.6445454545454545,
+ "AUC -BVSE": 0.7327952421410365,
+ "Spearman -ESB_3D vs logsig": 0.26553265866971215,
+ "Spearman -BVSE vs logsig": 0.4321063868167033,
+ "n non-percolating ESB": 7
+}
+
+fast conductors (σ ≥ 1e-4) and whether the screen selected them:
+         red  logsig    chem  ESB_3D  BVSE_E3D  selected  spg_matched
+      Li3ClO  -2.336   oxide   0.009     0.498      True         True
+    Li7P3S11  -2.495 sulfide   0.040     0.459     False         True
+Li10Si(PS6)2  -2.638 sulfide  -0.003     0.654     False        False
+    Li3InCl6  -2.690  halide   0.091     0.459     False        False
+     Li3YBr6  -2.717  halide   0.154     0.410     False        False
+    Li6PS5Cl  -2.886 sulfide   0.010     0.293      True         True
+    Li6PS5Br  -2.939 sulfide   0.120     0.371     False         True
+   LiLaTi2O6  -3.000   oxide   0.447     5.098     False        False
+        Li3N  -3.240 nitride  -0.022     0.479      True         True
+    Li3InBr6  -3.398  halide   0.139     0.547     False        False
+    Li3ErCl6  -3.481  halide   0.081     0.713     False        False
+
+selected by the screen:
+     red  logsig    chem  ESB_3D  BVSE_E3D  fast
+  Li3ClO  -2.336   oxide   0.009     0.498  True
+Li6PS5Cl  -2.886 sulfide   0.010     0.293  True
+    Li3N  -3.240 nitride  -0.022     0.479  True
+  Li7PS6  -4.876 sulfide  -0.029     0.303 False
+  Li9S3N  -6.081 sulfide  -0.056     0.420 False
+     LiI  -7.000  halide   0.066     0.400 False
+ Li7SbO6  -7.174   oxide   0.021     0.571 False
+ Li6ZnO4  -9.117   oxide  -0.056     0.352 False
+ Li5AlO4  -9.301   oxide  -0.024     0.493 False
+  Li2SO4 -13.854   mixed   0.010     0.400 False

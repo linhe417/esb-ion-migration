@@ -1,0 +1,77 @@
+{
+  "external_paths_total": 1681,
+  "external_materials_total": 867,
+  "complete_case_paths": 1660,
+  "complete_case_materials": 856,
+  "C2_missing_paths": 21,
+  "official_material_overlap": {
+    "test__train": 0,
+    "test__val": 0,
+    "train__val": 0
+  },
+  "primary_verdict": "mixed_or_inconclusive",
+  "decision_rule_passed": false,
+  "test_C2_vs_delta_d_grid": {
+    "split": "test",
+    "comparator": "delta_d_grid",
+    "rho_C2_minus_comparator": 0.01203753319282197,
+    "rho_lo95": -0.06730538873138606,
+    "rho_hi95": 0.09263118160221168,
+    "AP_C2_minus_comparator": -2.896481006476648,
+    "AP_lo95": -8.384881905615638,
+    "AP_hi95": 3.3186407700702527
+  },
+  "all_C2_vs_delta_d_grid": {
+    "split": "all",
+    "comparator": "delta_d_grid",
+    "rho_C2_minus_comparator": 0.09590188461724569,
+    "rho_lo95": 0.051238530758732574,
+    "rho_hi95": 0.1405087989749367,
+    "AP_C2_minus_comparator": 3.1638812803596608,
+    "AP_lo95": 0.08324180782021956,
+    "AP_hi95": 6.039382274779398
+  },
+  "within_material_groups_ge5": 67,
+  "within_material_median_spearman": {
+    "C2": 0.7,
+    "delta_d_grid": 0.49999999999999994,
+    "delta_d_linear": 0.42857142857142866
+  },
+  "chemical_system_groups_ge20": 0,
+  "chemical_system_macro": {},
+  "hash_split_materials": {
+    "test": 155,
+    "train": 584,
+    "val": 117
+  },
+  "calibration_test_bootstrap": [
+    {
+      "scheme": "official_material_split",
+      "comparator": "delta_d_grid",
+      "test_MAE_C2_minus_comparator_eV": -0.018505761921804365,
+      "lo95": -0.0715291204172649,
+      "hi95": 0.029675472757415944
+    },
+    {
+      "scheme": "official_material_split",
+      "comparator": "delta_d_linear",
+      "test_MAE_C2_minus_comparator_eV": -0.07713185411274676,
+      "lo95": -0.14622463293322205,
+      "hi95": -0.01033307599078155
+    },
+    {
+      "scheme": "sha256_70_15_15_material_split",
+      "comparator": "delta_d_grid",
+      "test_MAE_C2_minus_comparator_eV": -0.06785542096158259,
+      "lo95": -0.12805841788054026,
+      "hi95": -0.018495712821015503
+    },
+    {
+      "scheme": "sha256_70_15_15_material_split",
+      "comparator": "delta_d_linear",
+      "test_MAE_C2_minus_comparator_eV": -0.10330065411598566,
+      "lo95": -0.15481633404691275,
+      "hi95": -0.049052164638679445
+    }
+  ]
+}

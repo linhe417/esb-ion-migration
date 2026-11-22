@@ -1,0 +1,58 @@
+{
+ "paths": 3179,
+ "split": {
+  "dev|K": 517,
+  "dev|Li": 726,
+  "dev|Mg": 420,
+  "dev|Na": 336,
+  "final|K": 291,
+  "final|Li": 472,
+  "final|Mg": 131,
+  "final|Na": 286
+ },
+ "final_dd_free_missing": 338,
+ "frozen": "C2_r1.5_deq_l0.1",
+ "dev_rho_frozen": {
+  "K": 0.8501361363805698,
+  "Li": 0.7725510945147097,
+  "Mg": 0.6616197208762925,
+  "Na": 0.739234682292863
+ },
+ "dev_top5": [
+  [
+   "C2_r1.5_deq_l0.1",
+   0.7558854085161089
+  ],
+  [
+   "C2_r1.5_deq_l0.3",
+   0.7547676039107442
+  ],
+  [
+   "C2_r1.5_deq_l1",
+   0.7506906963729199
+  ],
+  [
+   "C2_r2_deq_l1",
+   0.7501461432067136
+  ],
+  [
+   "C2_r2_deq_l3",
+   0.7494039275077353
+  ]
+ ],
+ "loio_choice": {
+  "Li": "C2_r1.5_deq_l1",
+  "Na": "C2_r1.5_deq_l0.3",
+  "K": "C2_r1.5_deq_l0.1",
+  "Mg": "C2_r2_deq_l0.1"
+ },
+ "PASS_clearly_stronger(>=3 ions)": {
+  "ions_ok": 4,
+  "pass": true
+ }
+}
+ion  paths  structures  low_frac  rho_C2  rho_dd_free  rho_Ec_lin  rho_dd_lin  rho_diff_lo95  rho_diff_hi95  AUC_C2  AUC_dd_free  AUC_Ec_lin  AUC_dd_lin  rho_C2_loio  AUC_C2_loio  AUC_gain_vs_dd_free  clearly_stronger
+ Li    412          39     0.211   0.742        0.300       0.739       0.620          0.312          0.564  74.782       59.216      76.327      68.346        0.709       73.621               15.566              True
+ Na    156          16     0.301   0.684        0.384       0.562       0.367          0.121          0.418  69.553       57.267      63.471      62.107        0.671       69.666               12.285              True
+  K    166          22     0.223   0.697        0.366       0.578       0.533          0.187          0.454  74.813       62.906      64.454      69.709        0.697       74.813               11.907              True
+ Mg    108          10     0.407   0.700        0.271       0.529       0.532          0.092          0.695  80.487       59.702      69.120      74.119        0.682       76.858               20.785              True

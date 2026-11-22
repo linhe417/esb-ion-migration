@@ -1,0 +1,116 @@
+{
+ "runs": 1800,
+ "errors": [],
+ "n_errors": 0,
+ "seconds_median": 4.153258562088013,
+ "seconds_p95": 23.294730663299553,
+ "neb_nonpercolating_runs_capped": 198,
+ "structures": 176,
+ "groups": 134,
+ "R1_partial_STR0.10_Emed_given_dd3": {
+  "rho": -0.10418882993482358,
+  "lo95": -0.263775197289245,
+  "hi95": 0.05998763101974826,
+  "pass": false
+ },
+ "R1_descriptive": {
+  "0.05": {
+   "rho_STR_dd3_0": -0.12845072371679536,
+   "rho_STR_Emed": -0.058474659018940854,
+   "partial_STR_Emed_given_dd3": -0.04414072549741698,
+   "partial_STR_Emin_given_dd3_logn": 0.013145663456444242,
+   "between_SD": 0.03080806180387635,
+   "mean_replicate_SD": 0.012307183686508617,
+   "nonperc_runs": 60
+  },
+  "0.10": {
+   "rho_STR_dd3_0": -0.19948521075239511,
+   "rho_STR_Emed": -0.12468998789878309,
+   "partial_STR_Emed_given_dd3": -0.10418882993482358,
+   "partial_STR_Emin_given_dd3_logn": -0.0349650866182166,
+   "between_SD": 0.0394532437919325,
+   "mean_replicate_SD": 0.017026958998869815,
+   "nonperc_runs": 60,
+   "partial_Emin_CI": [
+    -0.18395616431017142,
+    0.1171933773278037
+   ]
+  },
+  "0.20": {
+   "rho_STR_dd3_0": -0.28897692679490644,
+   "rho_STR_Emed": -0.2202240061121246,
+   "partial_STR_Emed_given_dd3": -0.1961327391612986,
+   "partial_STR_Emin_given_dd3_logn": -0.05525440557060058,
+   "between_SD": 0.07349393653531788,
+   "mean_replicate_SD": 0.02954624150319537,
+   "nonperc_runs": 58
+  }
+ },
+ "check_rho_dd3_0_vs_S3": 0.9017815800498314,
+ "check_rho_dd3_0_vs_Emed": 0.11676898553827775,
+ "R2_rho_STR0.10_channel_expansion": {
+  "rho": -0.08015113363784955,
+  "lo95": -0.23726072559750463,
+  "hi95": 0.0821479224889099,
+  "pass": false,
+  "structures": 176
+ },
+ "R2_descriptive_rho_channel_expansion_Emed": 0.4938999358378315,
+ "R3": {
+  "materials": 10,
+  "spearman_supercell_vs_unitcell": 0.9636363636363635,
+  "pass": true,
+  "pairs": [
+   [
+    "040Zr",
+    -0.053,
+    -0.045
+   ],
+   [
+    "157654",
+    -0.103,
+    -0.136
+   ],
+   [
+    "183876",
+    -0.063,
+    -0.075
+   ],
+   [
+    "257190",
+    0.055,
+    0.092
+   ],
+   [
+    "258187",
+    0.017,
+    -0.0
+   ],
+   [
+    "264463B",
+    -0.187,
+    -0.174
+   ],
+   [
+    "67265",
+    -0.027,
+    -0.033
+   ],
+   [
+    "74959",
+    0.061,
+    0.043
+   ],
+   [
+    "Li6.25PS5.25Cl0.75",
+    -0.005,
+    -0.002
+   ],
+   [
+    "mp-1198930",
+    0.051,
+    0.058
+   ]
+  ]
+ }
+}

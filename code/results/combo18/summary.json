@@ -1,0 +1,13 @@
+{
+ "errors": 0,
+ "ref_choice_pearson_vs_S1": {
+  "dd_esbts_mean": 0.585402996250324,
+  "dd_esbts_nn": 0.5062474650095943
+ },
+ "frozen": "dd_esbts_mean",
+ "dd_lin_pearson_vs_S1": 0.4692002060407904,
+ "P1_pass(>=3 ions)": 1,
+ "P1_pass": false,
+ "P2_pass(>=3 ions)": 0,
+ "P2_pass": false
+}

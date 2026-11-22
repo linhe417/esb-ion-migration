@@ -1,0 +1,22 @@
+{
+  "status": "post hoc internal comparison; matched subset was used in C2 development",
+  "date": "2026-11-12",
+  "C2_variant": "C2_r1.5_deq_l0.1",
+  "target": "published S1 Ea_KRA; require matching whole-structure energy multiset within 0.002 eV",
+  "matching": "mutual unique energy correspondence; exclude ambiguity; not geometry-verified",
+  "C2_inputs": "relaxed initial/final vacancy supercells from published NEB archive; no intermediate images or energies in descriptor calculation",
+  "author_BVSE_and_delta_inputs": "published values evaluated using NEB transition-state position",
+  "caution": "does not evaluate stand-alone SoftBV pathway search or establish C2 originality",
+  "resampling": "2000 paired ICSD cluster bootstrap replicates; fixed descriptors; path-level macro average precision",
+  "multiple_comparisons": "12 pairwise ion comparisons, Bonferroni quantiles in addition to nominal 95%; no correction for project-wide exploration",
+  "inputs": {
+    "experiments/transfer_desc/paths.csv": "5fce29565c5fded166b5d4ba4db0c5b01988510e88186bea8305cfb63abcf915",
+    "experiments/surrogate15/analysis_table.csv": "f7441584c493c6f4dba239a710d2170678442211da799252f57bd024472e5a93",
+    "experiments/surrogate15/summary.json": "cbe539976d51d775d1834e4ac75e5e507917718c35f1dd31b210e98a02fd6ad5",
+    "experiments/uma_neb/si_csv/S1_Li.csv": "4463e08d66659a46098085f59c8d22f38719eb081545bb600039d6c95e7ec577",
+    "experiments/uma_neb/si_csv/S1_Na.csv": "86a7ec55133413f22a27b0425ff404df706f0ddeec05799e58589979e43d3d6b",
+    "experiments/uma_neb/si_csv/S1_K.csv": "7576826e61be93b5d66d02f9ca36e953ca50cf3c75cebfb30d4b45c1612f6873",
+    "experiments/uma_neb/si_csv/S1_Mg.csv": "a95cb955255072286876f4576f06e2c6a38ccb894f361d0ada6bdcfbc599aff7"
+  },
+  "code_sha256": "591cc8daf369f6f863c27cedecfcc700955193f27e67ca8599d6c8ef27e38968"
+}

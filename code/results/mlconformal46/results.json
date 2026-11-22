@@ -1,0 +1,530 @@
+{
+ "LiTraj": {
+  "M0 constant": {
+   "n": 220,
+   "coverage": 0.8954545454545455,
+   "coverage 95%": [
+    0.8421052631578947,
+    0.9464285714285714
+   ],
+   "median width eV": 2.4210052146720935,
+   "decided fraction": 0.0,
+   "accuracy of decided": null,
+   "n decided fast (<0.5)": 0,
+   "n decided slow": 0
+  },
+  "ESB-only M2 CQR(ESB, hop)": {
+   "n": 220,
+   "coverage": 0.9181818181818182,
+   "coverage 95%": [
+    0.8787817445712183,
+    0.9537831286360698
+   ],
+   "median width eV": 1.1716685770616644,
+   "decided fraction": 0.23636363636363636,
+   "accuracy of decided": 1.0,
+   "n decided fast (<0.5)": 0,
+   "n decided slow": 52
+  },
+  "ML-S": {
+   "n": 220,
+   "coverage": 0.9318181818181818,
+   "coverage 95%": [
+    0.8859586466165413,
+    0.9691686145823968
+   ],
+   "median width eV": 1.36604690798791,
+   "decided fraction": 0.20909090909090908,
+   "accuracy of decided": 1.0,
+   "n decided fast (<0.5)": 0,
+   "n decided slow": 46
+  },
+  "ML-CQR": {
+   "n": 220,
+   "coverage": 0.9045454545454545,
+   "coverage 95%": [
+    0.8559642976309643,
+    0.9487244897959183
+   ],
+   "median width eV": 1.011950979379721,
+   "decided fraction": 0.24545454545454545,
+   "accuracy of decided": 1.0,
+   "n decided fast (<0.5)": 0,
+   "n decided slow": 54
+  },
+  "ML-S +BVSE": {
+   "n": 220,
+   "coverage": 0.9136363636363637,
+   "coverage 95%": [
+    0.8666666666666667,
+    0.9545547690014903
+   ],
+   "median width eV": 1.2098718463309082,
+   "decided fraction": 0.2318181818181818,
+   "accuracy of decided": 0.9803921568627451,
+   "n decided fast (<0.5)": 0,
+   "n decided slow": 51
+  },
+  "ML-CQR +BVSE": {
+   "n": 220,
+   "coverage": 0.9045454545454545,
+   "coverage 95%": [
+    0.8557033582089553,
+    0.9475982532751092
+   ],
+   "median width eV": 0.9381566180959191,
+   "decided fraction": 0.2409090909090909,
+   "accuracy of decided": 1.0,
+   "n decided fast (<0.5)": 1,
+   "n decided slow": 52
+  },
+  "selection ML-S": [
+   {
+    "q": 0.1,
+    "n selected": 10,
+    "selected fraction": 0.045454545454545456,
+    "FDR": 0.1,
+    "power": 0.10588235294117647,
+    "base rate (y<0.5)": 0.38636363636363635
+   },
+   {
+    "q": 0.2,
+    "n selected": 84,
+    "selected fraction": 0.38181818181818183,
+    "FDR": 0.2857142857142857,
+    "power": 0.7058823529411765,
+    "base rate (y<0.5)": 0.38636363636363635
+   }
+  ],
+  "selection ML-S +BVSE": [
+   {
+    "q": 0.1,
+    "n selected": 73,
+    "selected fraction": 0.33181818181818185,
+    "FDR": 0.273972602739726,
+    "power": 0.6235294117647059,
+    "base rate (y<0.5)": 0.38636363636363635
+   },
+   {
+    "q": 0.2,
+    "n selected": 97,
+    "selected fraction": 0.4409090909090909,
+    "FDR": 0.27835051546391754,
+    "power": 0.8235294117647058,
+    "base rate (y<0.5)": 0.38636363636363635
+   }
+  ]
+ },
+ "LiTraj features": {
+  "n": 48,
+  "elements": [
+   "O",
+   "P",
+   "Mn",
+   "V",
+   "Fe",
+   "Co",
+   "Cr",
+   "Si",
+   "Ti",
+   "Ni",
+   "B",
+   "C",
+   "F",
+   "Sn",
+   "S",
+   "Nb",
+   "N",
+   "Cu",
+   "K",
+   "Al",
+   "As",
+   "Ge",
+   "Ga",
+   "Na",
+   "Bi",
+   "Zn",
+   "Sr",
+   "In",
+   "Cl",
+   "I",
+   "Mg",
+   "Sc",
+   "Ba",
+   "La",
+   "Zr",
+   "Hf"
+  ]
+ },
+ "UMA pooled": {
+  "M0 constant": {
+   "n": 607,
+   "coverage": 0.9011532125205931,
+   "coverage 95%": [
+    0.8433511586452763,
+    0.9473730217151269
+   ],
+   "median width eV": 2.0680167849470963,
+   "decided fraction": 0.0,
+   "accuracy of decided": null,
+   "n decided fast (<0.5)": 0,
+   "n decided slow": 0
+  },
+  "ESB-only M2 CQR(ESB, hop)": {
+   "n": 607,
+   "coverage": 0.9077429983525536,
+   "coverage 95%": [
+    0.865912453035733,
+    0.9443508929026239
+   ],
+   "median width eV": 1.5690366883151756,
+   "decided fraction": 0.34761120263591433,
+   "accuracy of decided": 0.981042654028436,
+   "n decided fast (<0.5)": 8,
+   "n decided slow": 203
+  },
+  "ML-S": {
+   "n": 607,
+   "coverage": 0.9275123558484349,
+   "coverage 95%": [
+    0.8830171759783896,
+    0.9660384890596166
+   ],
+   "median width eV": 1.3101562378951193,
+   "decided fraction": 0.38220757825370677,
+   "accuracy of decided": 0.9913793103448276,
+   "n decided fast (<0.5)": 0,
+   "n decided slow": 232
+  },
+  "ML-CQR": {
+   "n": 607,
+   "coverage": 0.8945634266886326,
+   "coverage 95%": [
+    0.841664603960396,
+    0.9400362774352837
+   ],
+   "median width eV": 1.0834215076877756,
+   "decided fraction": 0.41515650741350907,
+   "accuracy of decided": 0.996031746031746,
+   "n decided fast (<0.5)": 3,
+   "n decided slow": 249
+  },
+  "selection ML-S": [
+   {
+    "q": 0.1,
+    "n selected": 59,
+    "selected fraction": 0.09719934102141681,
+    "FDR": 0.15254237288135594,
+    "power": 0.31645569620253167,
+    "base rate (y<0.5)": 0.2602965403624382
+   },
+   {
+    "q": 0.2,
+    "n selected": 105,
+    "selected fraction": 0.17298187808896212,
+    "FDR": 0.23809523809523808,
+    "power": 0.5063291139240507,
+    "base rate (y<0.5)": 0.2602965403624382
+   }
+  ]
+ },
+ "UMA-Li": {
+  "M0 constant": {
+   "n": 299,
+   "coverage": 0.8963210702341137,
+   "coverage 95%": [
+    0.8159968253968254,
+    0.9585348147212928
+   ],
+   "median width eV": 2.0680167849470963,
+   "decided fraction": 0.0,
+   "accuracy of decided": null,
+   "n decided fast (<0.5)": 0,
+   "n decided slow": 0
+  },
+  "ESB-only M2 CQR(ESB, hop)": {
+   "n": 299,
+   "coverage": 0.9431438127090301,
+   "coverage 95%": [
+    0.8978636944590632,
+    0.9738842314402015
+   ],
+   "median width eV": 1.5690366883151756,
+   "decided fraction": 0.3612040133779264,
+   "accuracy of decided": 1.0,
+   "n decided fast (<0.5)": 4,
+   "n decided slow": 104
+  },
+  "ML-S": {
+   "n": 299,
+   "coverage": 0.9331103678929766,
+   "coverage 95%": [
+    0.8664103242385308,
+    0.9852447784186579
+   ],
+   "median width eV": 1.3101562378951193,
+   "decided fraction": 0.411371237458194,
+   "accuracy of decided": 1.0,
+   "n decided fast (<0.5)": 0,
+   "n decided slow": 123
+  },
+  "ML-CQR": {
+   "n": 299,
+   "coverage": 0.882943143812709,
+   "coverage 95%": [
+    0.8081436557851652,
+    0.9436157357679914
+   ],
+   "median width eV": 1.048407898213097,
+   "decided fraction": 0.44481605351170567,
+   "accuracy of decided": 1.0,
+   "n decided fast (<0.5)": 3,
+   "n decided slow": 130
+  },
+  "selection ML-S": [
+   {
+    "q": 0.1,
+    "n selected": 49,
+    "selected fraction": 0.16387959866220736,
+    "FDR": 0.40816326530612246,
+    "power": 0.4461538461538462,
+    "base rate (y<0.5)": 0.21739130434782608
+   },
+   {
+    "q": 0.2,
+    "n selected": 57,
+    "selected fraction": 0.19063545150501673,
+    "FDR": 0.3684210526315789,
+    "power": 0.5538461538461539,
+    "base rate (y<0.5)": 0.21739130434782608
+   }
+  ]
+ },
+ "UMA-Na": {
+  "M0 constant": {
+   "n": 63,
+   "coverage": 0.8253968253968254,
+   "coverage 95%": [
+    0.6463044221563711,
+    1.0
+   ],
+   "median width eV": 2.0680167849470963,
+   "decided fraction": 0.0,
+   "accuracy of decided": null,
+   "n decided fast (<0.5)": 0,
+   "n decided slow": 0
+  },
+  "ESB-only M2 CQR(ESB, hop)": {
+   "n": 63,
+   "coverage": 0.7777777777777778,
+   "coverage 95%": [
+    0.5872857142857143,
+    0.9696969696969697
+   ],
+   "median width eV": 1.5489991857534144,
+   "decided fraction": 0.4126984126984127,
+   "accuracy of decided": 0.9230769230769231,
+   "n decided fast (<0.5)": 0,
+   "n decided slow": 26
+  },
+  "ML-S": {
+   "n": 63,
+   "coverage": 0.7936507936507936,
+   "coverage 95%": [
+    0.5925925925925926,
+    1.0
+   ],
+   "median width eV": 1.3101562378951193,
+   "decided fraction": 0.2698412698412698,
+   "accuracy of decided": 1.0,
+   "n decided fast (<0.5)": 0,
+   "n decided slow": 17
+  },
+  "ML-CQR": {
+   "n": 63,
+   "coverage": 0.7936507936507936,
+   "coverage 95%": [
+    0.5463683223992502,
+    1.0
+   ],
+   "median width eV": 0.9633005861543031,
+   "decided fraction": 0.3492063492063492,
+   "accuracy of decided": 1.0,
+   "n decided fast (<0.5)": 0,
+   "n decided slow": 22
+  },
+  "selection ML-S": [
+   {
+    "q": 0.1,
+    "n selected": 11,
+    "selected fraction": 0.1746031746031746,
+    "FDR": 0.18181818181818182,
+    "power": 0.375,
+    "base rate (y<0.5)": 0.38095238095238093
+   },
+   {
+    "q": 0.2,
+    "n selected": 13,
+    "selected fraction": 0.20634920634920634,
+    "FDR": 0.15384615384615385,
+    "power": 0.4583333333333333,
+    "base rate (y<0.5)": 0.38095238095238093
+   }
+  ]
+ },
+ "UMA-K": {
+  "M0 constant": {
+   "n": 176,
+   "coverage": 0.9886363636363636,
+   "coverage 95%": [
+    0.9642749569707402,
+    1.0
+   ],
+   "median width eV": 2.0680167849470963,
+   "decided fraction": 0.0,
+   "accuracy of decided": null,
+   "n decided fast (<0.5)": 0,
+   "n decided slow": 0
+  },
+  "ESB-only M2 CQR(ESB, hop)": {
+   "n": 176,
+   "coverage": 0.9261363636363636,
+   "coverage 95%": [
+    0.8828696343402226,
+    0.9658130081300813
+   ],
+   "median width eV": 1.5788611702516755,
+   "decided fraction": 0.3465909090909091,
+   "accuracy of decided": 0.9836065573770492,
+   "n decided fast (<0.5)": 3,
+   "n decided slow": 58
+  },
+  "ML-S": {
+   "n": 176,
+   "coverage": 0.9545454545454546,
+   "coverage 95%": [
+    0.9241379310344827,
+    0.9867549668874173
+   ],
+   "median width eV": 1.3101562378951193,
+   "decided fraction": 0.23295454545454544,
+   "accuracy of decided": 0.9512195121951219,
+   "n decided fast (<0.5)": 0,
+   "n decided slow": 41
+  },
+  "ML-CQR": {
+   "n": 176,
+   "coverage": 0.9431818181818182,
+   "coverage 95%": [
+    0.8939372778059929,
+    0.983427691093437
+   ],
+   "median width eV": 1.0126761670801214,
+   "decided fraction": 0.26704545454545453,
+   "accuracy of decided": 0.9787234042553191,
+   "n decided fast (<0.5)": 0,
+   "n decided slow": 47
+  },
+  "selection ML-S": [
+   {
+    "q": 0.1,
+    "n selected": 92,
+    "selected fraction": 0.5227272727272727,
+    "FDR": 0.30434782608695654,
+    "power": 0.927536231884058,
+    "base rate (y<0.5)": 0.39204545454545453
+   },
+   {
+    "q": 0.2,
+    "n selected": 99,
+    "selected fraction": 0.5625,
+    "FDR": 0.35353535353535354,
+    "power": 0.927536231884058,
+    "base rate (y<0.5)": 0.39204545454545453
+   }
+  ]
+ },
+ "UMA-Mg": {
+  "M0 constant": {
+   "n": 69,
+   "coverage": 0.7681159420289855,
+   "coverage 95%": [
+    0.5873015873015873,
+    0.9508587041373924
+   ],
+   "median width eV": 2.0680167849470963,
+   "decided fraction": 0.0,
+   "accuracy of decided": null,
+   "n decided fast (<0.5)": 0,
+   "n decided slow": 0
+  },
+  "ESB-only M2 CQR(ESB, hop)": {
+   "n": 69,
+   "coverage": 0.8260869565217391,
+   "coverage 95%": [
+    0.7391304347826086,
+    1.0
+   ],
+   "median width eV": 1.6034631780095674,
+   "decided fraction": 0.2318840579710145,
+   "accuracy of decided": 0.9375,
+   "n decided fast (<0.5)": 1,
+   "n decided slow": 15
+  },
+  "ML-S": {
+   "n": 69,
+   "coverage": 0.9565217391304348,
+   "coverage 95%": [
+    0.924804936870478,
+    1.0
+   ],
+   "median width eV": 1.3101562378951193,
+   "decided fraction": 0.7391304347826086,
+   "accuracy of decided": 1.0,
+   "n decided fast (<0.5)": 0,
+   "n decided slow": 51
+  },
+  "ML-CQR": {
+   "n": 69,
+   "coverage": 0.9130434782608695,
+   "coverage 95%": [
+    0.7708247950819672,
+    0.9852941176470589
+   ],
+   "median width eV": 1.4442705951476547,
+   "decided fraction": 0.7246376811594203,
+   "accuracy of decided": 1.0,
+   "n decided fast (<0.5)": 0,
+   "n decided slow": 50
+  },
+  "selection ML-S": [
+   {
+    "q": 0.1,
+    "n selected": 0,
+    "selected fraction": 0.0,
+    "FDR": 0.0,
+    "power": 0.0,
+    "base rate (y<0.5)": 0.0
+   },
+   {
+    "q": 0.2,
+    "n selected": 0,
+    "selected fraction": 0.0,
+    "FDR": 0.0,
+    "power": 0.0,
+    "base rate (y<0.5)": 0.0
+   }
+  ]
+ },
+ "S1 validity": false,
+ "width ratio best ML / ESB-only": {
+  "LiTraj": 0.8636836381816378,
+  "UMA-Li": 0.6681857129414053
+ },
+ "S2' narrower (<=0.85)": false,
+ "S4 selection": {
+  "LiTraj": false,
+  "UMA-Li": false
+ },
+ "WORTH A PAPER": false
+}

@@ -1,0 +1,815 @@
+{
+ "main (primary)": {
+  "n": 19,
+  "n_fast": 7,
+  "rho MD": 0.7029887833762039,
+  "rho MD 95%": [
+   0.3477992980136321,
+   0.906431938591744
+  ],
+  "rho -BVSE": 0.5250221514267681,
+  "rho -ESB": 0.34561403508771926,
+  "MD - BVSE": 0.17796663194943574,
+  "MD - BVSE 95%": [
+   -0.29910716376085134,
+   0.7171703869725023
+  ],
+  "P@7 MD": 6,
+  "P@7 BVSE": 4,
+  "passed (lo > 0)": true
+ },
+ "soft-anion subset": {
+  "n": 13,
+  "n_fast": 7,
+  "rho MD": 0.6043956043956044,
+  "rho MD 95%": [
+   0.022280667243685572,
+   0.9444444444444444
+  ],
+  "rho -BVSE": 0.15151572644557484,
+  "rho -ESB": 0.5769230769230771,
+  "MD - BVSE": 0.4528798779500295,
+  "MD - BVSE 95%": [
+   -0.3521998599185269,
+   1.2601529267381415
+  ],
+  "P@7 MD": 6,
+  "P@7 BVSE": 4
+ },
+ "all incl. defect-flagged": {
+  "n": 20,
+  "n_fast": 8,
+  "rho MD": 0.6250007087851365,
+  "rho MD 95%": [
+   0.21064071529746453,
+   0.8756923856809544
+  ],
+  "rho -BVSE": 0.4115877764098542,
+  "rho -ESB": 0.2586466165413534,
+  "MD - BVSE": 0.21341293237528225,
+  "MD - BVSE 95%": [
+   -0.2528493954740612,
+   0.7163413441542029
+  ],
+  "P@8 MD": 6,
+  "P@8 BVSE": 4
+ },
+ "fast floor (both sets)": -5.365018933869519,
+ "candidates": {
+  "Li8TiS6": {
+   "log_sigma_RT": 0.05857714054492048,
+   "fitted": true,
+   "recommend": true
+  },
+  "Li4TiS4": {
+   "log_sigma_RT": null,
+   "fitted": false,
+   "recommend": false
+  },
+  "LiGdCl4": {
+   "log_sigma_RT": null,
+   "fitted": false,
+   "recommend": false
+  },
+  "Li5SbS4": {
+   "log_sigma_RT": -0.7618953308567527,
+   "fitted": true,
+   "recommend": true
+  }
+ },
+ "compounds": [
+  {
+   "name": "Li10Si(PS6)2",
+   "mid": "mp-720509",
+   "chem": "sulfide",
+   "logsig": -2.638272163982407,
+   "fast": true,
+   "defect_flag": false,
+   "BVSE_E3D": 0.6543,
+   "ESB_3D": -0.00300520269310256,
+   "score": -1.2106960000861002,
+   "Ea_eV": 0.22968079203727684,
+   "log_sigma_RT": -1.2106960000861002,
+   "valid_T": [
+    700,
+    850
+   ],
+   "per_T": {
+    "700": {
+     "D": 7.864582461042506e-05,
+     "msd_Li": 7.639378206833921,
+     "melted_new": false,
+     "valid": true
+    },
+    "850": {
+     "D": 0.00015399001024021624,
+     "msd_Li": 13.22212782529072,
+     "melted_new": false,
+     "valid": true
+    },
+    "1000": {
+     "D": 0.00013273000495029363,
+     "msd_Li": 13.193851871712363,
+     "melted_new": true,
+     "valid": false
+    }
+   }
+  },
+  {
+   "name": "Li3ErCl6",
+   "mid": "mp-676361",
+   "chem": "halide",
+   "logsig": -3.4814860601221125,
+   "fast": true,
+   "defect_flag": false,
+   "BVSE_E3D": 0.7129,
+   "ESB_3D": 0.08052166978276994,
+   "score": -5.365018933869519,
+   "Ea_eV": 0.5291723199795543,
+   "log_sigma_RT": -5.365018933869519,
+   "valid_T": [
+    700,
+    850,
+    1000
+   ],
+   "per_T": {
+    "700": {
+     "D": 5.390794370724638e-06,
+     "msd_Li": 1.3815510886785467,
+     "melted_new": false,
+     "valid": true
+    },
+    "850": {
+     "D": 3.9595666491183006e-05,
+     "msd_Li": 3.4954492996877162,
+     "melted_new": false,
+     "valid": true
+    },
+    "1000": {
+     "D": 7.086090015744e-05,
+     "msd_Li": 6.078032176290199,
+     "melted_new": false,
+     "valid": true
+    }
+   }
+  },
+  {
+   "name": "Li3InBr6",
+   "mid": "mp-1147621",
+   "chem": "halide",
+   "logsig": -3.3979291515814154,
+   "fast": true,
+   "defect_flag": false,
+   "BVSE_E3D": 0.5468500000000001,
+   "ESB_3D": 0.13897743163376775,
+   "score": -1.3217687383787309,
+   "Ea_eV": 0.182485346756052,
+   "log_sigma_RT": -1.3217687383787309,
+   "valid_T": [
+    700,
+    850,
+    1000
+   ],
+   "per_T": {
+    "700": {
+     "D": 3.746185532839853e-05,
+     "msd_Li": 3.2405325752757994,
+     "melted_new": false,
+     "valid": true
+    },
+    "850": {
+     "D": 6.775004029912017e-05,
+     "msd_Li": 6.02688235152145,
+     "melted_new": false,
+     "valid": true
+    },
+    "1000": {
+     "D": 9.216307434469775e-05,
+     "msd_Li": 9.202620089698463,
+     "melted_new": false,
+     "valid": true
+    }
+   }
+  },
+  {
+   "name": "Li3InCl6",
+   "mid": "mp-676109",
+   "chem": "halide",
+   "logsig": -2.6903698325741012,
+   "fast": true,
+   "defect_flag": false,
+   "BVSE_E3D": 0.459,
+   "ESB_3D": 0.09067005276998291,
+   "score": -1.4295274192084588,
+   "Ea_eV": 0.1796679762358212,
+   "log_sigma_RT": -1.4295274192084588,
+   "valid_T": [
+    700,
+    850,
+    1000
+   ],
+   "per_T": {
+    "700": {
+     "D": 2.241468201154339e-05,
+     "msd_Li": 2.674596133098589,
+     "melted_new": false,
+     "valid": true
+    },
+    "850": {
+     "D": 4.5920723988945896e-05,
+     "msd_Li": 4.689789305874914,
+     "melted_new": false,
+     "valid": true
+    },
+    "1000": {
+     "D": 5.3480821753330966e-05,
+     "msd_Li": 5.907086621306777,
+     "melted_new": false,
+     "valid": true
+    }
+   }
+  },
+  {
+   "name": "Li3YBr6",
+   "mid": "mp-1147619",
+   "chem": "halide",
+   "logsig": -2.7166987712964503,
+   "fast": true,
+   "defect_flag": false,
+   "BVSE_E3D": 0.4102,
+   "ESB_3D": 0.15407982411604074,
+   "score": -1.6217490831647778,
+   "Ea_eV": 0.21805422485040615,
+   "log_sigma_RT": -1.6217490831647778,
+   "valid_T": [
+    700,
+    850,
+    1000
+   ],
+   "per_T": {
+    "700": {
+     "D": 4.586190275947924e-05,
+     "msd_Li": 4.503978466905429,
+     "melted_new": false,
+     "valid": true
+    },
+    "850": {
+     "D": 7.55748693072183e-05,
+     "msd_Li": 7.518244482718678,
+     "melted_new": false,
+     "valid": true
+    },
+    "1000": {
+     "D": 0.00013802044766318008,
+     "msd_Li": 13.606244740484406,
+     "melted_new": false,
+     "valid": true
+    }
+   }
+  },
+  {
+   "name": "Li6PS5Br",
+   "mid": "mp-985591",
+   "chem": "sulfide",
+   "logsig": -2.939302159646388,
+   "fast": true,
+   "defect_flag": false,
+   "BVSE_E3D": 0.3711,
+   "ESB_3D": 0.12029915313134018,
+   "score": -0.2599848887341283,
+   "Ea_eV": 0.12942819822717772,
+   "log_sigma_RT": -0.2599848887341283,
+   "valid_T": [
+    700,
+    850,
+    1000
+   ],
+   "per_T": {
+    "700": {
+     "D": 6.682255750593319e-05,
+     "msd_Li": 7.1076515561833,
+     "melted_new": false,
+     "valid": true
+    },
+    "850": {
+     "D": 0.00011813834205708212,
+     "msd_Li": 11.08955550102031,
+     "melted_new": false,
+     "valid": true
+    },
+    "1000": {
+     "D": 0.00012419313013746274,
+     "msd_Li": 11.543252418898987,
+     "melted_new": false,
+     "valid": true
+    }
+   }
+  },
+  {
+   "name": "Li7P3S11",
+   "mid": "mp-641703",
+   "chem": "sulfide",
+   "logsig": -2.494850021680094,
+   "fast": true,
+   "defect_flag": false,
+   "BVSE_E3D": 0.459,
+   "ESB_3D": 0.040426403962184485,
+   "score": -0.26742753456990603,
+   "Ea_eV": 0.13530545435563834,
+   "log_sigma_RT": -0.26742753456990603,
+   "valid_T": [
+    700,
+    850
+   ],
+   "per_T": {
+    "700": {
+     "D": 0.00010961438899613557,
+     "msd_Li": 9.962911163316782,
+     "melted_new": false,
+     "valid": true
+    },
+    "850": {
+     "D": 0.00016284616102620834,
+     "msd_Li": 16.251015047237317,
+     "melted_new": false,
+     "valid": true
+    },
+    "1000": {
+     "D": 0.00017476770256357867,
+     "msd_Li": 18.51087467094947,
+     "melted_new": true,
+     "valid": false
+    }
+   }
+  },
+  {
+   "name": "LiLaTi2O6",
+   "mid": "mp-767402",
+   "chem": "oxide",
+   "logsig": -3.0,
+   "fast": true,
+   "defect_flag": true,
+   "BVSE_E3D": 5.0977,
+   "ESB_3D": 0.44710865232692354,
+   "score": -94.96391406354988,
+   "Ea_eV": null,
+   "log_sigma_RT": null,
+   "valid_T": [
+    700
+   ],
+   "per_T": {
+    "700": {
+     "D": 1.0866406224326745e-05,
+     "msd_Li": 1.9714064756037297,
+     "melted_new": false,
+     "valid": true
+    },
+    "850": {
+     "D": 0.0,
+     "msd_Li": 1.1190435275584925,
+     "melted_new": false,
+     "valid": false
+    },
+    "1000": {
+     "D": 0.0,
+     "msd_Li": 1.144760797259492,
+     "melted_new": false,
+     "valid": false
+    }
+   }
+  },
+  {
+   "name": "Li2CdCl4",
+   "mid": "mp-38008",
+   "chem": "halide",
+   "logsig": -6.146044667143448,
+   "fast": false,
+   "defect_flag": false,
+   "BVSE_E3D": 0.3906,
+   "ESB_3D": 0.12655824997627887,
+   "score": -4.918003985171972,
+   "Ea_eV": 0.5193864380261097,
+   "log_sigma_RT": -4.918003985171972,
+   "valid_T": [
+    700,
+    850
+   ],
+   "per_T": {
+    "700": {
+     "D": 1.4524382140265e-05,
+     "msd_Li": 1.8504842998792097,
+     "melted_new": false,
+     "valid": true
+    },
+    "850": {
+     "D": 6.637353381604109e-05,
+     "msd_Li": 6.3237536763674385,
+     "melted_new": false,
+     "valid": true
+    },
+    "1000": {
+     "D": 6.944295198466256e-05,
+     "msd_Li": 7.107614873593667,
+     "melted_new": true,
+     "valid": false
+    }
+   }
+  },
+  {
+   "name": "Li2MgCl4",
+   "mid": "mp-38684",
+   "chem": "halide",
+   "logsig": -6.204815410317576,
+   "fast": false,
+   "defect_flag": false,
+   "BVSE_E3D": 0.3711,
+   "ESB_3D": 0.16488042701119238,
+   "score": -94.34457076091509,
+   "Ea_eV": null,
+   "log_sigma_RT": null,
+   "valid_T": [
+    850
+   ],
+   "per_T": {
+    "700": {
+     "D": 0.0,
+     "msd_Li": 4.135862512246821,
+     "melted_new": false,
+     "valid": false
+    },
+    "850": {
+     "D": 4.5230276126991774e-05,
+     "msd_Li": 5.639725248832705,
+     "melted_new": false,
+     "valid": true
+    },
+    "1000": {
+     "D": 0.0,
+     "msd_Li": 0.8897187602791339,
+     "melted_new": false,
+     "valid": false
+    }
+   }
+  },
+  {
+   "name": "Li2ZnGeS4",
+   "mid": "mp-1210804",
+   "chem": "sulfide",
+   "logsig": -8.853871964321762,
+   "fast": false,
+   "defect_flag": false,
+   "BVSE_E3D": 1.5527,
+   "ESB_3D": 0.6129197084257871,
+   "score": -12.909757902900425,
+   "Ea_eV": 1.1331481019237093,
+   "log_sigma_RT": -12.909757902900425,
+   "valid_T": [
+    850,
+    1000
+   ],
+   "per_T": {
+    "700": {
+     "D": 0.0,
+     "msd_Li": 1.050114855813531,
+     "melted_new": false,
+     "valid": false
+    },
+    "850": {
+     "D": 3.401735767207722e-06,
+     "msd_Li": 1.709303823802558,
+     "melted_new": false,
+     "valid": true
+    },
+    "1000": {
+     "D": 3.463311096393327e-05,
+     "msd_Li": 2.060781760914773,
+     "melted_new": false,
+     "valid": true
+    }
+   }
+  },
+  {
+   "name": "Li3AlF6",
+   "mid": "mp-15254",
+   "chem": "halide",
+   "logsig": -6.301029995663981,
+   "fast": false,
+   "defect_flag": false,
+   "BVSE_E3D": 0.4199,
+   "ESB_3D": 0.06986050990276339,
+   "score": -94.81623487438506,
+   "Ea_eV": null,
+   "log_sigma_RT": null,
+   "valid_T": [
+    1000
+   ],
+   "per_T": {
+    "700": {
+     "D": 0.0,
+     "msd_Li": 0.35724855868126876,
+     "melted_new": false,
+     "valid": false
+    },
+    "850": {
+     "D": 0.0,
+     "msd_Li": 0.4898581429748632,
+     "melted_new": false,
+     "valid": false
+    },
+    "1000": {
+     "D": 1.5267401459782e-05,
+     "msd_Li": 2.2319847245997635,
+     "melted_new": false,
+     "valid": true
+    }
+   }
+  },
+  {
+   "name": "Li3SbS4",
+   "mid": "mp-756316",
+   "chem": "sulfide",
+   "logsig": -8.318758762624412,
+   "fast": false,
+   "defect_flag": false,
+   "BVSE_E3D": 0.5566,
+   "ESB_3D": 0.17591477813924938,
+   "score": -0.42932482351544826,
+   "Ea_eV": 0.06030687507151216,
+   "log_sigma_RT": -0.42932482351544826,
+   "valid_T": [
+    700,
+    850
+   ],
+   "per_T": {
+    "700": {
+     "D": 1.3612890889005655e-05,
+     "msd_Li": 5.4970104531137265,
+     "melted_new": false,
+     "valid": true
+    },
+    "850": {
+     "D": 1.6239483021591892e-05,
+     "msd_Li": 4.09428288635385,
+     "melted_new": false,
+     "valid": true
+    },
+    "1000": {
+     "D": 9.169205998779453e-05,
+     "msd_Li": 8.85712935304405,
+     "melted_new": true,
+     "valid": false
+    }
+   }
+  },
+  {
+   "name": "Li4SnSe4",
+   "mid": "mp-1194700",
+   "chem": "sulfide",
+   "logsig": -4.698970004336019,
+   "fast": false,
+   "defect_flag": false,
+   "BVSE_E3D": 1.1035,
+   "ESB_3D": 0.026405415873066496,
+   "score": -5.180309408007272,
+   "Ea_eV": 0.5806518994698447,
+   "log_sigma_RT": -5.180309408007272,
+   "valid_T": [
+    700,
+    850
+   ],
+   "per_T": {
+    "700": {
+     "D": 2.1037469097323247e-05,
+     "msd_Li": 4.814204272943447,
+     "melted_new": false,
+     "valid": true
+    },
+    "850": {
+     "D": 0.00011500865271758982,
+     "msd_Li": 10.208148812408986,
+     "melted_new": false,
+     "valid": true
+    },
+    "1000": {
+     "D": 0.0001222362779356377,
+     "msd_Li": 10.943690374280742,
+     "melted_new": true,
+     "valid": false
+    }
+   }
+  },
+  {
+   "name": "Li4B7ClO12",
+   "mid": "mp-1222565",
+   "chem": "oxide",
+   "logsig": -5.159379381312206,
+   "fast": false,
+   "defect_flag": false,
+   "BVSE_E3D": 0.4785,
+   "ESB_3D": 0.08639743517610032,
+   "score": -4.345546364314842,
+   "Ea_eV": 0.44210563014983584,
+   "log_sigma_RT": -4.345546364314842,
+   "valid_T": [
+    700,
+    850
+   ],
+   "per_T": {
+    "700": {
+     "D": 7.447020493575346e-06,
+     "msd_Li": 1.9922856905855557,
+     "melted_new": false,
+     "valid": true
+    },
+    "850": {
+     "D": 2.7145138140377164e-05,
+     "msd_Li": 4.819497878638229,
+     "melted_new": false,
+     "valid": true
+    },
+    "1000": {
+     "D": 0.0,
+     "msd_Li": 1.4782486643435815,
+     "melted_new": false,
+     "valid": false
+    }
+   }
+  },
+  {
+   "name": "Li4Zn(PO4)2",
+   "mid": "mp-557756",
+   "chem": "oxide",
+   "logsig": -17.255707016877324,
+   "fast": false,
+   "defect_flag": false,
+   "BVSE_E3D": 0.5957,
+   "ESB_3D": 0.07564078957031273,
+   "score": -150,
+   "Ea_eV": null,
+   "log_sigma_RT": null,
+   "valid_T": [],
+   "per_T": {
+    "700": {
+     "D": 0.0,
+     "msd_Li": 0.26297766663706323,
+     "melted_new": false,
+     "valid": false
+    },
+    "850": {
+     "D": 0.0,
+     "msd_Li": 0.3769349348007648,
+     "melted_new": false,
+     "valid": false
+    },
+    "1000": {
+     "D": 0.0,
+     "msd_Li": 0.7335744158460581,
+     "melted_new": false,
+     "valid": false
+    }
+   }
+  },
+  {
+   "name": "Li5GaO4",
+   "mid": "mp-4657",
+   "chem": "oxide",
+   "logsig": -8.301029995663981,
+   "fast": false,
+   "defect_flag": false,
+   "BVSE_E3D": 0.6592,
+   "ESB_3D": -0.01824154154272309,
+   "score": -150,
+   "Ea_eV": null,
+   "log_sigma_RT": null,
+   "valid_T": [],
+   "per_T": {
+    "700": {
+     "D": 0.0,
+     "msd_Li": 0.1546902336632384,
+     "melted_new": false,
+     "valid": false
+    },
+    "850": {
+     "D": 0.0,
+     "msd_Li": 0.21354114518935527,
+     "melted_new": false,
+     "valid": false
+    },
+    "1000": {
+     "D": 0.0,
+     "msd_Li": 0.32329899077507035,
+     "melted_new": false,
+     "valid": false
+    }
+   }
+  },
+  {
+   "name": "LiGd(PO3)4",
+   "mid": "mp-6248",
+   "chem": "oxide",
+   "logsig": -24.39902710431325,
+   "fast": false,
+   "defect_flag": false,
+   "BVSE_E3D": 1.5918,
+   "ESB_3D": 0.24762397158715144,
+   "score": -85.03717480298128,
+   "Ea_eV": -0.46854662987692147,
+   "log_sigma_RT": null,
+   "valid_T": [
+    850,
+    1000
+   ],
+   "per_T": {
+    "700": {
+     "D": 0.0,
+     "msd_Li": 0.2637479606633102,
+     "melted_new": false,
+     "valid": false
+    },
+    "850": {
+     "D": 9.17963043148969e-06,
+     "msd_Li": 1.4878333770242627,
+     "melted_new": false,
+     "valid": true
+    },
+    "1000": {
+     "D": 3.5165163426643685e-06,
+     "msd_Li": 2.860290211134779,
+     "melted_new": false,
+     "valid": true
+    }
+   }
+  },
+  {
+   "name": "LiPN2",
+   "mid": "mp-3524",
+   "chem": "nitride",
+   "logsig": -7.730713133096572,
+   "fast": false,
+   "defect_flag": false,
+   "BVSE_E3D": 1.1914,
+   "ESB_3D": 0.13894792146361556,
+   "score": -150,
+   "Ea_eV": null,
+   "log_sigma_RT": null,
+   "valid_T": [],
+   "per_T": {
+    "700": {
+     "D": 0.0,
+     "msd_Li": 0.2689263261052093,
+     "melted_new": false,
+     "valid": false
+    },
+    "850": {
+     "D": 0.0,
+     "msd_Li": 0.45380092058016536,
+     "melted_new": false,
+     "valid": false
+    },
+    "1000": {
+     "D": 0.0,
+     "msd_Li": 0.3002591411913792,
+     "melted_new": false,
+     "valid": false
+    }
+   }
+  },
+  {
+   "name": "LiSbO2",
+   "mid": "mp-1198780",
+   "chem": "oxide",
+   "logsig": -13.247183568811728,
+   "fast": false,
+   "defect_flag": false,
+   "BVSE_E3D": 1.8017500000000002,
+   "ESB_3D": 0.09439551580974967,
+   "score": -10.61721180616554,
+   "Ea_eV": 0.96972796623332,
+   "log_sigma_RT": -10.61721180616554,
+   "valid_T": [
+    850,
+    1000
+   ],
+   "per_T": {
+    "700": {
+     "D": 1.9998108305528822e-05,
+     "msd_Li": 1.9472694326756697,
+     "melted_new": true,
+     "valid": false
+    },
+    "850": {
+     "D": 9.036770155426722e-06,
+     "msd_Li": 1.5983107419500842,
+     "melted_new": false,
+     "valid": true
+    },
+    "1000": {
+     "D": 6.58358982838434e-05,
+     "msd_Li": 6.147301335680789,
+     "melted_new": false,
+     "valid": true
+    }
+   }
+  }
+ ]
+}

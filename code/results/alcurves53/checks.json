@@ -1,0 +1,11 @@
+{
+ "P1 LiTraj hop length": true,
+ "P1 LiTraj ESB order": true,
+ "P1 LiTraj BVSE-NEB order": true,
+ "P1 LiTraj active learning with ESB prior median N90": true,
+ "P1 LiTraj active learning without ESB median N90": true,
+ "P2f UMA-final Li hop length": true,
+ "P2f UMA-final Li ESB order": true,
+ "P2f UMA-final Li active learning with ESB prior median N90": true,
+ "P2f UMA-final Li active learning without ESB median N90": true
+}

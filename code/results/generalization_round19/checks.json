@@ -1,0 +1,23 @@
+{
+  "passed": true,
+  "paths_exact": true,
+  "edge_ids_unique": true,
+  "compute_errors": 0,
+  "delta_descriptors_all_finite": true,
+  "C2_finite_count": 1660,
+  "C2_missing_matches_oxidation_failure": true,
+  "official_split_material_overlap": {
+    "test__train": 0,
+    "test__val": 0,
+    "train__val": 0
+  },
+  "sample_cache_C2_error": 2.0816681711721685e-17,
+  "sample_cache_delta_grid_error": 0.0,
+  "translation_C2_error": 1.6653345369377348e-16,
+  "translation_delta_error": 1.3322676295501878e-15,
+  "endpoint_reversal_C2_error_same_static_host": 0.0,
+  "endpoint_reversal_delta_error_same_static_host": 0.0,
+  "atom_permutation_C2_error": 0.0,
+  "atom_permutation_delta_error": 0.0,
+  "joint_rotation_distance_max_error_A": 7.105427357601002e-15
+}

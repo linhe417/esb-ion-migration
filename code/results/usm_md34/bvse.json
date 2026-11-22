@@ -1,0 +1,654 @@
+{
+ "usm-2": {
+  "E_3D": 0.6348,
+  "seconds": 44.80198121070862
+ },
+ "usm-3": {
+  "E_3D": 0.5078,
+  "seconds": 30.068314790725708
+ },
+ "usm-4": {
+  "E_3D": 0.7422,
+  "seconds": 8.758168935775757
+ },
+ "usm-6": {
+  "E_3D": 0.3906,
+  "seconds": 86.31990504264832
+ },
+ "usm-8": {
+  "E_3D": null,
+  "error": "ValueError('Valences cannot be assigned!')"
+ },
+ "usm-9": {
+  "E_3D": 1.5918,
+  "seconds": 20.49147891998291
+ },
+ "usm-11": {
+  "E_3D": 0.498,
+  "seconds": 63.53620195388794
+ },
+ "usm-12": {
+  "E_3D": 0.4297,
+  "seconds": 66.44208526611328
+ },
+ "usm-13": {
+  "E_3D": 0.4492,
+  "seconds": 95.75412511825562
+ },
+ "usm-14": {
+  "E_3D": 0.4492,
+  "seconds": 64.94267416000366
+ },
+ "usm-15": {
+  "E_3D": null,
+  "error": "KeyError(np.float64(-1.0))"
+ },
+ "usm-16": {
+  "E_3D": 0.5273,
+  "seconds": 42.84219002723694
+ },
+ "usm-18": {
+  "E_3D": 0.5371,
+  "seconds": 16.69232988357544
+ },
+ "usm-19": {
+  "E_3D": 0.5566,
+  "seconds": 15.314696073532104
+ },
+ "usm-20": {
+  "E_3D": 0.8008,
+  "seconds": 16.67384910583496
+ },
+ "usm-22": {
+  "E_3D": 1.5625,
+  "seconds": 62.732590198516846
+ },
+ "usm-24": {
+  "E_3D": 0.4004,
+  "seconds": 214.5175518989563
+ },
+ "usm-25": {
+  "E_3D": 0.6445,
+  "seconds": 37.35249400138855
+ },
+ "usm-26": {
+  "E_3D": null,
+  "error": "KeyError(np.float64(-1.0))"
+ },
+ "usm-27": {
+  "E_3D": null,
+  "error": "ValueError('Valences cannot be assigned!')"
+ },
+ "usm-28": {
+  "E_3D": null,
+  "error": "KeyError(np.float64(-1.0))"
+ },
+ "usm-30": {
+  "E_3D": 0.6543,
+  "seconds": 132.22717475891113
+ },
+ "usm-31": {
+  "E_3D": 0.5762,
+  "seconds": 93.6872489452362
+ },
+ "usm-34": {
+  "E_3D": 0.3418,
+  "seconds": 22.590763807296753
+ },
+ "usm-37": {
+  "E_3D": 0.8984,
+  "seconds": 20.7133686542511
+ },
+ "usm-38": {
+  "E_3D": null,
+  "error": "ValueError('Valences cannot be assigned!')"
+ },
+ "usm-39": {
+  "E_3D": null,
+  "error": "KeyError(np.float64(-1.0))"
+ },
+ "usm-40": {
+  "E_3D": 0.498,
+  "seconds": 30.413911819458008
+ },
+ "usm-41": {
+  "E_3D": 1.2891,
+  "seconds": 14.856926918029785
+ },
+ "usm-42": {
+  "E_3D": 0.625,
+  "seconds": 108.08702230453491
+ },
+ "usm-43": {
+  "E_3D": null,
+  "error": "KeyError(np.float64(-1.0))"
+ },
+ "usm-45": {
+  "E_3D": 0.5273,
+  "seconds": 52.30700993537903
+ },
+ "usm-46": {
+  "E_3D": 0.4297,
+  "seconds": 175.87621998786926
+ },
+ "usm-47": {
+  "E_3D": null,
+  "error": "KeyError(np.float64(-1.0))"
+ },
+ "usm-48": {
+  "E_3D": null,
+  "error": "ValueError('Valences cannot be assigned!')"
+ },
+ "usm-49": {
+  "E_3D": 0.3809,
+  "seconds": 85.18863916397095
+ },
+ "usm-51": {
+  "E_3D": 0.459,
+  "seconds": 80.618093252182
+ },
+ "usm-52": {
+  "E_3D": 0.5859,
+  "seconds": 105.74225997924805
+ },
+ "usm-53": {
+  "E_3D": 0.2051,
+  "seconds": 44.10841679573059
+ },
+ "usm-54": {
+  "E_3D": 0.5371,
+  "seconds": 32.53076386451721
+ },
+ "usm-55": {
+  "E_3D": 0.5176,
+  "seconds": 142.46374797821045
+ },
+ "usm-56": {
+  "E_3D": null,
+  "error": "KeyError(np.float64(-1.0))"
+ },
+ "usm-57": {
+  "E_3D": 1.0156,
+  "seconds": 36.44472789764404
+ },
+ "usm-58": {
+  "E_3D": null,
+  "error": "KeyError(np.float64(-1.0))"
+ },
+ "usm-59": {
+  "E_3D": 0.7617,
+  "seconds": 15.752219200134277
+ },
+ "usm-60": {
+  "E_3D": 0.3613,
+  "seconds": 31.397910118103027
+ },
+ "usm-62": {
+  "E_3D": 5.0098,
+  "seconds": 21.677704095840454
+ },
+ "usm-63": {
+  "E_3D": 0.4785,
+  "seconds": 40.742218017578125
+ },
+ "usm-64": {
+  "E_3D": null,
+  "error": "KeyError(np.float64(-1.0))"
+ },
+ "usm-65": {
+  "E_3D": 1.25,
+  "seconds": 51.56271934509277
+ },
+ "usm-66": {
+  "E_3D": 0.6641,
+  "seconds": 18.18842387199402
+ },
+ "usm-67": {
+  "E_3D": 0.5664,
+  "seconds": 49.12976813316345
+ },
+ "usm-69": {
+  "E_3D": 0.5664,
+  "seconds": 74.84442639350891
+ },
+ "usm-70": {
+  "E_3D": null,
+  "error": "ValueError('Valences cannot be assigned!')"
+ },
+ "usm-71": {
+  "E_3D": 0.9668,
+  "seconds": 37.72511625289917
+ },
+ "usm-72": {
+  "E_3D": 5.5566,
+  "seconds": 25.708031177520752
+ },
+ "usm-73": {
+  "E_3D": 0.4297,
+  "seconds": 73.41465902328491
+ },
+ "usm-74": {
+  "E_3D": null,
+  "error": "KeyError(np.int64(6))"
+ },
+ "usm-77": {
+  "E_3D": null,
+  "error": "KeyError(np.float64(-1.0))"
+ },
+ "usm-78": {
+  "E_3D": null,
+  "error": "ValueError('Valences cannot be assigned!')"
+ },
+ "usm-80": {
+  "E_3D": 0.6152,
+  "seconds": 74.86280655860901
+ },
+ "usm-81": {
+  "E_3D": 0.5664,
+  "seconds": 282.6191551685333
+ },
+ "usm-82": {
+  "E_3D": 0.5566,
+  "seconds": 54.97932171821594
+ },
+ "usm-83": {
+  "E_3D": null,
+  "error": "ValueError('Valences cannot be assigned!')"
+ },
+ "usm-84": {
+  "E_3D": 0.5664,
+  "seconds": 98.33823704719543
+ },
+ "usm-85": {
+  "E_3D": null,
+  "error": "ValueError('Valences cannot be assigned!')"
+ },
+ "usm-86": {
+  "E_3D": 2.8809,
+  "seconds": 95.57649779319763
+ },
+ "usm-87": {
+  "E_3D": 0.459,
+  "seconds": 138.54748916625977
+ },
+ "usm-88": {
+  "E_3D": 0.8691,
+  "seconds": 124.02820491790771
+ },
+ "usm-90": {
+  "E_3D": 0.4199,
+  "seconds": 29.64107084274292
+ },
+ "usm-91": {
+  "E_3D": null,
+  "error": "KeyError(np.float64(-1.0))"
+ },
+ "usm-92": {
+  "E_3D": 0.5273,
+  "seconds": 62.97083115577698
+ },
+ "usm-93": {
+  "E_3D": null,
+  "error": "KeyError(np.float64(-1.0))"
+ },
+ "usm-94": {
+  "E_3D": 0.4102,
+  "seconds": 77.13018417358398
+ },
+ "usm-95": {
+  "E_3D": 0.5762,
+  "seconds": 54.08392691612244
+ },
+ "usm-96": {
+  "E_3D": 0.332,
+  "seconds": 70.8475399017334
+ },
+ "usm-97": {
+  "E_3D": null,
+  "error": "ValueError('Valences cannot be assigned!')"
+ },
+ "usm-98": {
+  "E_3D": null,
+  "error": "KeyError(np.float64(-1.0))"
+ },
+ "usm-99": {
+  "E_3D": 0.5762,
+  "seconds": 44.53366804122925
+ },
+ "usm-100": {
+  "E_3D": 0.5664,
+  "seconds": 279.586984872818
+ },
+ "usm-101": {
+  "E_3D": 0.4004,
+  "seconds": 83.49369597434998
+ },
+ "usm-102": {
+  "E_3D": 0.4199,
+  "seconds": 49.939271211624146
+ },
+ "usm-103": {
+  "E_3D": 0.5371,
+  "seconds": 215.11526703834534
+ },
+ "usm-105": {
+  "E_3D": 0.8984,
+  "seconds": 54.62463092803955
+ },
+ "usm-106": {
+  "E_3D": 0.5664,
+  "seconds": 85.24702906608582
+ },
+ "usm-107": {
+  "E_3D": 1.4746,
+  "seconds": 68.8660798072815
+ },
+ "usm-108": {
+  "E_3D": null,
+  "error": "ValueError('Valences cannot be assigned!')"
+ },
+ "usm-109": {
+  "E_3D": null,
+  "error": "KeyError(np.float64(-1.0))"
+ },
+ "usm-110": {
+  "E_3D": null,
+  "error": "KeyError(np.float64(-1.0))"
+ },
+ "usm-111": {
+  "E_3D": 0.498,
+  "seconds": 145.73786807060242
+ },
+ "usm-112": {
+  "E_3D": 0.8203,
+  "seconds": 28.901362895965576
+ },
+ "usm-113": {
+  "E_3D": null,
+  "error": "KeyError(np.float64(-1.0))"
+ },
+ "usm-114": {
+  "E_3D": null,
+  "error": "KeyError(np.float64(-1.0))"
+ },
+ "usm-115": {
+  "E_3D": 4.9316,
+  "seconds": 10.194493055343628
+ },
+ "usm-117": {
+  "E_3D": 0.5664,
+  "seconds": 252.46498799324036
+ },
+ "usm-118": {
+  "E_3D": null,
+  "error": "KeyError(np.float64(-1.0))"
+ },
+ "usm-119": {
+  "E_3D": 0.4883,
+  "seconds": 195.05101895332336
+ },
+ "usm-120": {
+  "E_3D": 1.4648,
+  "seconds": 49.0269660949707
+ },
+ "usm-121": {
+  "E_3D": 0.4688,
+  "seconds": 151.67085003852844
+ },
+ "usm-122": {
+  "E_3D": 0.4688,
+  "seconds": 85.85250806808472
+ },
+ "usm-123": {
+  "E_3D": 0.3027,
+  "seconds": 41.20719528198242
+ },
+ "usm-124": {
+  "E_3D": null,
+  "error": "KeyError(np.float64(-1.0))"
+ },
+ "usm-125": {
+  "E_3D": null,
+  "error": "KeyError(np.float64(-1.0))"
+ },
+ "usm-126": {
+  "E_3D": 2.3633,
+  "seconds": 33.703083992004395
+ },
+ "usm-127": {
+  "E_3D": 5.8789,
+  "seconds": 13.38167929649353
+ },
+ "usm-129": {
+  "E_3D": 0.4883,
+  "seconds": 61.72635865211487
+ },
+ "usm-130": {
+  "E_3D": null,
+  "error": "ValueError('Valences cannot be assigned!')"
+ },
+ "usm-132": {
+  "E_3D": null,
+  "error": "KeyError(np.int64(1))"
+ },
+ "usm-134": {
+  "E_3D": 0.459,
+  "seconds": 50.1263370513916
+ },
+ "usm-135": {
+  "E_3D": 0.5664,
+  "seconds": 32.13382697105408
+ },
+ "usm-136": {
+  "E_3D": 0.5273,
+  "seconds": 102.90616989135742
+ },
+ "usm-137": {
+  "E_3D": 1.1328,
+  "seconds": 98.60258102416992
+ },
+ "usm-138": {
+  "E_3D": 2.2656,
+  "seconds": 22.283481121063232
+ },
+ "usm-141": {
+  "E_3D": 0.5859,
+  "seconds": 64.2559266090393
+ },
+ "usm-142": {
+  "E_3D": 0.6055,
+  "seconds": 94.37118697166443
+ },
+ "usm-143": {
+  "E_3D": 0.5566,
+  "seconds": 92.46676111221313
+ },
+ "usm-144": {
+  "E_3D": 0.5664,
+  "seconds": 11.326447010040283
+ },
+ "usm-145": {
+  "E_3D": 0.6348,
+  "seconds": 8.670146703720093
+ },
+ "usm-146": {
+  "E_3D": null,
+  "error": "ValueError('Valences cannot be assigned!')"
+ },
+ "usm-147": {
+  "E_3D": 0.5371,
+  "seconds": 249.53993391990662
+ },
+ "usm-148": {
+  "E_3D": null,
+  "error": "KeyError(np.float64(-1.0))"
+ },
+ "usm-149": {
+  "E_3D": null,
+  "error": "KeyError(np.float64(-1.0))"
+ },
+ "usm-150": {
+  "E_3D": 0.5566,
+  "seconds": 36.0131630897522
+ },
+ "usm-151": {
+  "E_3D": 0.293,
+  "seconds": 74.40123915672302
+ },
+ "usm-153": {
+  "E_3D": 0.498,
+  "seconds": 88.49172687530518
+ },
+ "usm-157": {
+  "E_3D": 0.6348,
+  "seconds": 44.20374917984009
+ },
+ "usm-158": {
+  "E_3D": 1.2305,
+  "seconds": 25.981295824050903
+ },
+ "usm-159": {
+  "E_3D": 0.8398,
+  "seconds": 20.543787240982056
+ },
+ "usm-160": {
+  "E_3D": null,
+  "error": "ValueError('Valences cannot be assigned!')"
+ },
+ "usm-161": {
+  "E_3D": 2.3047,
+  "seconds": 20.996666193008423
+ },
+ "usm-163": {
+  "E_3D": null,
+  "error": "KeyError(np.float64(-1.0))"
+ },
+ "usm-164": {
+  "E_3D": null,
+  "error": "KeyError(np.float64(-1.0))"
+ },
+ "usm-169": {
+  "E_3D": 4.8438,
+  "seconds": 68.29162120819092
+ },
+ "usm-170": {
+  "E_3D": 0.5859,
+  "seconds": 153.82138109207153
+ },
+ "usm-173": {
+  "E_3D": 0.6543,
+  "seconds": 26.590567111968994
+ },
+ "usm-174": {
+  "E_3D": 0.5957,
+  "seconds": 67.40068936347961
+ },
+ "usm-176": {
+  "E_3D": 0.5078,
+  "seconds": 37.65951108932495
+ },
+ "usm-177": {
+  "E_3D": null,
+  "error": "ValueError('Valences cannot be assigned!')"
+ },
+ "usm-178": {
+  "E_3D": null,
+  "error": "ValueError('Valences cannot be assigned!')"
+ },
+ "usm-179": {
+  "E_3D": 1.3965,
+  "seconds": 26.126302003860474
+ },
+ "usm-181": {
+  "E_3D": null,
+  "error": "ValueError('Valences cannot be assigned!')"
+ },
+ "usm-182": {
+  "E_3D": 1.582,
+  "seconds": 14.163993835449219
+ },
+ "usm-183": {
+  "E_3D": 0.3711,
+  "seconds": 174.98573112487793
+ },
+ "usm-184": {
+  "E_3D": 0.5469,
+  "seconds": 45.21043801307678
+ },
+ "usm-186": {
+  "E_3D": 0.459,
+  "seconds": 244.50968599319458
+ },
+ "usm-187": {
+  "E_3D": null,
+  "error": "KeyError(np.float64(-1.0))"
+ },
+ "usm-188": {
+  "E_3D": null,
+  "error": "ValueError('Valences cannot be assigned!')"
+ },
+ "usm-189": {
+  "E_3D": 0.5859,
+  "seconds": 94.62633800506592
+ },
+ "usm-190": {
+  "E_3D": null,
+  "error": "ValueError('Valences cannot be assigned!')"
+ },
+ "usm-191": {
+  "E_3D": null,
+  "error": "KeyError(np.float64(-1.0))"
+ },
+ "usm-192": {
+  "E_3D": 5.8398,
+  "seconds": 13.010589838027954
+ },
+ "usm-195": {
+  "E_3D": 2.4707,
+  "seconds": 19.296610116958618
+ },
+ "usm-196": {
+  "E_3D": 0.6348,
+  "seconds": 22.50767493247986
+ },
+ "usm-198": {
+  "E_3D": 0.4102,
+  "seconds": 92.91250729560852
+ },
+ "usm-199": {
+  "E_3D": 0.5469,
+  "seconds": 10.912267923355103
+ },
+ "usm-200": {
+  "E_3D": 0.6055,
+  "seconds": 102.56014609336853
+ },
+ "usm-201": {
+  "E_3D": 0.332,
+  "seconds": 81.29703307151794
+ },
+ "usm-202": {
+  "E_3D": 0.6641,
+  "seconds": 46.16416692733765
+ },
+ "usm-203": {
+  "E_3D": null,
+  "error": "KeyError(np.float64(-1.0))"
+ },
+ "usm-204": {
+  "E_3D": null,
+  "error": "KeyError(np.float64(-1.0))"
+ },
+ "usm-205": {
+  "E_3D": null,
+  "error": "KeyError(np.float64(-1.0))"
+ },
+ "usm-206": {
+  "E_3D": 0.5469,
+  "seconds": 174.91485285758972
+ },
+ "usm-210": {
+  "E_3D": 0.5762,
+  "seconds": 64.57595920562744
+ }
+}

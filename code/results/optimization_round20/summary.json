@@ -1,0 +1,74 @@
+{
+  "paths_total": 1681,
+  "complete_paths": 1660,
+  "complete_materials": 856,
+  "candidate_counts": {
+    "C2": 108,
+    "Delta_d": 108
+  },
+  "selection": {
+    "C2": "C2__ref-nearest_mean__rho-2p5__p-2__lam-0p1__path-independent",
+    "Delta_d": "D__cut-0p85__ref-nearest_mean__agg-max__path-connected",
+    "selection_split": "official_val_only",
+    "selection_formula": "(Spearman + macro_AP/100)/2"
+  },
+  "test": {
+    "C2": {
+      "paths": 216,
+      "materials": 133,
+      "spearman": 0.7356541516331462,
+      "macro_AP": 83.88139448716807
+    },
+    "Delta_d": {
+      "paths": 216,
+      "materials": 133,
+      "spearman": 0.6816775622477048,
+      "macro_AP": 79.2327090346684
+    },
+    "calibrated_MAE_C2_eV": 0.3368304808262743,
+    "calibrated_MAE_Delta_d_eV": 0.3390146487072311
+  },
+  "paired_differences": {
+    "rho_C2_minus_D": 0.053976589385441365,
+    "rho_CI95": [
+      0.00021791249025084164,
+      0.11467689338682069
+    ],
+    "AP_C2_minus_D": 4.648685452499663,
+    "AP_CI95": [
+      0.24631059665355085,
+      9.316449821755672
+    ],
+    "MAE_C2_minus_D_eV": -0.0021841678809567666,
+    "MAE_CI95": [
+      -0.05027554673373838,
+      0.050715652575722574
+    ]
+  },
+  "primary_verdict": "C2_stronger",
+  "within_material_median_spearman": {
+    "C2": 0.6333333333333333,
+    "Delta_d": 0.6
+  },
+  "within_material_groups": 67,
+  "candidate_stability": {
+    "C2": {
+      "selected_validation_rank_on_train": 3,
+      "top10_overlap": 6,
+      "train_best": "C2__ref-nearest_mean__rho-1p5__p-2__lam-0p03__path-connected",
+      "validation_best": "C2__ref-nearest_mean__rho-2p5__p-2__lam-0p1__path-independent"
+    },
+    "Delta_d": {
+      "selected_validation_rank_on_train": 1,
+      "top10_overlap": 2,
+      "train_best": "D__cut-0p85__ref-nearest_mean__agg-max__path-connected",
+      "validation_best": "D__cut-0p85__ref-nearest_mean__agg-max__path-connected"
+    }
+  },
+  "hashes": {
+    "protocol": "98c6bf099141e47fcd3dde9e13d1e310a5ad45582c8a81cb1c5f7c9845540abc",
+    "feature_code": "4b7316b464084c01bbaba84e4b4d15cabfa6fca0e29455ede9933e4c371abbc7",
+    "evaluation_code": "eb1fca2054eede3592a2a4d6f469d9e051c83b2a96b59103a861fc318e25f470",
+    "features": "648092b53d187714a4a2d759fc95b1f19378cfb868e07a3410ca987d4936149d"
+  }
+}

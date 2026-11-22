@@ -1,0 +1,101 @@
+{
+ "paths": 3179,
+ "by_set": {
+  "confirmation|K": 552,
+  "confirmation|Li": 872,
+  "confirmation|Mg": 473,
+  "confirmation|Na": 460,
+  "discovery|K": 256,
+  "discovery|Li": 326,
+  "discovery|Mg": 78,
+  "discovery|Na": 162
+ },
+ "validation": {
+  "dd_TS_pearson_vs_S1": {
+   "K": 0.5399603270027953,
+   "Li": 0.6710502522720093,
+   "Mg": 0.4575242889986016,
+   "Na": 0.48055642907611
+  },
+  "Ec_TS_pearson_vs_S1_BVSE_cation": {
+   "Ec_TS_r1_nomob": {
+    "K": 0.5514494751202531,
+    "Li": 0.19019845648940234,
+    "Mg": 0.33539210167932,
+    "Na": 0.7082696598236738
+   },
+   "Ec_TS_r1_withmob": {
+    "K": 0.2824268172075225,
+    "Li": 0.9561877808816037,
+    "Mg": 0.34238661098666506,
+    "Na": 0.8772542134355272
+   },
+   "Ec_TS_r2_nomob": {
+    "K": 0.5878285855330037,
+    "Li": 0.17401465542828123,
+    "Mg": 0.5294437272366852,
+    "Na": 0.612334354842223
+   },
+   "Ec_TS_r2_withmob": {
+    "K": 0.5177600715932413,
+    "Li": 0.8663652165544501,
+    "Mg": 0.5267949319957947,
+    "Na": 0.8257428139645285
+   },
+   "Ec_TS_r3_nomob": {
+    "K": 0.5856768307231702,
+    "Li": 0.1270645781736214,
+    "Mg": 0.46250848148300217,
+    "Na": 0.49633006213483216
+   },
+   "Ec_TS_r3_withmob": {
+    "K": 0.5243898364976631,
+    "Li": 0.7334224734541883,
+    "Mg": 0.5190046585911526,
+    "Na": 0.7307254123653961
+   }
+  },
+  "frozen_variant": "r2_withmob"
+ },
+ "PASS_NEB_free(>=3 ions: partial lo95>0 and AUC gain>=2)": {
+  "ions_ok": 4,
+  "pass": true
+ },
+ "PASS_NEB_TS(>=3 ions: partial lo95>0 and AUC gain>=2)": {
+  "ions_ok": 4,
+  "pass": true
+ }
+}
+         set ion                   level  paths  structures  rho_dd  rho_ec  partial  lo95  hi95  AUC_dd  AUC_dd+ec  AUC_gain
+confirmation  Li                NEB_free    872          78   0.659   0.783    0.616 0.516 0.695  74.264     80.610     6.346
+confirmation  Li                  NEB_TS    872          78   0.678   0.784    0.593 0.493 0.684  74.248     79.681     5.433
+confirmation  Li ablation_nearest_charge    872          78   0.659   0.690    0.484 0.389 0.556  74.264     78.775     4.511
+confirmation  Li     ablation_count_only    872          78   0.659   0.801    0.604 0.494 0.677  74.264     76.850     2.586
+confirmation  Na                NEB_free    460          32   0.562   0.664    0.523 0.283 0.675  70.168     77.962     7.794
+confirmation  Na                  NEB_TS    460          32   0.637   0.739    0.611 0.447 0.707  77.039     83.596     6.557
+confirmation  Na ablation_nearest_charge    460          32   0.562   0.545    0.407 0.148 0.559  70.168     76.001     5.834
+confirmation  Na     ablation_count_only    460          32   0.562   0.724    0.557 0.300 0.688  70.168     72.254     2.086
+confirmation   K                NEB_free    552          43   0.554   0.642    0.464 0.330 0.612  75.526     81.812     6.286
+confirmation   K                  NEB_TS    552          43   0.623   0.657    0.430 0.261 0.601  78.641     82.016     3.376
+confirmation   K ablation_nearest_charge    552          43   0.554   0.529    0.301 0.162 0.456  75.526     78.378     2.851
+confirmation   K     ablation_count_only    552          43   0.554   0.592    0.323 0.184 0.511  75.526     79.409     3.883
+confirmation  Mg                NEB_free    473          20   0.544   0.488    0.364 0.310 0.480  67.645     74.671     7.026
+confirmation  Mg                  NEB_TS    473          20   0.650   0.586    0.415 0.257 0.597  83.171     85.300     2.129
+confirmation  Mg ablation_nearest_charge    473          20   0.544   0.339    0.171 0.007 0.338  67.645     70.643     2.998
+confirmation  Mg     ablation_count_only    473          20   0.544   0.556    0.439 0.346 0.581  67.645     72.628     4.983
+   discovery  Li                NEB_free    326          97   0.670   0.696    0.521 0.383 0.634  75.790     76.118     0.328
+   discovery  Li                  NEB_TS    326          97   0.686   0.749    0.621 0.505 0.711  77.958     80.649     2.691
+   discovery  Li ablation_nearest_charge    326          97   0.670   0.591    0.415 0.266 0.544  75.790     77.864     2.074
+   discovery  Li     ablation_count_only    326          97   0.670   0.764    0.577 0.438 0.683  75.790     76.643     0.853
+   discovery  Na                NEB_free    162          35   0.312   0.534    0.467 0.234 0.664  44.323     50.297     5.973
+   discovery  Na                  NEB_TS    162          35   0.482   0.539    0.415 0.177 0.620  64.626     67.148     2.522
+   discovery  Na ablation_nearest_charge    162          35   0.312   0.368    0.266 0.053 0.475  44.323     43.787    -0.536
+   discovery  Na     ablation_count_only    162          35   0.312   0.554    0.482 0.244 0.654  44.323     57.209    12.885
+   discovery   K                NEB_free    256          59   0.569   0.653    0.485 0.241 0.703  72.093     80.813     8.720
+   discovery   K                  NEB_TS    256          59   0.651   0.643    0.448 0.140 0.699  77.233     86.196     8.964
+   discovery   K ablation_nearest_charge    256          59   0.569   0.576    0.362 0.107 0.612  72.093     76.009     3.916
+   discovery   K     ablation_count_only    256          59   0.569   0.647    0.430 0.182 0.678  72.093     77.350     5.257
+   discovery  Mg                NEB_free     78          18   0.323   0.507    0.416 0.211 0.679  57.720     63.144     5.423
+   discovery  Mg                  NEB_TS     78          18   0.484   0.615    0.453 0.190 0.714  72.700     74.819     2.119
+   discovery  Mg ablation_nearest_charge     78          18   0.323   0.402    0.269 0.021 0.601  57.720     60.080     2.360
+   discovery  Mg     ablation_count_only     78          18   0.323   0.492    0.397 0.172 0.606  57.720     61.215     3.494

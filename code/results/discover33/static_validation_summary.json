@@ -1,0 +1,15 @@
+{
+ "n_formulas": 118,
+ "n_fast (\u03c3\u22651e-4)": 11,
+ "base rate": 0.09322033898305085,
+ "n_selected": 10,
+ "true positives": 3,
+ "precision": 0.3,
+ "recall": 0.2727272727272727,
+ "precision of BVSE-only top-k (same k)": 0.2,
+ "AUC -ESB_3D (percolating only)": 0.6445454545454545,
+ "AUC -BVSE": 0.7327952421410365,
+ "Spearman -ESB_3D vs logsig": 0.26553265866971215,
+ "Spearman -BVSE vs logsig": 0.4321063868167033,
+ "n non-percolating ESB": 7
+}

@@ -1,0 +1,22 @@
+{
+ "n": 285,
+ "n families": 87,
+ "n P=1": 210,
+ "median logsig P=1 / P=0": [
+  -4.151821805633334,
+  -7.060480747381382
+ ],
+ "rho(P, logsig)": 0.39767525274792204,
+ "95%": [
+  0.19509120860614468,
+  0.5292374308494577
+ ],
+ "rho(f, logsig)": 0.4177464651727401,
+ "CONFOUND HOLDS ON OBELiX": true,
+ "grouped 5-fold MAE, two-level P predictor": 2.03204682633046,
+ "grouped 5-fold MAE, global mean": 2.097748922406313,
+ "within-family concordance (pairs with different P)": [
+  0.7557034220532319,
+  526
+ ]
+}

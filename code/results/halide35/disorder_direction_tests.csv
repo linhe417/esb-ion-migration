@@ -1,0 +1,4 @@
+system,observation,doi
+Li3ErCl6,"M2-M3 site disorder varied by synthesis: 1.7e-5 to 3.1e-4 S/cm (Schlem 2020, quoted in ACR 2021 full text)",10.1002/aenm.201903719
+Li3-3xHo1+xCl6,"Pnma (x=0.09) 1.3e-3 vs P-3m1 Li3HoCl6 2.9e-4; Li2.73M1.09Cl6 (Pnma) Dy 9.0e-4, Y 7.0e-4, Er 6.4e-4, Tm 8.9e-4, ~10x the trigonal Li3MCl6",10.1002/aenm.202103921
+Li2ZrCl6,"ball-milled 8.1e-4 vs heat-treated 5.7e-6; CHGNet-MD Ea ordered 0.97 eV (hcp) / 0.68 (fcc) vs Zr-disordered 0.28 / 0.31 (Zhong, Ceder 2024 arXiv 2403.08237)",10.48550/arXiv.2403.08237

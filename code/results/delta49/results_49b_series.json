@@ -1,0 +1,40 @@
+{
+ "-ESB_3D": {
+  "per series rho": {
+   "5": 0.2,
+   "10": -0.4,
+   "12": 0.5,
+   "15": 1.0,
+   "17": 0.8,
+   "20": 0.419,
+   "64": 1.0,
+   "138": 1.0
+  },
+  "mean rho": 0.5649010872848083,
+  "n series rho>0": 7,
+  "perm p": 0.0021,
+  "pairs correct": 0.6666666666666666,
+  "n missing": 1
+ },
+ "-DD": {
+  "per series rho": {
+   "5": 1.0,
+   "10": -0.6,
+   "12": 1.0,
+   "15": -0.5,
+   "17": 0.3,
+   "20": 0.21,
+   "64": 0.8,
+   "138": 0.5
+  },
+  "mean rho": 0.3387571730594986,
+  "n series rho>0": 6,
+  "perm p": 0.05,
+  "pairs correct": 0.6666666666666666,
+  "n missing": 1,
+  "PREMISE HOLDS": true
+ },
+ "ESB - DD mean rho": 0.22614391422530966,
+ "n series ESB>DD": 6,
+ "ESB better than DD within series": true
+}

@@ -1,0 +1,72 @@
+{
+ "runs": {
+  "lyc-11": {
+   "kind": "ordered",
+   "D": 2.7215007229289286e-05,
+   "msd_Li": 3.6012615776183647,
+   "melted_new_rule": false,
+   "elements": {
+    "Cl": {
+     "msd_L": 0.630970853982456,
+     "ratio": 0.8172572982989948
+    },
+    "Y": {
+     "msd_L": 0.3793614686689359,
+     "ratio": 0.8461480045195914
+    }
+   }
+  },
+  "lyc-12": {
+   "kind": "ordered",
+   "D": 1.7722271695983475e-05,
+   "msd_Li": 2.833615237489131,
+   "melted_new_rule": false,
+   "elements": {
+    "Cl": {
+     "msd_L": 0.5967802025064326,
+     "ratio": 1.0221646688227863
+    },
+    "Y": {
+     "msd_L": 0.337587278960183,
+     "ratio": 0.9143313355791134
+    }
+   }
+  },
+  "lyc-21": {
+   "kind": "disordered",
+   "D": 2.204176727918893e-05,
+   "msd_Li": 3.4320289692048975,
+   "melted_new_rule": false,
+   "elements": {
+    "Cl": {
+     "msd_L": 0.6459224507460153,
+     "ratio": 1.0952859843225826
+    },
+    "Y": {
+     "msd_L": 0.47923513063624334,
+     "ratio": 1.2088528068663293
+    }
+   }
+  },
+  "lyc-22": {
+   "kind": "disordered",
+   "D": 9.077796062331446e-06,
+   "msd_Li": 1.7490729919781236,
+   "melted_new_rule": false,
+   "elements": {
+    "Cl": {
+     "msd_L": 0.48128764334548885,
+     "ratio": 0.9884702273627325
+    },
+    "Y": {
+     "msd_L": 0.4218665519732657,
+     "ratio": 1.341547589904455
+    }
+   }
+  }
+ },
+ "ratio mean(D_dis)/mean(D_ord)": 0.6925110751202763,
+ "min(D_dis) > max(D_ord)": false,
+ "any melted (void, rerun at 700 K)": false,
+ "CONTINUE": false
+}

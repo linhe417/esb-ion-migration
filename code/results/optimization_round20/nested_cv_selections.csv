@@ -1,0 +1,11 @@
+outer_fold,family,candidate,inner_train_paths,inner_train_materials,inner_val_paths,inner_val_materials,outer_paths,outer_materials,validation_selection_score,validation_spearman,validation_macro_AP
+0,C2,C2__ref-nearest_mean__rho-1__p-2__lam-0p03__path-straight,976,509,398,191,286,156,0.6685553329092937,0.5847389063649338,75.23717594536535
+0,Delta_d,D__cut-1__ref-nearest_mean__agg-max__path-straight,976,509,398,191,286,156,0.6717555052167969,0.5857069860961784,75.78040243374156
+1,C2,C2__ref-pooled_mean__rho-2p5__p-2__lam-0p3__path-connected,1038,519,314,180,308,157,0.7476089498797438,0.696462172504581,79.87557272549067
+1,Delta_d,D__cut-1p15__ref-nearest_mean__agg-max__path-connected,1038,519,314,180,308,157,0.7740897177772258,0.7162861774815131,83.18932580729384
+2,C2,C2__ref-nearest_mean__rho-1p5__p-2__lam-0p3__path-straight,959,487,355,185,346,184,0.7766305941522482,0.7132699070063114,83.99912812981852
+2,Delta_d,D__cut-0p85__ref-nearest_mean__agg-top2_mean__path-connected,959,487,355,185,346,184,0.768001494004336,0.7002955842079711,83.57074038007009
+3,C2,C2__ref-nearest_mean__rho-1p5__p-2__lam-0p03__path-straight,996,513,283,159,381,184,0.7644281085905754,0.6886303158398552,84.02259013412956
+3,Delta_d,D__cut-1__ref-nearest_mean__agg-max__path-straight,996,513,283,159,381,184,0.7271324189169851,0.6539998581066127,80.02649797273575
+4,C2,C2__ref-pooled_mean__rho-2p5__p-2__lam-0p1__path-connected,1018,522,303,159,339,175,0.7449175469900045,0.7029741794325826,78.68609145474262
+4,Delta_d,D__cut-1__ref-nearest_mean__agg-top2_mean__path-straight,1018,522,303,159,339,175,0.7398266716686646,0.6716060896783298,80.80472536589993

@@ -1,0 +1,23 @@
+{
+  "passed": true,
+  "paths": 1681,
+  "complete_paths": 1660,
+  "C2_candidates": 108,
+  "Delta_d_candidates": 108,
+  "unique_C2_candidates": 108,
+  "unique_Delta_d_candidates": 108,
+  "compute_errors": 0,
+  "all_complete_features_finite": true,
+  "split_material_overlap": {
+    "train_val": 0,
+    "train_test": 0,
+    "val_test": 0
+  },
+  "max_connected_solver_error": 0.0,
+  "max_layer_reversal_error": 0.0,
+  "max_path_order_violation": 0.0,
+  "fixed_path_recomputation_error": 2.220446049250313e-16,
+  "selection_locked_to_validation": true,
+  "primary_verdict": "C2_stronger",
+  "round19_shared_geometry_checks_passed": true
+}

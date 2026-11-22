@@ -1,0 +1,38 @@
+{
+ "structures_with_D1000": 85,
+ "nonpositive_D_rows_dropped": 58,
+ "errors": {},
+ "nonpercolating_C2_3D": 15,
+ "nonpercolating_dd_3D": 6,
+ "nonpercolating_hop_3D": 15,
+ "nonpercolating_Ec_3D": 15,
+ "logD_quantiles": {
+  "0.0": -9.86,
+  "0.25": -7.95,
+  "0.5": -5.76,
+  "0.75": -4.9,
+  "1.0": -3.75
+ },
+ "PRIMARY |rho(C2_3D)| - |rho(dd_3D)|": {
+  "point": -0.022965643395143537,
+  "lo95": -0.1336447525228219,
+  "hi95": 0.10782104183456065,
+  "pass": false
+ },
+ "secondary |rho(C2_3D)| - |rho(hop_3D)|": {
+  "lo95": -0.2895064125114019,
+  "hi95": 0.09332721050802734
+ },
+ "secondary partial rho(C2_3D, logD | dd_3D)": {
+  "point": -0.017758687715762087,
+  "lo95": -0.2571940388691658,
+  "hi95": 0.22766701351221694
+ },
+ "descriptive_Ea_subset": {
+  "n": 17,
+  "rho_C2_3D_vs_Ea": 0.1974249298115694,
+  "rho_dd_3D_vs_Ea": 0.14460784313725492,
+  "rho_hop_3D_vs_Ea": 0.0846106842049583,
+  "rho_Ec_3D_vs_Ea": 0.19497244621142568
+ }
+}

@@ -1,0 +1,13 @@
+{
+  "paths": 1681,
+  "C2_candidates": 108,
+  "Delta_d_candidates": 108,
+  "errors": 0,
+  "wall_seconds": 16.964652750000823,
+  "hashes": {
+    "protocol": "98c6bf099141e47fcd3dde9e13d1e310a5ad45582c8a81cb1c5f7c9845540abc",
+    "code": "4b7316b464084c01bbaba84e4b4d15cabfa6fca0e29455ede9933e4c371abbc7",
+    "round19_archive": "b7a99d89337902e9e1da319f57547170fdb132bf15bf6ffef03a0140e2207d7f",
+    "round19_oxidation": "cb6c7b0d740ab600542f896c5435f6e3a61c59823d10c9f4a527ef5e1a6effca"
+  }
+}

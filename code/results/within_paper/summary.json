@@ -1,0 +1,24 @@
+{
+ "units_all": 997,
+ "papers_ge3": 103,
+ "papers_excluded_mixed_class": 2,
+ "H4_papers_dropped_mixed_spacegroup": 9,
+ "H1_quadratic": {
+  "linear_coef": 3.8787485874491168,
+  "quadratic_coef": -67.3690086508981,
+  "quad_lo95": -264.2970991675153,
+  "quad_hi95": 2.1027764695299656,
+  "note": "Li fraction and log sigma demeaned within paper; quadratic < 0 means an interior optimum"
+ },
+ "series_units": 617,
+ "series_papers": 101,
+ "class_papers": {
+  "oxide / oxyanion": 70,
+  "sulfide / thioanion": 27,
+  "halide (no O/S)": 3,
+  "mixed O/S": 1
+ },
+ "supported": [
+  "H1_Li_fraction"
+ ]
+}
