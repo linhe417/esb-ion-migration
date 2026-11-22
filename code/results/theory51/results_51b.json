@@ -1,0 +1,87 @@
+{
+ "UMA-dev": {
+  "n": 1999,
+  "has chem": true,
+  "P1 original (m | Cmax)": 0.3855414484154923,
+  "M1 partial rho(y, m | Cmax, Ecb, hop)": {
+   "est": 0.2979706784810753,
+   "95%": [
+    0.22586335547655703,
+    0.3575573750125957
+   ]
+  },
+  "descriptive: rho(m, Ecb | Cmax) within-ion pooled": 0.4089214727922386,
+  "descriptive: rho(m, hop | Cmax) within-ion pooled": 0.013823757403007089,
+  "M2 (+chem dummies, report only)": {
+   "est": 0.30615800305291335,
+   "95%": [
+    0.24335274104064566,
+    0.36459735593017967
+   ]
+  }
+ },
+ "UMA-final": {
+  "n": 1180,
+  "has chem": true,
+  "P1 original (m | Cmax)": 0.304257153753685,
+  "M1 partial rho(y, m | Cmax, Ecb, hop)": {
+   "est": 0.2369809993752944,
+   "95%": [
+    0.1348805069328153,
+    0.3358736477626849
+   ]
+  },
+  "descriptive: rho(m, Ecb | Cmax) within-ion pooled": 0.35777068879713586,
+  "descriptive: rho(m, hop | Cmax) within-ion pooled": 0.001166064045697166,
+  "M2 (+chem dummies, report only)": {
+   "est": 0.24313654035666304,
+   "95%": [
+    0.14772404460853714,
+    0.3427689790037943
+   ]
+  }
+ },
+ "LiTraj": {
+  "n": 1681,
+  "has chem": true,
+  "P1 original (m | Cmax)": 0.09285057762463242,
+  "M1 partial rho(y, m | Cmax, Ecb, hop)": {
+   "est": 0.16080743945433204,
+   "95%": [
+    0.10198663371887974,
+    0.2155056247245064
+   ]
+  },
+  "descriptive: rho(m, Ecb | Cmax) within-ion pooled": 0.08852839792681996,
+  "descriptive: rho(m, hop | Cmax) within-ion pooled": -0.26478937948872316,
+  "M2 (+chem dummies, report only)": {
+   "est": 0.14577516086938572,
+   "95%": [
+    0.08985427071521102,
+    0.20436347899005933
+   ]
+  }
+ },
+ "Lit": {
+  "n": 424,
+  "has chem": true,
+  "P1 original (m | Cmax)": 0.1355193041621628,
+  "M1 partial rho(y, m | Cmax, Ecb, hop)": {
+   "est": -0.0070142732688048635,
+   "95%": [
+    -0.11950690424064753,
+    0.10597317406013583
+   ]
+  },
+  "descriptive: rho(m, Ecb | Cmax) within-ion pooled": 0.29500503468067873,
+  "descriptive: rho(m, hop | Cmax) within-ion pooled": -0.09936000446219245,
+  "M2 (+chem dummies, report only)": {
+   "est": -0.01988760773442459,
+   "95%": [
+    -0.13287012374220492,
+    0.09724620288771764
+   ]
+  }
+ },
+ "VERDICT M1 robust (>=2 of 3 lo>0, none hi<0)": true
+}

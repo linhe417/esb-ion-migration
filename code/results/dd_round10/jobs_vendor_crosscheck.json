@@ -1,0 +1,21 @@
+{
+ "n_jobs": 2,
+ "jobs": [
+  {
+   "name": "254046",
+   "seed": 17,
+   "cif": "experiments/dd_round10/cif/254046_s17.cif",
+   "formula": "Li2La3Ti4AlO15",
+   "n_atoms": 100,
+   "n_Li": 8
+  },
+  {
+   "name": "Se_Sn000",
+   "seed": 17,
+   "cif": "experiments/dd_round10/cif/Se_Sn000_s17.cif",
+   "formula": "Li6PSe5I",
+   "n_atoms": 104,
+   "n_Li": 48
+  }
+ ]
+}

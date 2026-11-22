@@ -1,0 +1,9 @@
+{
+  "archive_sha256": "b7a99d89337902e9e1da319f57547170fdb132bf15bf6ffef03a0140e2207d7f",
+  "protocol_sha256": "e131d4775d682c2ea52a17f4626a0299025bfa03f2cf4d1d2037ada4c2d31c41",
+  "code_sha256": "7ec3ba310e57a6dda13e6b07bcb3129bff9fd607ace23d9eb2a755d819729fd0",
+  "oxidation_sha256": "cb6c7b0d740ab600542f896c5435f6e3a61c59823d10c9f4a527ef5e1a6effca",
+  "jobs": 1681,
+  "errors": 0,
+  "wall_seconds": 8.416963000003307
+}

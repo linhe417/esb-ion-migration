@@ -1,0 +1,35 @@
+{
+ "n records": 163,
+ "excluded (sequential)": {
+  "E1 ESB missing/non-percolating": 8,
+  "E2 BVSE missing": 3,
+  "E3 min Li-Li < 2.0 A": 59,
+  "E4 redox TM": 5
+ },
+ "n pool": 88,
+ "fits (logsig ~ x)": {
+  "ESB": {
+   "slope": -1.0331969020817362,
+   "intercept": -4.664487152194304,
+   "slope 95%": [
+    -4.050921925342126,
+    0.9324623194835175
+   ]
+  },
+  "BVSE": {
+   "slope": -0.6846129322600736,
+   "intercept": -4.34442228129982,
+   "slope 95%": [
+    -1.8024799935061693,
+    0.030089703710440154
+   ]
+  }
+ },
+ "residual SD": {
+  "ESB": 1.8424615973830203,
+  "BVSE": 1.9730985019962441
+ },
+ "n main list (before cap)": 19,
+ "n fill": 0,
+ "n secondary (ESB only)": 20
+}

@@ -1,0 +1,100 @@
+funnel {'pool (ESB_3D finite)': 1499, 'C1 ESB top 15%': 224, '+C2 BVSE < 0.5 eV': 71, '+C3 hop ≤ 5 Å': 64, '+C4 no toxic/radioactive': 59, '+C5 geometry ok': 56}
+novelty counts in shortlist {'not reported (local DBs)': 32, 'known': 13, 'related system known': 11}
+
+known conductors under the same rules:
+              known material_id  C2_3D  esb_rank  BVSE_E3D  hop_3D  passes_C1_C3
+               LLZO   mp-942733  0.055     0.199     0.527   2.667         False
+                LTP   mp-759793    NaN       NaN       NaN     NaN         False
+           Li3InCl6   mp-676109  0.101     0.318     0.430   6.325         False
+                LTP    mp-25840    NaN       NaN       NaN     NaN         False
+argyrodite Li6PS5Cl   mp-985592  0.010     0.094     0.293   3.970          True
+                LTP    mp-18640  0.216     0.562     0.537   6.093         False
+                LTP   mp-776502    NaN       NaN       NaN     NaN         False
+                LTP   mp-774579  0.452     0.785     0.498   6.301         False
+             Li3PS4   mp-985583  0.003     0.083     0.508   3.800         False
+             Li3PS4  mp-1097036  0.106     0.330     0.488   3.910         False
+           Li3InCl6  mp-1111288  0.080     0.265     0.488   4.347         False
+            Li4GeS4  mp-1222529  0.028     0.133     0.635   3.679         False
+             Li3PO4    mp-13725  0.080     0.263     1.045   3.001         False
+               Li3N     mp-2251  0.031     0.142     0.195   2.839          True
+               Li3N     mp-2341 -0.075     0.007     0.762   2.251         False
+                LTP    mp-26884    NaN       NaN       NaN     NaN         False
+             Li3PO4     mp-2878  0.099     0.309     0.801   3.028         False
+           Li7P3S11   mp-641703  0.040     0.165     0.459   3.874         False
+                LTP   mp-759377    NaN       NaN       NaN     NaN         False
+                LTP   mp-772524    NaN       NaN       NaN     NaN         False
+                LTP   mp-773017    NaN       NaN       NaN     NaN         False
+                LTP   mp-773843    NaN       NaN       NaN     NaN         False
+                LTP   mp-774539    NaN       NaN       NaN     NaN         False
+            Li4GeS4  mp-1222582 -0.002     0.069     0.430   3.569          True
+             Li3PS4  mp-2646995  0.144     0.436     0.342   3.785         False
+            Li4GeS4    mp-30249  0.025     0.129     0.615   3.683         False
+                LTP   mp-762322  0.190     0.515     0.332   6.280         False
+
+shortlist (not "known"):
+material_id      formula    chem  n_atoms  n_Li  C2_3D  esb_rank  Ec_3D  hop_3D  BVSE_E3D  dft_min_Em  dft_hops  min_LiLi                  novelty  exp_n  exp_logsig_max  in_kahle_aimd
+  mp-551740      C1Li4O4   oxide        9     4 -0.101     0.004 -0.043   2.626     0.283         NaN       NaN     2.507 not reported (local DBs)    NaN             NaN          False
+  mp-550498      C1Li4O4   oxide        9     4 -0.083     0.005 -0.037   2.640     0.273         NaN       NaN     2.488 not reported (local DBs)    NaN             NaN          False
+  mp-557142        Li4S2 sulfide        6     4 -0.081     0.006 -0.006   2.619     0.410         NaN       NaN     2.244 not reported (local DBs)    NaN             NaN          False
+    mp-1153        Li2S1 sulfide        3     2 -0.056     0.013 -0.002   2.835     0.420         NaN       NaN     2.835 not reported (local DBs)    NaN             NaN          False
+ mp-1029592    Li24N16Y8 nitride       48    24 -0.052     0.017 -0.006   2.494     0.469         NaN       NaN     2.372 not reported (local DBs)    NaN             NaN          False
+    mp-9059   K1Li6O6Ta1   oxide       14     6 -0.051     0.018 -0.007   2.603     0.381         NaN       NaN     2.434 not reported (local DBs)    NaN             NaN          False
+   mp-23582   Bi1K1Li6O6   oxide       14     6 -0.050     0.019 -0.007   2.605     0.342         NaN       NaN     2.432 not reported (local DBs)    NaN             NaN          False
+    mp-1960        Li2O1   oxide        3     2 -0.047     0.021 -0.008   2.327     0.303         NaN       NaN     2.327 not reported (local DBs)    NaN             NaN          False
+  mp-768966    B8Li40O32   oxide       80    40 -0.038     0.027 -0.002   2.582     0.420         NaN       NaN     2.250     related system known    NaN             NaN          False
+ mp-1180721      C1Li4O4   oxide        9     4 -0.036     0.029 -0.012   3.537     0.293         NaN       NaN     2.371 not reported (local DBs)    NaN             NaN          False
+ mp-1211674      F6Li3P1  halide       10     3 -0.031     0.031 -0.011   4.061     0.420         NaN       NaN     2.683 not reported (local DBs)    NaN             NaN          False
+  mp-755346     B2Li10O8   oxide       20    10 -0.018     0.041  0.003   2.448     0.254         NaN       NaN     2.305     related system known    NaN             NaN          False
+  mp-768967    B8Li40O32   oxide       80    40 -0.011     0.048 -0.003   2.459     0.264       0.206       1.0     2.345     related system known    NaN             NaN          False
+  mp-605853      C1Li4O4   oxide        9     4 -0.009     0.050 -0.001   2.357     0.322         NaN       NaN     2.270 not reported (local DBs)    NaN             NaN          False
+  mp-721255 Li20O24P4Si2   oxide       50    20 -0.008     0.055 -0.006   2.692     0.449         NaN       NaN     2.394     related system known    NaN             NaN          False
+  mp-721249 Ge2Li20O24P4   oxide       50    20 -0.006     0.059 -0.003   2.780     0.449         NaN       NaN     2.455     related system known    NaN             NaN          False
+  mp-768747 B4Bi2Li14O16   oxide       36    14 -0.005     0.062  0.002   2.866     0.371         NaN       NaN     2.377 not reported (local DBs)    NaN             NaN          False
+  mp-768921    B8Li32O28   oxide       68    32 -0.004     0.063 -0.006   2.435     0.342       0.127       1.0     2.238     related system known    NaN             NaN          False
+ mp-1176851   Li14Nb2S12 sulfide       28    14 -0.003     0.065 -0.003   2.988     0.420       0.119       2.0     2.581 not reported (local DBs)    NaN             NaN          False
+ mp-1211885     F6Li3Nb1  halide       10     3 -0.002     0.067 -0.000   4.595     0.156         NaN       NaN     3.354 not reported (local DBs)    NaN             NaN          False
+    mp-1125        Li8S4 sulfide       12     8 -0.002     0.068 -0.000   2.919     0.488         NaN       NaN     2.795 not reported (local DBs)    NaN             NaN          False
+  mp-768990   Li28Nb4S24 sulfide       56    28  0.002     0.081 -0.002   3.214     0.352       0.233       1.0     2.646 not reported (local DBs)    NaN             NaN          False
+ mp-1236870     F6Li3Ta1  halide       10     3  0.003     0.082 -0.002   4.093     0.352         NaN       NaN     3.118 not reported (local DBs)    NaN             NaN          False
+  mp-549565      C1Li4O4   oxide        9     4  0.004     0.084 -0.042   2.811     0.312         NaN       NaN     2.545 not reported (local DBs)    NaN             NaN          False
+  mp-753546   Li16S12Ti2 sulfide       30    16  0.011     0.095 -0.000   3.727     0.400         NaN       NaN     2.746 not reported (local DBs)    NaN             NaN          False
+    mp-4586    Al2Li2Te4 sulfide        8     2  0.012     0.099  0.001   4.352     0.225         NaN       NaN     4.352 not reported (local DBs)    NaN             NaN          False
+  mp-550320      C1Li4O4   oxide        9     4  0.013     0.101 -0.011   2.821     0.332         NaN       NaN     2.422 not reported (local DBs)    NaN             NaN          False
+  mp-753520   Bi4Li12S12 sulfide       28    12  0.013     0.104  0.000   3.395     0.488       0.154       1.0     2.945 not reported (local DBs)    NaN             NaN          False
+   mp-20782    In2Li2Te4 sulfide        8     2  0.015     0.107  0.000   4.530     0.264         NaN       NaN     4.530 not reported (local DBs)    NaN             NaN          False
+ mp-1211531     F6Li3Ta1  halide       10     3  0.015     0.108  0.002   4.633     0.400         NaN       NaN     2.922 not reported (local DBs)    NaN             NaN          False
+  mp-550593      C1Li4O4   oxide        9     4  0.015     0.109 -0.046   2.946     0.283         NaN       NaN     2.582 not reported (local DBs)    NaN             NaN          False
+  mp-768960    B8Li40O32   oxide       80    40  0.016     0.110 -0.001   2.619     0.420       0.306       1.0     2.323     related system known    NaN             NaN          False
+  mp-756811     Li8S8Ti2 sulfide       18     8  0.019     0.114  0.000   3.450     0.478       0.465       1.0     2.973 not reported (local DBs)    NaN             NaN          False
+  mp-769040   Bi8Li40O32   oxide       80    40  0.020     0.115  0.003   2.591     0.488         NaN       NaN     2.395     related system known    NaN             NaN          False
+  mp-721238 Li20O24P4Sn2   oxide       50    20  0.020     0.116 -0.004   2.951     0.488         NaN       NaN     2.298     related system known    NaN             NaN          False
+  mp-549207      C1Li4O4   oxide        9     4  0.021     0.119 -0.071   3.122     0.156         NaN       NaN     2.275 not reported (local DBs)    NaN             NaN          False
+   mp-28122    Cl8Gd2Li2  halide       12     2  0.024     0.124  0.000   4.617     0.478         NaN       NaN     4.615 not reported (local DBs)    NaN             NaN          False
+  mp-546202      C1Li4O4   oxide        9     4  0.024     0.125 -0.041   2.949     0.254         NaN       NaN     2.566 not reported (local DBs)    NaN             NaN          False
+ mp-1198930 Ga4Li4O24Se8   mixed       40     4  0.025     0.127 -0.003   4.651     0.322         NaN       NaN     4.651 not reported (local DBs)    NaN             NaN          False
+ mp-1239225 Li14O16P2Si2   oxide       34    14  0.028     0.133  0.008   2.987     0.332       0.700       1.0     2.296     related system known    NaN             NaN          False
+  mp-555320      C2Li8O8   oxide       18     8  0.031     0.141  0.004   2.847     0.352         NaN       NaN     2.569 not reported (local DBs)    NaN             NaN          False
+  mp-768197     Li5S4Sb1 sulfide       10     5  0.032     0.144  0.000   3.684     0.215         NaN       NaN     2.826     related system known    NaN             NaN          False
+  mp-766575   Li32S24Ti4 sulfide       60    32  0.034     0.149 -0.001   3.171     0.342       0.108       2.0     2.761 not reported (local DBs)    NaN             NaN          False
+
+known compounds that passed (controls):
+material_id    formula  C2_3D  BVSE_E3D  exp_logsig_max  in_kahle_aimd
+  mp-557964    Li9N1S3 -0.056     0.420          -6.081          False
+   mp-14495  Li12O8Zn2 -0.056     0.352          -8.027           True
+    mp-7535  Al2Li10O8 -0.030     0.449          -9.301          False
+ mp-1211324  Li28P4S24 -0.029     0.303          -3.959          False
+   mp-27453   Li7O6Sb1 -0.007     0.488          -7.174          False
+ mp-1222582 Ge4Li16S16 -0.002     0.430          -4.280          False
+  mp-985585   Cl1Li3O1  0.009     0.498          -1.602          False
+    mp-4556   Li8O16S4  0.010     0.400         -13.854          False
+  mp-985592 Cl1Li6P1S5  0.010     0.293          -1.670          False
+  mp-570935      I2Li2  0.011     0.264          -6.513          False
+  mp-775806 Li24S24Sb8  0.021     0.244          -7.000          False
+    mp-4855 Li12O24Se6  0.028     0.469             NaN           True
+ mp-1177520   Li3S3Sb1  0.029     0.156          -7.000          False
+
+rejected by geometry:
+material_id    formula  C2_3D  BVSE_E3D  min_LiLi  min_any
+    mp-2251      Li3N1  0.031     0.195     2.084    1.927
+   mp-37207  Ga2Li10O8 -0.024     0.381     2.148    1.890
+   mp-28548 Ge2Li16O12  0.023     0.440     2.173    1.753

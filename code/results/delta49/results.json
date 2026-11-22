@@ -1,0 +1,102 @@
+{
+ "n": 159,
+ "errors": 0,
+ "n dd_3D non-percolating/missing": 7,
+ "median seconds": 7.0135908126831055,
+ "C0 within-family (logsig)": {
+  "ESB": {
+   "C0": 0.6092972918554314,
+   "95%": [
+    0.4456609282190678,
+    0.7621212121212119
+   ],
+   "n families": 22,
+   "n pairs": 970
+  },
+  "DD": {
+   "C0": 0.6343602134299808,
+   "95%": [
+    0.47069817779120104,
+    0.782368997281788
+   ],
+   "n families": 22,
+   "n pairs": 970
+  },
+  "ESB_steric": {
+   "C0": 0.5745998187858653,
+   "95%": [
+    0.4106060606060606,
+    0.7276390566797544
+   ],
+   "n families": 22,
+   "n pairs": 970
+  },
+  "ESB_elec": {
+   "C0": 0.632276250880902,
+   "95%": [
+    0.457984496124031,
+    0.800469520789288
+   ],
+   "n families": 22,
+   "n pairs": 970
+  },
+  "BVSE": {
+   "C0": 0.3525999194603846,
+   "95%": [
+    0.191993858854324,
+    0.5189393939393939
+   ],
+   "n families": 22,
+   "n pairs": 970
+  },
+  "neg_vol": {
+   "C0": 0.6051243330313099,
+   "95%": [
+    0.4331350045303534,
+    0.7884576663646431
+   ],
+   "n families": 22,
+   "n pairs": 970
+  }
+ },
+ "A(DD, ESB)": {
+  "A": 0.548610188261351,
+  "95%": [
+   0.3899848484848485,
+   0.7088914510112491
+  ],
+  "n pairs": 963
+ },
+ "C0(ESB) - C0(DD)": {
+  "est": -0.02506292157454948,
+  "95%": [
+   -0.23117877277761004,
+   0.18337121212121205
+  ]
+ },
+ "VERDICT DD equivalent to ESB within family": false,
+ "VERDICT ESB better than DD within family": false,
+ "secondary A(DD, ESB_steric)": 0.4615503875968992,
+ "secondary C_vol (lower descriptor <-> larger volume)": {
+  "DD": 0.3888631324329772,
+  "ESB": 0.41618961230934626
+ },
+ "secondary C0 on pairs with different Li content": {
+  "ESB": 0.7032859305586578,
+  "DD": 0.64822673913583
+ },
+ "secondary C0 on pairs with same Li content": {
+  "ESB": 0.46924923195084484,
+  "DD": 0.6076420890937021
+ },
+ "secondary largest family": {
+  "group": "20",
+  "n": 43,
+  "ESB": 0.6378737541528239,
+  "DD": 0.5559246954595792,
+  "ESB_steric": 0.6411960132890365,
+  "neg_vol": 0.34606866002214837,
+  "A(DD, ESB)": 0.6722037652270211
+ },
+ "descriptive Spearman (all) DD vs ESB": 0.7175930672024823
+}

@@ -1,0 +1,35 @@
+{
+ "structures_in_S1": 176,
+ "excluded": [],
+ "analysed": 176,
+ "groups_chem_system": 134,
+ "low_barrier_fraction_E_min": 0.5909090909090909,
+ "dd_struct_3D_nonpercolating": 20,
+ "dd_struct_3D_missing_in_S3": 0,
+ "T0_chosen_path_dd_column": "dd(TS_d),all",
+ "S6_UMA_vs_DFT": {
+  "all_ions": {
+   "paths": 189,
+   "MAE_eV": 0.07928571428571428,
+   "spearman": NaN
+  },
+  "Li_structures_in_S1": {
+   "paths": 55,
+   "MAE_eV": 0.07277777777777777,
+   "spearman": NaN
+  }
+ },
+ "T2_modes_passing_(>=2_models_widened_lo>0)": [
+  "+all13",
+  "+author_dd"
+ ],
+ "T1_passing_E_min": [
+  "dd_struct_3D_S3",
+  "dd_path_min",
+  "Li_density_A3_inv",
+  "Li_first_shell_distortion",
+  "Li_X_first_shell_mean_A",
+  "Li_environment_entropy",
+  "Li_hop_graph_entropy_rate"
+ ]
+}

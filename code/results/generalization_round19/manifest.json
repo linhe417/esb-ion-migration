@@ -1,0 +1,31 @@
+{
+  "experiment": "generalization_round19",
+  "date": "2026-11-12",
+  "source": {
+    "dataset": "LiTraj nebDFT2k",
+    "official_repository": "https://github.com/AIRI-Institute/LiTraj",
+    "paper_doi": "10.1038/s41524-025-01571-z",
+    "download_url": "https://bs3u.obs.ru-moscow-1.hc.sbercloud.ru/litraj/nebDFT2k.zip"
+  },
+  "hashes": {
+    "PROTOCOL.md": "e131d4775d682c2ea52a17f4626a0299025bfa03f2cf4d1d2037ada4c2d31c41",
+    "REPORT.md": "72cda3a5908e9a8081add366b3f436ac75d10aeac3c39d94e225b7ab46784eff",
+    "audit_input.py": "ed3f821ead4cf77abaa95f3f3a7eb3c2b9dbf9b44302d4738c67b8bbe7dcbc9f",
+    "assign_oxidation.py": "83be5eddd3d6e33b1505dab7a5a6b6303d1a9c1566e2180f6208648a266fbcdb",
+    "compute.py": "7ec3ba310e57a6dda13e6b07bcb3129bff9fd607ace23d9eb2a755d819729fd0",
+    "check.py": "22db6f60ab4387e9ada732baab0a6ebdf0a15a34e1564dafeb1507a4565af85d",
+    "evaluate.py": "227e84dcb56f65b34c2cceb246c53ca4fd393045c883fca56477ed2e7821a248",
+    "input_audit.json": "c149a47c3b7899bbe7c6b801d1cd9f6a16c231108eb2125352f560d18ffa0b2c",
+    "oxidation.json": "cb6c7b0d740ab600542f896c5435f6e3a61c59823d10c9f4a527ef5e1a6effca",
+    "features.csv": "ed64c462a12e3da976a52f8ccc2e5c806f9796de85294b1f37ab3464c3c63e32",
+    "metrics.csv": "84bed17280a1cf1af1de3aec5f94036bd069ed9396f6d3ec9106a80adc79321e",
+    "bootstrap_summary.csv": "8239217292735bb3bcf57a2743b1a62a3e87b718b648d3ecc0fc244056cf7f5a",
+    "within_material_metrics.csv": "2d37ea0e7b263de8d3ad810901d21af6506f484d6a5bd55b8f2339a30258e22e",
+    "calibration_metrics.csv": "d5567730fbd569dc14dd10a98283b62bc8e8e80d257539b9ab82c3eea0e4a442",
+    "calibration_bootstrap.csv": "118466409c96763310fa70e342f1aae0a124c87472f4d7aa63e8982edec48fa1",
+    "checks.json": "aa4380180e3abefeed7dbf198c80ef49450dc842bf961b39d08beb4c50e4dc39",
+    "summary.json": "51d1c3cf92452d4e48faf298d77823c06f3ed36d4541cc185d105c59c8e79502",
+    "compute_manifest.json": "dec6110af446456d36beec7b837b4a825fb4c243479934b9b9c7f0b2943a47cf",
+    "raw/nebDFT2k.zip": "b7a99d89337902e9e1da319f57547170fdb132bf15bf6ffef03a0140e2207d7f"
+  }
+}

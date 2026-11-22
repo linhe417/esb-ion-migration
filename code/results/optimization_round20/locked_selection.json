@@ -1,0 +1,6 @@
+{
+  "C2": "C2__ref-nearest_mean__rho-2p5__p-2__lam-0p1__path-independent",
+  "Delta_d": "D__cut-0p85__ref-nearest_mean__agg-max__path-connected",
+  "selection_split": "official_val_only",
+  "selection_formula": "(Spearman + macro_AP/100)/2"
+}

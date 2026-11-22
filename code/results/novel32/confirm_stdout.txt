@@ -1,0 +1,36 @@
+{
+ "level": 0.95,
+ "chosen": [],
+ "verdict": {}
+}
+      set       variant confirmatory    rho     I1  d_vs_I1      lo      hi     AUC  within_d  within_lo  within_hi      n
+  UMA-dev           I2a        False 0.7814 0.7813   0.0000 -0.0026  0.0020 84.5446    0.0010    -0.0087     0.0137    NaN
+  UMA-dev   I2a | oxide          NaN 0.7972 0.7955      NaN     NaN     NaN     NaN       NaN        NaN        NaN 1470.0
+  UMA-dev I2a | sulfide          NaN 0.8055 0.8067      NaN     NaN     NaN     NaN       NaN        NaN        NaN  316.0
+  UMA-dev  I2a | halide          NaN 0.6994 0.7023      NaN     NaN     NaN     NaN       NaN        NaN        NaN  127.0
+  UMA-dev           I2b        False 0.7744 0.7813  -0.0070 -0.0138  0.0009 84.0482   -0.0005    -0.0203     0.0181    NaN
+  UMA-dev   I2b | oxide          NaN 0.7848 0.7955      NaN     NaN     NaN     NaN       NaN        NaN        NaN 1470.0
+  UMA-dev I2b | sulfide          NaN 0.8072 0.8067      NaN     NaN     NaN     NaN       NaN        NaN        NaN  316.0
+  UMA-dev  I2b | halide          NaN 0.7151 0.7023      NaN     NaN     NaN     NaN       NaN        NaN        NaN  127.0
+UMA-final           I2a        False 0.7911 0.7911   0.0000 -0.0016  0.0017 84.5534   -0.0012    -0.0042     0.0127    NaN
+UMA-final   I2a | oxide          NaN 0.8135 0.8128      NaN     NaN     NaN     NaN       NaN        NaN        NaN  920.0
+UMA-final I2a | sulfide          NaN 0.7860 0.7715      NaN     NaN     NaN     NaN       NaN        NaN        NaN  110.0
+UMA-final  I2a | halide          NaN 0.5940 0.6006      NaN     NaN     NaN     NaN       NaN        NaN        NaN   92.0
+UMA-final           I2b        False 0.7883 0.7911  -0.0028 -0.0099  0.0049 84.2271   -0.0104    -0.0321     0.0120    NaN
+UMA-final   I2b | oxide          NaN 0.8086 0.8128      NaN     NaN     NaN     NaN       NaN        NaN        NaN  920.0
+UMA-final I2b | sulfide          NaN 0.7774 0.7715      NaN     NaN     NaN     NaN       NaN        NaN        NaN  110.0
+UMA-final  I2b | halide          NaN 0.5914 0.6006      NaN     NaN     NaN     NaN       NaN        NaN        NaN   92.0
+   LiTraj           I2a        False 0.6827 0.6836  -0.0009 -0.0017 -0.0002 79.7173    0.0010    -0.0058     0.0016    NaN
+   LiTraj   I2a | oxide          NaN 0.6934 0.6940      NaN     NaN     NaN     NaN       NaN        NaN        NaN 1443.0
+   LiTraj I2a | sulfide          NaN 0.1562 0.1551      NaN     NaN     NaN     NaN       NaN        NaN        NaN   83.0
+   LiTraj  I2a | halide          NaN 0.5525 0.5509      NaN     NaN     NaN     NaN       NaN        NaN        NaN   77.0
+   LiTraj           I2b        False 0.6791 0.6836  -0.0045 -0.0117  0.0023 79.5447    0.0002    -0.0419     0.0447    NaN
+   LiTraj   I2b | oxide          NaN 0.6919 0.6940      NaN     NaN     NaN     NaN       NaN        NaN        NaN 1443.0
+   LiTraj I2b | sulfide          NaN 0.1214 0.1551      NaN     NaN     NaN     NaN       NaN        NaN        NaN   83.0
+   LiTraj  I2b | halide          NaN 0.5533 0.5509      NaN     NaN     NaN     NaN       NaN        NaN        NaN   77.0
+      Lit           I2a        False 0.4133 0.4134  -0.0001 -0.0008  0.0003 71.0585   -0.0012    -0.0021     0.0000    NaN
+      Lit   I2a | oxide          NaN 0.4071 0.4070      NaN     NaN     NaN     NaN       NaN        NaN        NaN  315.0
+      Lit I2a | sulfide          NaN 0.1065 0.1065      NaN     NaN     NaN     NaN       NaN        NaN        NaN   87.0
+      Lit           I2b        False 0.3982 0.4134  -0.0152 -0.0439  0.0110 70.6629   -0.0961    -0.1599     0.1028    NaN
+      Lit   I2b | oxide          NaN 0.4075 0.4070      NaN     NaN     NaN     NaN       NaN        NaN        NaN  315.0
+      Lit I2b | sulfide          NaN 0.2062 0.1065      NaN     NaN     NaN     NaN       NaN        NaN        NaN   87.0

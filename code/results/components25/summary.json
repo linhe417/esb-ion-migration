@@ -1,0 +1,12 @@
+{
+ "UMA-final": 1180,
+ "UMA-dev": 1999,
+ "UMA-disc": 822,
+ "LiTraj": 1681,
+ "Lit": 424,
+ "checks": {
+  "LiTraj vs round 20 ESB": 0.9999999968421734,
+  "Lit vs round 22 ESB": 0.9999992915657,
+  "UMA-final vs round 15 C2": 0.9971942729595297
+ }
+}

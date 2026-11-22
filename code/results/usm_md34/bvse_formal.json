@@ -1,0 +1,1101 @@
+{
+ "usm-2": {
+  "E_3D": 0.6348,
+  "seconds": 44.80198121070862,
+  "method": "BVAnalyzer = formal (unchanged)"
+ },
+ "usm-3": {
+  "E_3D": 0.5078,
+  "seconds": 30.068314790725708,
+  "method": "BVAnalyzer = formal (unchanged)"
+ },
+ "usm-4": {
+  "E_3D": 0.7422,
+  "seconds": 8.758168935775757,
+  "method": "BVAnalyzer = formal (unchanged)"
+ },
+ "usm-6": {
+  "E_3D": 0.3906,
+  "seconds": 86.31990504264832,
+  "method": "BVAnalyzer = formal (unchanged)"
+ },
+ "usm-8": {
+  "E_3D": 0.7715,
+  "method": "formal (recomputed)",
+  "oxi": {
+   "Li": 1,
+   "Si": 4,
+   "P": 5,
+   "S": -2,
+   "Br": -1
+  },
+  "seconds": 38.66134023666382
+ },
+ "usm-9": {
+  "E_3D": 1.5918,
+  "seconds": 20.49147891998291,
+  "method": "BVAnalyzer = formal (unchanged)"
+ },
+ "usm-11": {
+  "E_3D": 0.498,
+  "seconds": 63.53620195388794,
+  "method": "BVAnalyzer = formal (unchanged)"
+ },
+ "usm-12": {
+  "E_3D": 0.4297,
+  "seconds": 66.44208526611328,
+  "method": "BVAnalyzer = formal (unchanged)"
+ },
+ "usm-13": {
+  "E_3D": 0.4492,
+  "seconds": 95.75412511825562,
+  "method": "BVAnalyzer = formal (unchanged)"
+ },
+ "usm-14": {
+  "E_3D": 0.4492,
+  "seconds": 64.94267416000366,
+  "method": "BVAnalyzer = formal (unchanged)"
+ },
+ "usm-15": {
+  "E_3D": 0.4199,
+  "method": "formal (recomputed)",
+  "oxi": {
+   "Li": 1,
+   "P": 5,
+   "Se": -2,
+   "S": -2,
+   "Br": -1
+  },
+  "seconds": 106.64147114753723
+ },
+ "usm-16": {
+  "E_3D": 0.5273,
+  "seconds": 42.84219002723694,
+  "method": "BVAnalyzer = formal (unchanged)"
+ },
+ "usm-18": {
+  "E_3D": 0.5371,
+  "seconds": 16.69232988357544,
+  "method": "BVAnalyzer = formal (unchanged)"
+ },
+ "usm-19": {
+  "E_3D": 0.5566,
+  "seconds": 15.314696073532104,
+  "method": "BVAnalyzer = formal (unchanged)"
+ },
+ "usm-20": {
+  "E_3D": 0.8008,
+  "seconds": 16.67384910583496,
+  "method": "BVAnalyzer = formal (unchanged)"
+ },
+ "usm-22": {
+  "E_3D": 1.5625,
+  "seconds": 62.732590198516846,
+  "method": "BVAnalyzer = formal (unchanged)"
+ },
+ "usm-24": {
+  "E_3D": 0.4004,
+  "seconds": 214.5175518989563,
+  "method": "BVAnalyzer = formal (unchanged)"
+ },
+ "usm-25": {
+  "E_3D": 0.6445,
+  "seconds": 37.35249400138855,
+  "method": "BVAnalyzer = formal (unchanged)"
+ },
+ "usm-26": {
+  "E_3D": 0.2246,
+  "method": "formal (recomputed)",
+  "oxi": {
+   "Li": 1,
+   "P": 5,
+   "Se": -2,
+   "I": -1
+  },
+  "seconds": 80.11281776428223
+ },
+ "usm-27": {
+  "E_3D": 0.7617,
+  "method": "formal (recomputed)",
+  "oxi": {
+   "Li": 1,
+   "P": 5,
+   "S": -2,
+   "Br": -1
+  },
+  "seconds": 67.48193717002869
+ },
+ "usm-28": {
+  "E_3D": 0.752,
+  "method": "formal (recomputed)",
+  "oxi": {
+   "Li": 1,
+   "P": 5,
+   "S": -2,
+   "Br": -1
+  },
+  "seconds": 39.10256814956665
+ },
+ "usm-30": {
+  "E_3D": 0.6543,
+  "seconds": 132.22717475891113,
+  "method": "BVAnalyzer = formal (unchanged)"
+ },
+ "usm-31": {
+  "E_3D": 0.5762,
+  "seconds": 93.6872489452362,
+  "method": "BVAnalyzer = formal (unchanged)"
+ },
+ "usm-34": {
+  "E_3D": 0.3418,
+  "seconds": 22.590763807296753,
+  "method": "BVAnalyzer = formal (unchanged)"
+ },
+ "usm-37": {
+  "E_3D": 0.8984,
+  "seconds": 20.7133686542511,
+  "method": "BVAnalyzer = formal (unchanged)"
+ },
+ "usm-38": {
+  "E_3D": 0.7715,
+  "method": "formal (recomputed)",
+  "oxi": {
+   "Li": 1,
+   "P": 5,
+   "S": -2,
+   "Br": -1
+  },
+  "seconds": 45.3516891002655
+ },
+ "usm-39": {
+  "E_3D": 0.5762,
+  "method": "formal (recomputed)",
+  "oxi": {
+   "Li": 1,
+   "Ge": 4,
+   "Sb": 5,
+   "P": 5,
+   "S": -2
+  },
+  "seconds": 160.7972068786621
+ },
+ "usm-40": {
+  "E_3D": 0.498,
+  "seconds": 30.413911819458008,
+  "method": "BVAnalyzer = formal (unchanged)"
+ },
+ "usm-41": {
+  "E_3D": 1.2891,
+  "seconds": 14.856926918029785,
+  "method": "BVAnalyzer = formal (unchanged)"
+ },
+ "usm-42": {
+  "E_3D": 0.625,
+  "seconds": 108.08702230453491,
+  "method": "BVAnalyzer = formal (unchanged)"
+ },
+ "usm-43": {
+  "E_3D": 0.5273,
+  "method": "formal (recomputed)",
+  "oxi": {
+   "Li": 1,
+   "P": 5,
+   "S": -2,
+   "Br": -1,
+   "Cl": -1
+  },
+  "seconds": 76.91048789024353
+ },
+ "usm-45": {
+  "E_3D": 0.5273,
+  "seconds": 52.30700993537903,
+  "method": "BVAnalyzer = formal (unchanged)"
+ },
+ "usm-46": {
+  "E_3D": 0.4297,
+  "seconds": 175.87621998786926,
+  "method": "BVAnalyzer = formal (unchanged)"
+ },
+ "usm-47": {
+  "E_3D": 0.5273,
+  "method": "formal (recomputed)",
+  "oxi": {
+   "Li": 1,
+   "P": 5,
+   "S": -2,
+   "Br": -1
+  },
+  "seconds": 76.43365097045898
+ },
+ "usm-48": {
+  "E_3D": 0.7617,
+  "method": "formal (recomputed)",
+  "oxi": {
+   "Li": 1,
+   "I": -1,
+   "N": -3
+  },
+  "seconds": 47.70120596885681
+ },
+ "usm-49": {
+  "E_3D": 0.3809,
+  "seconds": 85.18863916397095,
+  "method": "BVAnalyzer = formal (unchanged)"
+ },
+ "usm-51": {
+  "E_3D": 0.459,
+  "seconds": 80.618093252182,
+  "method": "BVAnalyzer = formal (unchanged)"
+ },
+ "usm-52": {
+  "E_3D": 0.5859,
+  "seconds": 105.74225997924805,
+  "method": "BVAnalyzer = formal (unchanged)"
+ },
+ "usm-53": {
+  "E_3D": 0.2051,
+  "seconds": 44.10841679573059,
+  "method": "BVAnalyzer = formal (unchanged)"
+ },
+ "usm-54": {
+  "E_3D": 0.5371,
+  "seconds": 32.53076386451721,
+  "method": "BVAnalyzer = formal (unchanged)"
+ },
+ "usm-55": {
+  "E_3D": 0.5176,
+  "seconds": 142.46374797821045,
+  "method": "BVAnalyzer = formal (unchanged)"
+ },
+ "usm-56": {
+  "E_3D": 0.5859,
+  "method": "formal (recomputed)",
+  "oxi": {
+   "Li": 1,
+   "Ge": 4,
+   "P": 5,
+   "S": -2
+  },
+  "seconds": 87.15152192115784
+ },
+ "usm-57": {
+  "E_3D": 1.0156,
+  "seconds": 36.44472789764404,
+  "method": "BVAnalyzer = formal (unchanged)"
+ },
+ "usm-58": {
+  "E_3D": 0.5078,
+  "method": "formal (recomputed)",
+  "oxi": {
+   "Li": 1,
+   "Sn": 4,
+   "P": 5,
+   "S": -2
+  },
+  "seconds": 70.91388630867004
+ },
+ "usm-59": {
+  "E_3D": 0.7617,
+  "seconds": 15.752219200134277,
+  "method": "BVAnalyzer = formal (unchanged)"
+ },
+ "usm-60": {
+  "E_3D": 0.3613,
+  "seconds": 31.397910118103027,
+  "method": "BVAnalyzer = formal (unchanged)"
+ },
+ "usm-62": {
+  "E_3D": 5.0098,
+  "seconds": 21.677704095840454,
+  "method": "BVAnalyzer = formal (unchanged)"
+ },
+ "usm-63": {
+  "E_3D": 0.4785,
+  "seconds": 40.742218017578125,
+  "method": "BVAnalyzer = formal (unchanged)"
+ },
+ "usm-64": {
+  "E_3D": 0.4492,
+  "method": "formal (recomputed)",
+  "oxi": {
+   "Li": 1,
+   "P": 5,
+   "S": -2,
+   "I": -1
+  },
+  "seconds": 39.888745069503784
+ },
+ "usm-65": {
+  "E_3D": 1.25,
+  "seconds": 51.56271934509277,
+  "method": "BVAnalyzer = formal (unchanged)"
+ },
+ "usm-66": {
+  "E_3D": 0.6641,
+  "seconds": 18.18842387199402,
+  "method": "BVAnalyzer = formal (unchanged)"
+ },
+ "usm-67": {
+  "E_3D": 0.5664,
+  "seconds": 49.12976813316345,
+  "method": "BVAnalyzer = formal (unchanged)"
+ },
+ "usm-69": {
+  "E_3D": 0.5664,
+  "seconds": 74.84442639350891,
+  "method": "BVAnalyzer = formal (unchanged)"
+ },
+ "usm-70": {
+  "E_3D": 0.8203,
+  "method": "formal (recomputed)",
+  "oxi": {
+   "Li": 1,
+   "P": 5,
+   "S": -2,
+   "Br": -1
+  },
+  "seconds": 64.58227682113647
+ },
+ "usm-71": {
+  "E_3D": 0.9668,
+  "seconds": 37.72511625289917,
+  "method": "BVAnalyzer = formal (unchanged)"
+ },
+ "usm-72": {
+  "E_3D": 5.5566,
+  "seconds": 25.708031177520752,
+  "method": "BVAnalyzer = formal (unchanged)"
+ },
+ "usm-73": {
+  "E_3D": 0.4297,
+  "seconds": 73.41465902328491,
+  "method": "BVAnalyzer = formal (unchanged)"
+ },
+ "usm-74": {
+  "E_3D": null,
+  "method": "not applicable",
+  "reason": "no bvlain Li+ parameters for anion(s) ['C', 'N'] in {'Li': 1, 'H': 1, 'C': -1, 'N': -2, 'Cl': -1, 'O': -2}"
+ },
+ "usm-77": {
+  "E_3D": 0.9668,
+  "method": "formal (recomputed)",
+  "oxi": {
+   "Li": 1,
+   "P": 5,
+   "S": -2
+  },
+  "seconds": 42.50816893577576
+ },
+ "usm-78": {
+  "E_3D": 0.791,
+  "method": "formal (recomputed)",
+  "oxi": {
+   "Li": 1,
+   "P": 5,
+   "S": -2,
+   "Br": -1
+  },
+  "seconds": 35.838106870651245
+ },
+ "usm-80": {
+  "E_3D": 0.6152,
+  "seconds": 74.86280655860901,
+  "method": "BVAnalyzer = formal (unchanged)"
+ },
+ "usm-81": {
+  "E_3D": 0.5664,
+  "seconds": 282.6191551685333,
+  "method": "BVAnalyzer = formal (unchanged)"
+ },
+ "usm-82": {
+  "E_3D": 0.5566,
+  "seconds": 54.97932171821594,
+  "method": "BVAnalyzer = formal (unchanged)"
+ },
+ "usm-83": {
+  "E_3D": 0.7422,
+  "method": "formal (recomputed)",
+  "oxi": {
+   "Li": 1,
+   "P": 5,
+   "S": -2,
+   "Br": -1
+  },
+  "seconds": 40.43878889083862
+ },
+ "usm-84": {
+  "E_3D": 0.5664,
+  "seconds": 98.33823704719543,
+  "method": "BVAnalyzer = formal (unchanged)"
+ },
+ "usm-85": {
+  "E_3D": 0.4883,
+  "method": "formal (recomputed)",
+  "oxi": {
+   "Li": 1,
+   "La": 3,
+   "Sm": 3,
+   "Ta": 5,
+   "O": -2
+  },
+  "seconds": 38.30746793746948
+ },
+ "usm-86": {
+  "E_3D": 2.8809,
+  "seconds": 95.57649779319763,
+  "method": "BVAnalyzer = formal (unchanged)"
+ },
+ "usm-87": {
+  "E_3D": 0.459,
+  "seconds": 138.54748916625977,
+  "method": "BVAnalyzer = formal (unchanged)"
+ },
+ "usm-88": {
+  "E_3D": 0.8691,
+  "seconds": 124.02820491790771,
+  "method": "BVAnalyzer = formal (unchanged)"
+ },
+ "usm-90": {
+  "E_3D": 0.4199,
+  "seconds": 29.64107084274292,
+  "method": "BVAnalyzer = formal (unchanged)"
+ },
+ "usm-91": {
+  "E_3D": 0.791,
+  "method": "formal (recomputed)",
+  "oxi": {
+   "Li": 1,
+   "Si": 4,
+   "P": 5,
+   "S": -2,
+   "Br": -1
+  },
+  "seconds": 5996.582223892212
+ },
+ "usm-92": {
+  "E_3D": 0.5273,
+  "seconds": 62.97083115577698,
+  "method": "BVAnalyzer = formal (unchanged)"
+ },
+ "usm-93": {
+  "E_3D": 0.3223,
+  "method": "formal (recomputed)",
+  "oxi": {
+   "Li": 1,
+   "P": 5,
+   "S": -2,
+   "Cl": -1
+  },
+  "seconds": 73.59822106361389
+ },
+ "usm-94": {
+  "E_3D": 0.4102,
+  "seconds": 77.13018417358398,
+  "method": "BVAnalyzer = formal (unchanged)"
+ },
+ "usm-95": {
+  "E_3D": 0.5762,
+  "seconds": 54.08392691612244,
+  "method": "BVAnalyzer = formal (unchanged)"
+ },
+ "usm-96": {
+  "E_3D": 0.332,
+  "seconds": 70.8475399017334,
+  "method": "BVAnalyzer = formal (unchanged)"
+ },
+ "usm-97": {
+  "E_3D": 0.4102,
+  "method": "formal (recomputed)",
+  "oxi": {
+   "Li": 1,
+   "Ge": 4,
+   "P": 5,
+   "S": -2
+  },
+  "seconds": 125.5472981929779
+ },
+ "usm-98": {
+  "E_3D": 0.4102,
+  "method": "formal (recomputed)",
+  "oxi": {
+   "Li": 1,
+   "P": 5,
+   "Se": -2,
+   "S": -2,
+   "Br": -1
+  },
+  "seconds": 46.40704298019409
+ },
+ "usm-99": {
+  "E_3D": 0.5762,
+  "seconds": 44.53366804122925,
+  "method": "BVAnalyzer = formal (unchanged)"
+ },
+ "usm-100": {
+  "E_3D": 0.5664,
+  "seconds": 279.586984872818,
+  "method": "BVAnalyzer = formal (unchanged)"
+ },
+ "usm-101": {
+  "E_3D": 0.4004,
+  "seconds": 83.49369597434998,
+  "method": "BVAnalyzer = formal (unchanged)"
+ },
+ "usm-102": {
+  "E_3D": 0.4199,
+  "seconds": 49.939271211624146,
+  "method": "BVAnalyzer = formal (unchanged)"
+ },
+ "usm-103": {
+  "E_3D": 0.5371,
+  "seconds": 215.11526703834534,
+  "method": "BVAnalyzer = formal (unchanged)"
+ },
+ "usm-105": {
+  "E_3D": 0.8984,
+  "seconds": 54.62463092803955,
+  "method": "BVAnalyzer = formal (unchanged)"
+ },
+ "usm-106": {
+  "E_3D": 0.5664,
+  "seconds": 85.24702906608582,
+  "method": "BVAnalyzer = formal (unchanged)"
+ },
+ "usm-107": {
+  "E_3D": 1.4746,
+  "seconds": 68.8660798072815,
+  "method": "BVAnalyzer = formal (unchanged)"
+ },
+ "usm-108": {
+  "E_3D": 2.4609,
+  "method": "formal (recomputed)",
+  "oxi": {
+   "Li": 1,
+   "I": 5,
+   "O": -2
+  },
+  "seconds": 48.57160210609436
+ },
+ "usm-109": {
+  "E_3D": 0.4785,
+  "method": "formal (recomputed)",
+  "oxi": {
+   "Li": 1,
+   "P": 5,
+   "S": -2,
+   "Br": -1,
+   "Cl": -1
+  },
+  "seconds": 66.4250500202179
+ },
+ "usm-110": {
+  "E_3D": 0.6738,
+  "method": "formal (recomputed)",
+  "oxi": {
+   "Li": 1,
+   "P": 5,
+   "S": -2,
+   "Cl": -1
+  },
+  "seconds": 104.45510816574097
+ },
+ "usm-111": {
+  "E_3D": 0.498,
+  "seconds": 145.73786807060242,
+  "method": "BVAnalyzer = formal (unchanged)"
+ },
+ "usm-112": {
+  "E_3D": 0.8203,
+  "seconds": 28.901362895965576,
+  "method": "BVAnalyzer = formal (unchanged)"
+ },
+ "usm-113": {
+  "E_3D": 0.5762,
+  "method": "formal (recomputed)",
+  "oxi": {
+   "Li": 1,
+   "P": 5,
+   "S": -2,
+   "Cl": -1
+  },
+  "seconds": 80.85914301872253
+ },
+ "usm-114": {
+  "E_3D": 0.4004,
+  "method": "formal (recomputed)",
+  "oxi": {
+   "Li": 1,
+   "P": 5,
+   "Se": -2,
+   "S": -2,
+   "Br": -1
+  },
+  "seconds": 125.21767091751099
+ },
+ "usm-115": {
+  "E_3D": 4.9316,
+  "seconds": 10.194493055343628,
+  "method": "BVAnalyzer = formal (unchanged)"
+ },
+ "usm-117": {
+  "E_3D": 0.5664,
+  "seconds": 252.46498799324036,
+  "method": "BVAnalyzer = formal (unchanged)"
+ },
+ "usm-118": {
+  "E_3D": 0.3418,
+  "method": "formal (recomputed)",
+  "oxi": {
+   "Li": 1,
+   "P": 5,
+   "S": -2,
+   "Cl": -1
+  },
+  "seconds": 90.74080300331116
+ },
+ "usm-119": {
+  "E_3D": 0.4883,
+  "seconds": 195.05101895332336,
+  "method": "BVAnalyzer = formal (unchanged)"
+ },
+ "usm-120": {
+  "E_3D": 1.4648,
+  "seconds": 49.0269660949707,
+  "method": "BVAnalyzer = formal (unchanged)"
+ },
+ "usm-121": {
+  "E_3D": 0.4688,
+  "seconds": 151.67085003852844,
+  "method": "BVAnalyzer = formal (unchanged)"
+ },
+ "usm-122": {
+  "E_3D": 0.4688,
+  "seconds": 85.85250806808472,
+  "method": "BVAnalyzer = formal (unchanged)"
+ },
+ "usm-123": {
+  "E_3D": 0.3027,
+  "seconds": 41.20719528198242,
+  "method": "BVAnalyzer = formal (unchanged)"
+ },
+ "usm-124": {
+  "E_3D": 0.5176,
+  "method": "formal (recomputed)",
+  "oxi": {
+   "Li": 1,
+   "P": 5,
+   "S": -2,
+   "Br": -1
+  },
+  "seconds": 141.21507811546326
+ },
+ "usm-125": {
+  "E_3D": 0.5273,
+  "method": "formal (recomputed)",
+  "oxi": {
+   "Li": 1,
+   "P": 5,
+   "Se": -2,
+   "S": -2,
+   "Br": -1
+  },
+  "seconds": 135.58707404136658
+ },
+ "usm-126": {
+  "E_3D": 2.3633,
+  "seconds": 33.703083992004395,
+  "method": "BVAnalyzer = formal (unchanged)"
+ },
+ "usm-127": {
+  "E_3D": 5.8789,
+  "seconds": 13.38167929649353,
+  "method": "BVAnalyzer = formal (unchanged)"
+ },
+ "usm-129": {
+  "E_3D": 0.4883,
+  "seconds": 61.72635865211487,
+  "method": "BVAnalyzer = formal (unchanged)"
+ },
+ "usm-130": {
+  "E_3D": 0.5176,
+  "method": "formal (recomputed)",
+  "oxi": {
+   "Li": 1,
+   "P": 5,
+   "Se": -2,
+   "S": -2,
+   "I": -1
+  },
+  "seconds": 57.25192308425903
+ },
+ "usm-132": {
+  "E_3D": null,
+  "method": "not applicable",
+  "reason": "no bvlain Li+ parameters for anion(s) ['H'] in {'Li': 1, 'Y': 3, 'B': 3, 'H': -1}"
+ },
+ "usm-134": {
+  "E_3D": 0.459,
+  "seconds": 50.1263370513916,
+  "method": "BVAnalyzer = formal (unchanged)"
+ },
+ "usm-135": {
+  "E_3D": 0.5664,
+  "seconds": 32.13382697105408,
+  "method": "BVAnalyzer = formal (unchanged)"
+ },
+ "usm-136": {
+  "E_3D": 0.5273,
+  "seconds": 102.90616989135742,
+  "method": "BVAnalyzer = formal (unchanged)"
+ },
+ "usm-137": {
+  "E_3D": 1.1328,
+  "seconds": 98.60258102416992,
+  "method": "BVAnalyzer = formal (unchanged)"
+ },
+ "usm-138": {
+  "E_3D": 2.2656,
+  "seconds": 22.283481121063232,
+  "method": "BVAnalyzer = formal (unchanged)"
+ },
+ "usm-141": {
+  "E_3D": 0.5859,
+  "seconds": 64.2559266090393,
+  "method": "BVAnalyzer = formal (unchanged)"
+ },
+ "usm-142": {
+  "E_3D": 0.6055,
+  "seconds": 94.37118697166443,
+  "method": "BVAnalyzer = formal (unchanged)"
+ },
+ "usm-143": {
+  "E_3D": 0.5566,
+  "seconds": 92.46676111221313,
+  "method": "BVAnalyzer = formal (unchanged)"
+ },
+ "usm-144": {
+  "E_3D": 0.5664,
+  "seconds": 11.326447010040283,
+  "method": "BVAnalyzer = formal (unchanged)"
+ },
+ "usm-145": {
+  "E_3D": 0.6348,
+  "seconds": 8.670146703720093,
+  "method": "BVAnalyzer = formal (unchanged)"
+ },
+ "usm-146": {
+  "E_3D": null,
+  "method": "not applicable",
+  "reason": "no bvlain Li+ parameters for anion(s) ['P'] in {'Li': 1, 'P': -3}"
+ },
+ "usm-147": {
+  "E_3D": 0.5371,
+  "seconds": 249.53993391990662,
+  "method": "BVAnalyzer = formal (unchanged)"
+ },
+ "usm-148": {
+  "E_3D": 0.3125,
+  "method": "formal (recomputed)",
+  "oxi": {
+   "Li": 1,
+   "P": 5,
+   "Se": -2,
+   "S": -2,
+   "Br": -1
+  },
+  "seconds": 679.101634979248
+ },
+ "usm-149": {
+  "E_3D": 1.6016,
+  "method": "formal (recomputed)",
+  "oxi": {
+   "Li": 1,
+   "Mg": 2,
+   "P": 4,
+   "S": -2
+  },
+  "seconds": 105.15559482574463
+ },
+ "usm-150": {
+  "E_3D": 0.5566,
+  "seconds": 36.0131630897522,
+  "method": "BVAnalyzer = formal (unchanged)"
+ },
+ "usm-151": {
+  "E_3D": 0.293,
+  "seconds": 74.40123915672302,
+  "method": "BVAnalyzer = formal (unchanged)"
+ },
+ "usm-153": {
+  "E_3D": 0.498,
+  "seconds": 88.49172687530518,
+  "method": "BVAnalyzer = formal (unchanged)"
+ },
+ "usm-157": {
+  "E_3D": 0.6348,
+  "seconds": 44.20374917984009,
+  "method": "BVAnalyzer = formal (unchanged)"
+ },
+ "usm-158": {
+  "E_3D": 1.2305,
+  "seconds": 25.981295824050903,
+  "method": "BVAnalyzer = formal (unchanged)"
+ },
+ "usm-159": {
+  "E_3D": 0.8398,
+  "seconds": 20.543787240982056,
+  "method": "BVAnalyzer = formal (unchanged)"
+ },
+ "usm-160": {
+  "E_3D": 0.752,
+  "method": "formal (recomputed)",
+  "oxi": {
+   "Li": 1,
+   "P": 5,
+   "S": -2,
+   "Br": -1
+  },
+  "seconds": 6471.783575057983
+ },
+ "usm-161": {
+  "E_3D": 2.3047,
+  "seconds": 20.996666193008423,
+  "method": "BVAnalyzer = formal (unchanged)"
+ },
+ "usm-163": {
+  "E_3D": 0.5371,
+  "method": "formal (recomputed)",
+  "oxi": {
+   "Li": 1,
+   "Si": 4,
+   "P": 5,
+   "S": -2,
+   "Br": -1
+  },
+  "seconds": 155.7529752254486
+ },
+ "usm-164": {
+  "E_3D": 0.5664,
+  "method": "formal (recomputed)",
+  "oxi": {
+   "Li": 1,
+   "P": 5,
+   "S": -2,
+   "Cl": -1
+  },
+  "seconds": 105.48279023170471
+ },
+ "usm-169": {
+  "E_3D": 4.8438,
+  "seconds": 68.29162120819092,
+  "method": "BVAnalyzer = formal (unchanged)"
+ },
+ "usm-170": {
+  "E_3D": 0.5859,
+  "seconds": 153.82138109207153,
+  "method": "BVAnalyzer = formal (unchanged)"
+ },
+ "usm-173": {
+  "E_3D": 0.6543,
+  "seconds": 26.590567111968994,
+  "method": "BVAnalyzer = formal (unchanged)"
+ },
+ "usm-174": {
+  "E_3D": 0.5957,
+  "seconds": 67.40068936347961,
+  "method": "BVAnalyzer = formal (unchanged)"
+ },
+ "usm-176": {
+  "E_3D": 0.5078,
+  "seconds": 37.65951108932495,
+  "method": "BVAnalyzer = formal (unchanged)"
+ },
+ "usm-177": {
+  "E_3D": 0.5469,
+  "method": "formal (recomputed)",
+  "oxi": {
+   "Li": 1,
+   "P": 5,
+   "Se": -2,
+   "S": -2,
+   "I": -1
+  },
+  "seconds": 68.13137483596802
+ },
+ "usm-178": {
+  "E_3D": null,
+  "method": "not applicable",
+  "reason": "no integer charge-balanced assignment"
+ },
+ "usm-179": {
+  "E_3D": 1.3965,
+  "seconds": 26.126302003860474,
+  "method": "BVAnalyzer = formal (unchanged)"
+ },
+ "usm-181": {
+  "E_3D": 0.5957,
+  "method": "formal (recomputed)",
+  "oxi": {
+   "Li": 1,
+   "P": 5,
+   "Se": -2,
+   "I": -1
+  },
+  "seconds": 136.50397372245789
+ },
+ "usm-182": {
+  "E_3D": 1.582,
+  "seconds": 14.163993835449219,
+  "method": "BVAnalyzer = formal (unchanged)"
+ },
+ "usm-183": {
+  "E_3D": 0.3711,
+  "seconds": 174.98573112487793,
+  "method": "BVAnalyzer = formal (unchanged)"
+ },
+ "usm-184": {
+  "E_3D": 0.5469,
+  "seconds": 45.21043801307678,
+  "method": "BVAnalyzer = formal (unchanged)"
+ },
+ "usm-186": {
+  "E_3D": 0.459,
+  "seconds": 244.50968599319458,
+  "method": "BVAnalyzer = formal (unchanged)"
+ },
+ "usm-187": {
+  "E_3D": 0.5176,
+  "method": "formal (recomputed)",
+  "oxi": {
+   "Li": 1,
+   "Si": 4,
+   "P": 5,
+   "S": -2,
+   "Br": -1
+  },
+  "seconds": 129.5139229297638
+ },
+ "usm-188": {
+  "E_3D": 3.6621,
+  "method": "formal (recomputed)",
+  "oxi": {
+   "Li": 1,
+   "B": 3,
+   "Cl": -1,
+   "O": -2
+  },
+  "seconds": 80.49842119216919
+ },
+ "usm-189": {
+  "E_3D": 0.5859,
+  "seconds": 94.62633800506592,
+  "method": "BVAnalyzer = formal (unchanged)"
+ },
+ "usm-190": {
+  "E_3D": 0.7617,
+  "method": "formal (recomputed)",
+  "oxi": {
+   "Li": 1,
+   "P": 5,
+   "S": -2,
+   "Br": -1
+  },
+  "seconds": 86.23570418357849
+ },
+ "usm-191": {
+  "E_3D": 0.5176,
+  "method": "formal (recomputed)",
+  "oxi": {
+   "Li": 1,
+   "P": 5,
+   "S": -2,
+   "Cl": -1
+  },
+  "seconds": 100.50207209587097
+ },
+ "usm-192": {
+  "E_3D": 5.8398,
+  "seconds": 13.010589838027954,
+  "method": "BVAnalyzer = formal (unchanged)"
+ },
+ "usm-195": {
+  "E_3D": 2.4707,
+  "seconds": 19.296610116958618,
+  "method": "BVAnalyzer = formal (unchanged)"
+ },
+ "usm-196": {
+  "E_3D": 0.6348,
+  "seconds": 22.50767493247986,
+  "method": "BVAnalyzer = formal (unchanged)"
+ },
+ "usm-198": {
+  "E_3D": 0.4102,
+  "seconds": 92.91250729560852,
+  "method": "BVAnalyzer = formal (unchanged)"
+ },
+ "usm-199": {
+  "E_3D": 0.5469,
+  "seconds": 10.912267923355103,
+  "method": "BVAnalyzer = formal (unchanged)"
+ },
+ "usm-200": {
+  "E_3D": 0.6055,
+  "seconds": 102.56014609336853,
+  "method": "BVAnalyzer = formal (unchanged)"
+ },
+ "usm-201": {
+  "E_3D": 0.332,
+  "seconds": 81.29703307151794,
+  "method": "BVAnalyzer = formal (unchanged)"
+ },
+ "usm-202": {
+  "E_3D": 0.6641,
+  "seconds": 46.16416692733765,
+  "method": "BVAnalyzer = formal (unchanged)"
+ },
+ "usm-203": {
+  "E_3D": 0.5273,
+  "method": "formal (recomputed)",
+  "oxi": {
+   "Li": 1,
+   "P": 5,
+   "S": -2,
+   "Br": -1
+  },
+  "seconds": 156.3230438232422
+ },
+ "usm-204": {
+  "E_3D": 0.4102,
+  "method": "formal (recomputed)",
+  "oxi": {
+   "Li": 1,
+   "P": 5,
+   "Se": -2,
+   "S": -2,
+   "Br": -1
+  },
+  "seconds": 134.0343141555786
+ },
+ "usm-205": {
+  "E_3D": 0.4102,
+  "method": "formal (recomputed)",
+  "oxi": {
+   "Li": 1,
+   "P": 5,
+   "Se": -2,
+   "S": -2,
+   "Br": -1
+  },
+  "seconds": 124.64777898788452
+ },
+ "usm-206": {
+  "E_3D": 0.5469,
+  "seconds": 174.91485285758972,
+  "method": "BVAnalyzer = formal (unchanged)"
+ },
+ "usm-210": {
+  "E_3D": 0.5762,
+  "seconds": 64.57595920562744,
+  "method": "BVAnalyzer = formal (unchanged)"
+ }
+}

@@ -1,0 +1,35 @@
+{
+ "check max |linear rebuild − I1|": {
+  "UMA-dev": 0.0,
+  "UMA-final": 0.0,
+  "LiTraj": 0.0,
+  "Lit": 0.0
+ },
+ "info": {
+  "UMA-dev": {
+   "missing": 0,
+   "mean |R_idpp − R_lin| (Å) I2a": 0.004436901401431846,
+   "I2b": 0.029564554660627348,
+   "max L-BFGS iterations": 91.0
+  },
+  "UMA-final": {
+   "missing": 0,
+   "mean |R_idpp − R_lin| (Å) I2a": 0.0034382357559643727,
+   "I2b": 0.027576533966916766,
+   "max L-BFGS iterations": 66.0
+  },
+  "LiTraj": {
+   "missing": 0,
+   "mean |R_idpp − R_lin| (Å) I2a": 0.001176252977444372,
+   "I2b": 0.0187201782792616,
+   "max L-BFGS iterations": 75.0
+  },
+  "Lit": {
+   "missing": 0,
+   "mean |R_idpp − R_lin| (Å) I2a": 0.0001787363685453972,
+   "I2b": 0.027158068095682678,
+   "max L-BFGS iterations": 69.0
+  }
+ },
+ "chosen": []
+}

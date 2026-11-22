@@ -1,0 +1,43 @@
+{
+  "passed": true,
+  "DAG_exhaustive": true,
+  "Lipschitz_peak": true,
+  "geometry": [
+    {
+      "ion": "Li",
+      "icsd": "113372",
+      "path": 28,
+      "periodic_distance_max_error_A": 3.1086244689504383e-15,
+      "rotation_translation_max_error_A": 2.4424906541753444e-15,
+      "dense_path_peak_A": 0.522906181514867,
+      "certified_upper_A": 0.5634119507776936
+    },
+    {
+      "ion": "Na",
+      "icsd": "138393",
+      "path": 6,
+      "periodic_distance_max_error_A": 3.1086244689504383e-15,
+      "rotation_translation_max_error_A": 8.881784197001252e-16,
+      "dense_path_peak_A": 0.7220310812009569,
+      "certified_upper_A": 0.7611195576297903
+    },
+    {
+      "ion": "K",
+      "icsd": "14024",
+      "path": 4,
+      "periodic_distance_max_error_A": 2.220446049250313e-15,
+      "rotation_translation_max_error_A": 2.220446049250313e-15,
+      "dense_path_peak_A": 0.8120892441616938,
+      "certified_upper_A": 0.8528988764669965
+    },
+    {
+      "ion": "Mg",
+      "icsd": "100725",
+      "path": 53,
+      "periodic_distance_max_error_A": 3.1086244689504383e-15,
+      "rotation_translation_max_error_A": 1.2212453270876722e-15,
+      "dense_path_peak_A": 0.559965536995015,
+      "certified_upper_A": 0.5861904043242832
+    }
+  ]
+}

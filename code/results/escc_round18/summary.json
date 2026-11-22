@@ -1,0 +1,23 @@
+{
+  "completed": true,
+  "primary_pass": false,
+  "ions_passing": 0,
+  "paths": 3179,
+  "structures": 382,
+  "independent_external_validation": false,
+  "max_C2_reproduction_error": 2.6645352591003757e-15,
+  "min_Phi": 0.0,
+  "paths_ESCC_exact_zero": 52,
+  "fraction_slices_nonzero": 0.9088335382767594,
+  "median_ESCC_max": 0.006053293121847,
+  "max_ESCC_max": 0.2521148203124655,
+  "median_argmin_separation_max_A": 0.515826474258415,
+  "median_seconds_per_path": 0.0864877499989233,
+  "hashes": {
+    "~/Desktop/\u9ad8\u9891\u91cf\u5316\u7b56\u7565\u5b9e\u4e60\u751f\u7b14\u8bd5\u9898\u90d1\u6797\u548c/escc_round18/PROTOCOL.md": "abf4015e3823469724ec3a65d4a2c89a75febca6cfc1d25c8ca592c1238acc24",
+    "~/Desktop/\u9ad8\u9891\u91cf\u5316\u7b56\u7565\u5b9e\u4e60\u751f\u7b14\u8bd5\u9898\u90d1\u6797\u548c/escc_round18/compute.py": "94a522a8f79c4dd64eaba5020c57c95e3fbfb3b9ac76d1889c5c33c51828e4ca",
+    "~/Desktop/\u9ad8\u9891\u91cf\u5316\u7b56\u7565\u5b9e\u4e60\u751f\u7b14\u8bd5\u9898\u90d1\u6797\u548c/escc_round18/evaluate.py": "0b1c85dd01839c462273fe745460d2b12d9382335efe1d109d37c1171e6873cc",
+    "~/Desktop/\u9ad8\u9891\u91cf\u5316\u7b56\u7565\u5b9e\u4e60\u751f\u7b14\u8bd5\u9898\u90d1\u6797\u548c/escc_round18/checks.json": "71ab055e7b1eea744d57ee8011f41fa9626e68ce1c7d7d682362e430f715c9e9",
+    "~/Desktop/\u9ad8\u9891\u91cf\u5316\u7b56\u7565\u5b9e\u4e60\u751f\u7b14\u8bd5\u9898\u90d1\u6797\u548c/escc_round18/features.csv": "2eaa5660fe19990b8b5e33f3f2058571ecc106ba8bdaca37c930f6de6311a9d7"
+  }
+}

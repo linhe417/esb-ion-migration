@@ -1,0 +1,24 @@
+{
+ "paths": 3179,
+ "map_status": {
+  "ok": 2400,
+  "unmatched": 779
+ },
+ "matched_by_ion": {
+  "K": 488,
+  "Li": 1055,
+  "Mg": 466,
+  "Na": 391
+ },
+ "dd_fast_errors": [],
+ "rho_dd_free_vs_dd_lin": {
+  "K": 0.14986465331508322,
+  "Li": 0.1038366753873092,
+  "Mg": 0.19219831581894495,
+  "Na": 0.1730202374793104
+ },
+ "PASS_14b(>=3 ions: partial lo95>0 and AUC gain>=2 over dd_free)": {
+  "ions_ok": 4,
+  "pass": true
+ }
+}

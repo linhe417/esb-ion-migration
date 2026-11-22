@@ -1,0 +1,131 @@
+{
+ "check rho(ESB here, ESB round 25)": {
+  "UMA-dev": 1.0,
+  "UMA-final": 1.0,
+  "LiTraj": 1.0,
+  "Lit": 0.9999999999999999
+ },
+ "dev scan mu": {
+  "0.001": 0.7599171724605289,
+  "0.003": 0.7590179729144176,
+  "0.01": 0.7564653837752521,
+  "0.03": 0.7441777128425068,
+  "0.1": 0.7090093494760963,
+  "0.3": 0.6236199250479151,
+  "1.0": 0.36933951770662693
+ },
+ "dev scan nu": {
+  "0.001": 0.7602566249172229,
+  "0.003": 0.7602888792792932,
+  "0.01": 0.7604404458053189,
+  "0.03": 0.7610061235554075,
+  "0.1": 0.7623886707015116,
+  "0.3": 0.764773450667691,
+  "1.0": 0.7629778467082622
+ },
+ "selected": {
+  "mu": 0.001,
+  "nu": 0.3
+ },
+ "ESB v1.0 dev rho": 0.7602378301255116,
+ "dev gate": {
+  "N1 ESB_C (compliance steric)": {
+   "dev_rho": 0.7434428632924434,
+   "d": -0.016794966833068248,
+   "lo95": -0.0278524015088851,
+   "hi95": -0.005462534929517153,
+   "passed": false
+  },
+  "N2 ESB_P (μ=0.001)": {
+   "dev_rho": 0.7599171724605289,
+   "d": -0.000320657664982682,
+   "lo95": -0.0009137168283090275,
+   "hi95": 0.00010588639057401693,
+   "passed": false
+  },
+  "N3 ESB_U (ν=0.3)": {
+   "dev_rho": 0.764773450667691,
+   "d": 0.004535620542179375,
+   "lo95": 0.0007561385348687508,
+   "hi95": 0.008602158905208785,
+   "passed": true
+  }
+ },
+ "m": 1,
+ "level": 0.95,
+ "verdict": {
+  "N3 ESB_U (ν=0.3)": {
+   "n_sets_positive": 2,
+   "n_sets_negative": 0,
+   "supported": true
+  }
+ },
+ "best lambda": {
+  "LiTraj | E_st (v1.0)": 0.0,
+  "LiTraj | E_st^C (N1)": 0.0,
+  "Lit | E_st (v1.0)": 0.01,
+  "Lit | E_st^C (N1)": 0.01,
+  "UMA-dev | E_st (v1.0)": 0.03,
+  "UMA-dev | E_st^C (N1)": 0.03,
+  "UMA-final | E_st (v1.0)": 0.03,
+  "UMA-final | E_st^C (N1)": 0.03
+ },
+ "mean compliance factor f over contracted contacts": {
+  "UMA-dev": 0.8096542323010504,
+  "UMA-final": 0.8177190316866025,
+  "LiTraj": 0.8444872196447457,
+  "Lit": 0.8046620036822754
+ }
+}
+      set                                variant    rho    AUC    n  d vs ESB v1.0     lo     hi  p_boot                  Δd baseline  d vs Δd  lo95 vs Δd  hi95 vs Δd
+  UMA-dev                               ESB v1.0  0.760 83.045 1999            NaN    NaN    NaN     NaN                          NaN      NaN         NaN         NaN
+  UMA-dev           N1 ESB_C (compliance steric)  0.743 82.908 1999         -0.017 -0.028 -0.005   0.004                       Δd_lin    0.191       0.126       0.256
+  UMA-dev                     N2 ESB_P (μ=0.001)  0.760 83.040 1999         -0.000 -0.001  0.000   0.206                       Δd_lin    0.208       0.143       0.270
+  UMA-dev                       N3 ESB_U (ν=0.3)  0.765 83.477 1999          0.005  0.001  0.009   0.023                       Δd_lin    0.213       0.147       0.274
+  UMA-dev         term alone: E_st (v1.0 steric)  0.747 83.101 1999            NaN    NaN    NaN     NaN                          NaN      NaN         NaN         NaN
+  UMA-dev                     term alone: E_st^C  0.722 82.935 1999            NaN    NaN    NaN     NaN                          NaN      NaN         NaN         NaN
+  UMA-dev                      term alone: E_pol  0.064 52.964 1999            NaN    NaN    NaN     NaN                          NaN      NaN         NaN         NaN
+  UMA-dev                          term alone: U -0.138 47.296 1999            NaN    NaN    NaN     NaN                          NaN      NaN         NaN         NaN
+  UMA-dev                       baseline: Δd_lin  0.552 73.614 1999            NaN    NaN    NaN     NaN                          NaN      NaN         NaN         NaN
+  UMA-dev baseline: Δd screening (authors' code)  0.304 62.144 1558            NaN    NaN    NaN     NaN                          NaN      NaN         NaN         NaN
+UMA-final                               ESB v1.0  0.754 81.490 1180            NaN    NaN    NaN     NaN                          NaN      NaN         NaN         NaN
+UMA-final           N1 ESB_C (compliance steric)  0.733 80.106 1180         -0.021 -0.045 -0.000   0.041                       Δd_lin    0.168       0.064       0.286
+UMA-final                     N2 ESB_P (μ=0.001)  0.754 81.473 1180         -0.000 -0.001  0.000   0.458                       Δd_lin    0.189       0.087       0.302
+UMA-final                       N3 ESB_U (ν=0.3)  0.766 83.009 1180          0.012  0.004  0.023   0.001                       Δd_lin    0.202       0.102       0.312
+UMA-final         term alone: E_st (v1.0 steric)  0.737 81.363 1180            NaN    NaN    NaN     NaN                          NaN      NaN         NaN         NaN
+UMA-final                     term alone: E_st^C  0.706 79.607 1180            NaN    NaN    NaN     NaN                          NaN      NaN         NaN         NaN
+UMA-final                      term alone: E_pol  0.092 56.233 1180            NaN    NaN    NaN     NaN                          NaN      NaN         NaN         NaN
+UMA-final                          term alone: U -0.142 45.726 1180            NaN    NaN    NaN     NaN                          NaN      NaN         NaN         NaN
+UMA-final                       baseline: Δd_lin  0.564 73.199 1180            NaN    NaN    NaN     NaN                          NaN      NaN         NaN         NaN
+UMA-final baseline: Δd screening (authors' code)  0.325 59.645  842            NaN    NaN    NaN     NaN                          NaN      NaN         NaN         NaN
+   LiTraj                               ESB v1.0  0.617 76.486 1681            NaN    NaN    NaN     NaN                          NaN      NaN         NaN         NaN
+   LiTraj           N1 ESB_C (compliance steric)  0.614 76.460 1681         -0.003 -0.009  0.003   0.320             Δd at DFT-NEB TS    0.116       0.066       0.168
+   LiTraj                     N2 ESB_P (μ=0.001)  0.617 76.491 1681          0.000 -0.000  0.000   0.128             Δd at DFT-NEB TS    0.119       0.071       0.170
+   LiTraj                       N3 ESB_U (ν=0.3)  0.632 77.293 1681          0.015  0.009  0.021   0.000             Δd at DFT-NEB TS    0.134       0.087       0.184
+   LiTraj         term alone: E_st (v1.0 steric)  0.589 75.343 1681            NaN    NaN    NaN     NaN                          NaN      NaN         NaN         NaN
+   LiTraj                     term alone: E_st^C  0.587 75.373 1681            NaN    NaN    NaN     NaN                          NaN      NaN         NaN         NaN
+   LiTraj                      term alone: E_pol  0.033 52.749 1681            NaN    NaN    NaN     NaN                          NaN      NaN         NaN         NaN
+   LiTraj                          term alone: U  0.048 51.227 1681            NaN    NaN    NaN     NaN                          NaN      NaN         NaN         NaN
+   LiTraj             baseline: Δd at DFT-NEB TS  0.498 70.301 1681            NaN    NaN    NaN     NaN                          NaN      NaN         NaN         NaN
+   LiTraj             baseline: BVSE-NEB barrier  0.665 79.499 1681            NaN    NaN    NaN     NaN                          NaN      NaN         NaN         NaN
+      Lit                               ESB v1.0  0.419 70.993  424            NaN    NaN    NaN     NaN                          NaN      NaN         NaN         NaN
+      Lit           N1 ESB_C (compliance steric)  0.408 71.180  424         -0.011 -0.034  0.009   0.292 Δd screening (authors' code)    0.224       0.116       0.334
+      Lit                     N2 ESB_P (μ=0.001)  0.419 70.993  424         -0.000 -0.001  0.000   0.625 Δd screening (authors' code)    0.235       0.127       0.344
+      Lit                       N3 ESB_U (ν=0.3)  0.408 71.207  423         -0.011 -0.032  0.003   0.175 Δd screening (authors' code)    0.223       0.119       0.329
+      Lit         term alone: E_st (v1.0 steric)  0.353 65.879  424            NaN    NaN    NaN     NaN                          NaN      NaN         NaN         NaN
+      Lit                     term alone: E_st^C  0.344 66.265  424            NaN    NaN    NaN     NaN                          NaN      NaN         NaN         NaN
+      Lit                      term alone: E_pol -0.063 54.912  424            NaN    NaN    NaN     NaN                          NaN      NaN         NaN         NaN
+      Lit                          term alone: U  0.004 52.891  423            NaN    NaN    NaN     NaN                          NaN      NaN         NaN         NaN
+      Lit baseline: Δd screening (authors' code)  0.185 63.094  411            NaN    NaN    NaN     NaN                          NaN      NaN         NaN         NaN
+      Lit                       baseline: Δd_lin  0.273 65.863  424            NaN    NaN    NaN     NaN                          NaN      NaN         NaN         NaN
+      set      chem    n  ESB v1.0  N1 ESB_C (compliance steric)  N2 ESB_P (μ=0.001)  N3 ESB_U (ν=0.3)
+UMA-final    halide   92     0.548                         0.385               0.548             0.564
+UMA-final mixed O/S   58     0.653                         0.617               0.648             0.748
+UMA-final     oxide  920     0.779                         0.767               0.779             0.786
+UMA-final   sulfide  110     0.653                         0.674               0.653             0.652
+   LiTraj    halide   77     0.559                         0.557               0.557             0.559
+   LiTraj   nitride   54     0.704                         0.684               0.704             0.727
+   LiTraj     oxide 1443     0.625                         0.621               0.625             0.638
+   LiTraj   sulfide   83     0.179                         0.132               0.179             0.180
+      Lit     oxide  315     0.409                         0.407               0.409             0.408
+      Lit   sulfide   87     0.130                         0.153               0.130             0.155

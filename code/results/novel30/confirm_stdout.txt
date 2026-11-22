@@ -1,0 +1,30 @@
+{
+ "level": 0.95,
+ "verdict": {
+  "I1": {
+   "w": NaN,
+   "n_pos": 2,
+   "n_neg": 0,
+   "supported": true,
+   "supported with all-22 Bonferroni": true
+  }
+ }
+}
+      set                          variant   w confirmatory    rho  ESB v1.0       d      lo      hi     AUC  lo_all22  hi_all22  within_d  within_lo  within_hi
+  UMA-dev                               I1 NaN         True 0.7813    0.7602  0.0211  0.0085  0.0340 84.5404    0.0013    0.0413    0.0294    -0.0002     0.0615
+  UMA-dev                             C_IS NaN        False 0.7602    0.7602 -0.0000 -0.0000  0.0000 83.0450       NaN       NaN   -0.0001    -0.0083     0.0000
+  UMA-dev                             C_FS NaN        False 0.7659    0.7602  0.0056 -0.0026  0.0131 83.3351       NaN       NaN    0.0131    -0.0049     0.0548
+  UMA-dev                               L1 1.0        False 0.1509    0.7602 -0.6093 -0.6924 -0.5148 57.3696       NaN       NaN   -0.4510    -0.5224    -0.3331
+UMA-final                               I1 NaN         True 0.7911    0.7540  0.0371  0.0153  0.0637 84.5754    0.0035    0.0799    0.0505     0.0253     0.0865
+UMA-final                             C_IS NaN        False 0.7540    0.7540  0.0000  0.0000  0.0000 81.4905       NaN       NaN    0.0000     0.0000     0.0000
+UMA-final                             C_FS NaN        False 0.7624    0.7540  0.0084 -0.0106  0.0286 82.6618       NaN       NaN    0.0148    -0.0224     0.0527
+UMA-final                               L1 1.0        False 0.2811    0.7540 -0.4729 -0.6018 -0.3418 60.6047       NaN       NaN   -0.3900    -0.4825    -0.2846
+   LiTraj                               I1 NaN         True 0.6836    0.6173  0.0664  0.0492  0.0861 79.7466    0.0385    0.1004    0.0138    -0.0788     0.0585
+   LiTraj                             C_IS NaN        False 0.6420    0.6173  0.0247  0.0062  0.0421 76.0760       NaN       NaN   -0.0060    -0.0814     0.0544
+   LiTraj                             C_FS NaN        False 0.6481    0.6173  0.0309  0.0120  0.0483 77.3968       NaN       NaN    0.0243    -0.0822     0.0760
+   LiTraj                               L1 1.0        False 0.2804    0.6173 -0.3369 -0.3980 -0.2773 61.5426       NaN       NaN   -0.3763    -0.4529    -0.2092
+   LiTraj I1 − C_IS (interpolation effect) NaN          NaN    NaN       NaN  0.0417  0.0258  0.0577     NaN       NaN       NaN       NaN        NaN        NaN
+      Lit                               I1 NaN         True 0.4134    0.4195 -0.0061 -0.0158  0.0005 71.0618   -0.0275    0.0052    0.0012     0.0000     0.0020
+      Lit                             C_IS NaN        False 0.4195    0.4195  0.0000  0.0000  0.0000 70.9927       NaN       NaN    0.0000     0.0000     0.0000
+      Lit                             C_FS NaN        False 0.4164    0.4195 -0.0031 -0.0107  0.0021 70.8778       NaN       NaN   -0.0220    -0.0566     0.0000
+      Lit                               L1 1.0        False 0.2774    0.4195 -0.1421 -0.2245 -0.0606 60.3654       NaN       NaN   -0.1460    -0.3612     0.1474

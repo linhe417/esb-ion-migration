@@ -1,0 +1,10 @@
+{
+ "ESB v1.0 dev rho": 0.7602378301255116,
+ "chosen": [
+  {
+   "cand": "T5",
+   "label": "T5 local covalency ΔX",
+   "w": 0.2
+  }
+ ]
+}

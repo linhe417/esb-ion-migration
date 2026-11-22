@@ -1,0 +1,378 @@
+{
+"H": {
+"average_ionic_radius_A": null,
+"pauling_X": 2.2
+},
+"He": {
+"average_ionic_radius_A": null,
+"pauling_X": NaN
+},
+"Li": {
+"average_ionic_radius_A": 0.9,
+"pauling_X": 0.98
+},
+"Be": {
+"average_ionic_radius_A": 0.59,
+"pauling_X": 1.57
+},
+"B": {
+"average_ionic_radius_A": 0.41,
+"pauling_X": 2.04
+},
+"C": {
+"average_ionic_radius_A": 0.3,
+"pauling_X": 2.55
+},
+"N": {
+"average_ionic_radius_A": 0.63,
+"pauling_X": 3.04
+},
+"O": {
+"average_ionic_radius_A": 1.26,
+"pauling_X": 3.44
+},
+"F": {
+"average_ionic_radius_A": 0.705,
+"pauling_X": 3.98
+},
+"Ne": {
+"average_ionic_radius_A": null,
+"pauling_X": NaN
+},
+"Na": {
+"average_ionic_radius_A": 1.16,
+"pauling_X": 0.93
+},
+"Mg": {
+"average_ionic_radius_A": 0.86,
+"pauling_X": 1.31
+},
+"Al": {
+"average_ionic_radius_A": 0.675,
+"pauling_X": 1.61
+},
+"Si": {
+"average_ionic_radius_A": 0.54,
+"pauling_X": 1.9
+},
+"P": {
+"average_ionic_radius_A": 0.55,
+"pauling_X": 2.19
+},
+"S": {
+"average_ionic_radius_A": 0.88,
+"pauling_X": 2.58
+},
+"Cl": {
+"average_ionic_radius_A": 0.7799999999999999,
+"pauling_X": 3.16
+},
+"Ar": {
+"average_ionic_radius_A": null,
+"pauling_X": NaN
+},
+"K": {
+"average_ionic_radius_A": 1.52,
+"pauling_X": 0.82
+},
+"Ca": {
+"average_ionic_radius_A": 1.14,
+"pauling_X": 1.0
+},
+"Sc": {
+"average_ionic_radius_A": 0.885,
+"pauling_X": 1.36
+},
+"Ti": {
+"average_ionic_radius_A": 0.8516666666666667,
+"pauling_X": 1.54
+},
+"V": {
+"average_ionic_radius_A": 0.7775000000000001,
+"pauling_X": 1.63
+},
+"Cr": {
+"average_ionic_radius_A": 0.94,
+"pauling_X": 1.66
+},
+"Mn": {
+"average_ionic_radius_A": 0.8775,
+"pauling_X": 1.55
+},
+"Fe": {
+"average_ionic_radius_A": 0.8525,
+"pauling_X": 1.83
+},
+"Co": {
+"average_ionic_radius_A": 0.7683333333333334,
+"pauling_X": 1.88
+},
+"Ni": {
+"average_ionic_radius_A": 0.74,
+"pauling_X": 1.91
+},
+"Cu": {
+"average_ionic_radius_A": 0.82,
+"pauling_X": 1.9
+},
+"Zn": {
+"average_ionic_radius_A": 0.88,
+"pauling_X": 1.65
+},
+"Ga": {
+"average_ionic_radius_A": 0.76,
+"pauling_X": 1.81
+},
+"Ge": {
+"average_ionic_radius_A": 0.77,
+"pauling_X": 2.01
+},
+"As": {
+"average_ionic_radius_A": 0.6599999999999999,
+"pauling_X": 2.18
+},
+"Se": {
+"average_ionic_radius_A": 1.0133333333333334,
+"pauling_X": 2.55
+},
+"Br": {
+"average_ionic_radius_A": 0.8825000000000001,
+"pauling_X": 2.96
+},
+"Kr": {
+"average_ionic_radius_A": null,
+"pauling_X": 3.0
+},
+"Rb": {
+"average_ionic_radius_A": 1.66,
+"pauling_X": 0.82
+},
+"Sr": {
+"average_ionic_radius_A": 1.32,
+"pauling_X": 0.95
+},
+"Y": {
+"average_ionic_radius_A": 1.04,
+"pauling_X": 1.22
+},
+"Zr": {
+"average_ionic_radius_A": 0.86,
+"pauling_X": 1.33
+},
+"Nb": {
+"average_ionic_radius_A": 0.82,
+"pauling_X": 1.6
+},
+"Mo": {
+"average_ionic_radius_A": 0.775,
+"pauling_X": 2.16
+},
+"Tc": {
+"average_ionic_radius_A": 0.7416666666666667,
+"pauling_X": 1.9
+},
+"Ru": {
+"average_ionic_radius_A": 0.6609999999999999,
+"pauling_X": 2.2
+},
+"Rh": {
+"average_ionic_radius_A": 0.745,
+"pauling_X": 2.28
+},
+"Pd": {
+"average_ionic_radius_A": 0.84625,
+"pauling_X": 2.2
+},
+"Ag": {
+"average_ionic_radius_A": 1.0866666666666667,
+"pauling_X": 1.93
+},
+"Cd": {
+"average_ionic_radius_A": 1.09,
+"pauling_X": 1.69
+},
+"In": {
+"average_ionic_radius_A": 0.94,
+"pauling_X": 1.78
+},
+"Sn": {
+"average_ionic_radius_A": 0.83,
+"pauling_X": 1.96
+},
+"Sb": {
+"average_ionic_radius_A": 0.8300000000000001,
+"pauling_X": 2.05
+},
+"Te": {
+"average_ionic_radius_A": 1.2933333333333332,
+"pauling_X": 2.1
+},
+"I": {
+"average_ionic_radius_A": 1.2733333333333334,
+"pauling_X": 2.66
+},
+"Xe": {
+"average_ionic_radius_A": 0.62,
+"pauling_X": 2.6
+},
+"Cs": {
+"average_ionic_radius_A": 1.81,
+"pauling_X": 0.79
+},
+"Ba": {
+"average_ionic_radius_A": 1.49,
+"pauling_X": 0.89
+},
+"La": {
+"average_ionic_radius_A": 1.172,
+"pauling_X": 1.1
+},
+"Ce": {
+"average_ionic_radius_A": 1.08,
+"pauling_X": 1.12
+},
+"Pr": {
+"average_ionic_radius_A": 1.06,
+"pauling_X": 1.13
+},
+"Nd": {
+"average_ionic_radius_A": 1.2765,
+"pauling_X": 1.14
+},
+"Pm": {
+"average_ionic_radius_A": 1.11,
+"pauling_X": 1.13
+},
+"Sm": {
+"average_ionic_radius_A": 1.229,
+"pauling_X": 1.17
+},
+"Eu": {
+"average_ionic_radius_A": 1.1985000000000001,
+"pauling_X": 1.2
+},
+"Gd": {
+"average_ionic_radius_A": 1.075,
+"pauling_X": 1.2
+},
+"Tb": {
+"average_ionic_radius_A": 0.9815,
+"pauling_X": 1.1
+},
+"Dy": {
+"average_ionic_radius_A": 1.131,
+"pauling_X": 1.22
+},
+"Ho": {
+"average_ionic_radius_A": 1.041,
+"pauling_X": 1.23
+},
+"Er": {
+"average_ionic_radius_A": 1.03,
+"pauling_X": 1.24
+},
+"Tm": {
+"average_ionic_radius_A": 1.095,
+"pauling_X": 1.25
+},
+"Yb": {
+"average_ionic_radius_A": 1.084,
+"pauling_X": 1.1
+},
+"Lu": {
+"average_ionic_radius_A": 1.001,
+"pauling_X": 1.27
+},
+"Hf": {
+"average_ionic_radius_A": 0.85,
+"pauling_X": 1.3
+},
+"Ta": {
+"average_ionic_radius_A": 0.82,
+"pauling_X": 1.5
+},
+"W": {
+"average_ionic_radius_A": 0.7666666666666666,
+"pauling_X": 2.36
+},
+"Re": {
+"average_ionic_radius_A": 0.7125,
+"pauling_X": 1.9
+},
+"Os": {
+"average_ionic_radius_A": 0.673,
+"pauling_X": 2.2
+},
+"Ir": {
+"average_ionic_radius_A": 0.765,
+"pauling_X": 2.2
+},
+"Pt": {
+"average_ionic_radius_A": 0.805,
+"pauling_X": 2.28
+},
+"Au": {
+"average_ionic_radius_A": 1.07,
+"pauling_X": 2.54
+},
+"Hg": {
+"average_ionic_radius_A": 1.245,
+"pauling_X": 2.0
+},
+"Tl": {
+"average_ionic_radius_A": 1.3325,
+"pauling_X": 1.62
+},
+"Pb": {
+"average_ionic_radius_A": 1.1225,
+"pauling_X": 2.33
+},
+"Bi": {
+"average_ionic_radius_A": 1.035,
+"pauling_X": 2.02
+},
+"Po": {
+"average_ionic_radius_A": 0.9450000000000001,
+"pauling_X": 2.0
+},
+"At": {
+"average_ionic_radius_A": 0.76,
+"pauling_X": 2.2
+},
+"Rn": {
+"average_ionic_radius_A": null,
+"pauling_X": 2.2
+},
+"Fr": {
+"average_ionic_radius_A": 1.94,
+"pauling_X": 0.7
+},
+"Ra": {
+"average_ionic_radius_A": 1.62,
+"pauling_X": 0.9
+},
+"Ac": {
+"average_ionic_radius_A": 1.26,
+"pauling_X": 1.1
+},
+"Th": {
+"average_ionic_radius_A": 1.08,
+"pauling_X": 1.3
+},
+"Pa": {
+"average_ionic_radius_A": 1.04,
+"pauling_X": 1.5
+},
+"U": {
+"average_ionic_radius_A": 0.99125,
+"pauling_X": 1.38
+},
+"Np": {
+"average_ionic_radius_A": 1.0,
+"pauling_X": 1.36
+},
+"Pu": {
+"average_ionic_radius_A": 0.9675,
+"pauling_X": 1.28
+}
+}

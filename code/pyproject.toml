@@ -1,0 +1,20 @@
+[build-system]
+requires = ["setuptools>=64"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "esb-barrier"
+version = "1.0.0"
+description = "NEB-free electrostatic-steric barrier (ESB v1.0) for ranking ion-migration hops in crystals"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = ["numpy", "scipy", "pymatgen", "spglib"]
+
+[project.scripts]
+esb = "esb.cli:main"
+
+[tool.setuptools]
+packages = ["esb"]
+
+[tool.setuptools.package-data]
+esb = ["data/*.csv"]

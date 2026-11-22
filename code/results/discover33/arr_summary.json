@@ -1,0 +1,477 @@
+{
+ "validation": {
+  "n": 11,
+  "n_fast": 4,
+  "rho": 0.48291697043289744,
+  "rho 95%": [
+   -0.2796208530805687,
+   0.9813105846555098
+  ],
+  "passed (lo > 0)": false,
+  "rho D700 (single T)": 0.3349743157434495,
+  "P@4 fast": 3,
+  "fast floor log_sigma_RT": -0.3853081758635251
+ },
+ "compounds": {
+  "Li6PS5Cl": {
+   "mid": "mp-985592",
+   "name": "Li6PS5Cl",
+   "per_T": {
+    "700": {
+     "D": 5.7137224963073023e-05,
+     "msd_Li": 6.986794910019666,
+     "melted_new": false,
+     "valid": true
+    },
+    "850": {
+     "D": 8.179472996735377e-05,
+     "msd_Li": 8.961359516294166,
+     "melted_new": false,
+     "valid": true
+    },
+    "1000": {
+     "D": 0.00012907655611827155,
+     "msd_Li": 11.486633970955138,
+     "melted_new": true,
+     "valid": false
+    }
+   },
+   "n_valid": 2,
+   "fitted": true,
+   "Ea_eV": 0.12263062698898575,
+   "lnD0": -7.7370984758562384,
+   "D300": 3.799416468310682e-06,
+   "log_sigma_RT": -0.2836821979277783,
+   "score": -0.2836821979277783,
+   "exp_log_sigma": -2.886056647693163
+  },
+  "Li7PS6": {
+   "mid": "mp-1211324",
+   "name": "Li7PS6",
+   "per_T": {
+    "700": {
+     "D": 5.2096035129678555e-05,
+     "msd_Li": 4.826715171435476,
+     "melted_new": false,
+     "valid": true
+    },
+    "850": {
+     "D": 9.428338209837648e-05,
+     "msd_Li": 8.740879352337645,
+     "melted_new": false,
+     "valid": true
+    },
+    "1000": {
+     "D": 0.00010151966975222766,
+     "msd_Li": 10.278714961257776,
+     "melted_new": false,
+     "valid": true
+    }
+   },
+   "n_valid": 3,
+   "fitted": true,
+   "Ea_eV": 0.13884777808505902,
+   "lnD0": -7.506073172998404,
+   "D300": 2.556311412993939e-06,
+   "log_sigma_RT": -0.3535988660985156,
+   "score": -0.3535988660985156,
+   "exp_log_sigma": -4.875890719404962
+  },
+  "Li5AlO4": {
+   "mid": "mp-7535",
+   "name": "Li5AlO4",
+   "per_T": {
+    "700": {
+     "D": 0.0,
+     "msd_Li": 0.21140962042420225,
+     "melted_new": false,
+     "valid": false
+    },
+    "850": {
+     "D": 0.0,
+     "msd_Li": 0.30106212416661504,
+     "melted_new": false,
+     "valid": false
+    },
+    "1000": {
+     "D": 1.4554696447443391e-05,
+     "msd_Li": 1.3458635270677721,
+     "melted_new": false,
+     "valid": true
+    }
+   },
+   "n_valid": 1,
+   "fitted": false,
+   "score": -94.83699684777069,
+   "exp_log_sigma": -9.301029995663981
+  },
+  "Li2SO4": {
+   "mid": "mp-4556",
+   "name": "Li2SO4",
+   "per_T": {
+    "700": {
+     "D": 1.2474650489230063e-05,
+     "msd_Li": 1.0985429093445767,
+     "melted_new": false,
+     "valid": true
+    },
+    "850": {
+     "D": 6.0824603305533636e-05,
+     "msd_Li": 5.34015605175522,
+     "melted_new": true,
+     "valid": false
+    },
+    "1000": {
+     "D": 7.199568695911624e-05,
+     "msd_Li": 6.367541470154762,
+     "melted_new": true,
+     "valid": false
+    }
+   },
+   "n_valid": 1,
+   "fitted": false,
+   "score": -94.9039716134581,
+   "exp_log_sigma": -13.853871964321762
+  },
+  "Li3OCl": {
+   "mid": "mp-985585",
+   "name": "Li3OCl",
+   "per_T": {
+    "700": {
+     "D": 0.0,
+     "msd_Li": 0.2777424765646519,
+     "melted_new": false,
+     "valid": false
+    },
+    "850": {
+     "D": 0.0,
+     "msd_Li": 0.3512636087651064,
+     "melted_new": false,
+     "valid": false
+    },
+    "1000": {
+     "D": 0.0,
+     "msd_Li": 0.35472036982962807,
+     "melted_new": false,
+     "valid": false
+    }
+   },
+   "n_valid": 0,
+   "fitted": false,
+   "score": -150,
+   "exp_log_sigma": -2.336320532806835
+  },
+  "Li3N": {
+   "mid": "mp-2251",
+   "name": "Li3N",
+   "per_T": {
+    "700": {
+     "D": 1.9106925050664148e-05,
+     "msd_Li": 2.108008466008563,
+     "melted_new": false,
+     "valid": true
+    },
+    "850": {
+     "D": 1.931649471158752e-05,
+     "msd_Li": 2.177972143466926,
+     "melted_new": false,
+     "valid": true
+    },
+    "1000": {
+     "D": 2.2296501074298157e-05,
+     "msd_Li": 3.6228020868427295,
+     "melted_new": false,
+     "valid": true
+    }
+   },
+   "n_valid": 3,
+   "fitted": true,
+   "Ea_eV": 0.029170430496408523,
+   "lnD0": -10.403584415993418,
+   "D300": 9.811581529273535e-06,
+   "log_sigma_RT": 0.612907503897782,
+   "score": 0.612907503897782,
+   "exp_log_sigma": -3.2403321553103694
+  },
+  "Li9S3N": {
+   "mid": "mp-557964",
+   "name": "Li9S3N",
+   "per_T": {
+    "700": {
+     "D": 2.400003518633621e-05,
+     "msd_Li": 2.695004286987446,
+     "melted_new": false,
+     "valid": true
+    },
+    "850": {
+     "D": 3.5371141007593084e-05,
+     "msd_Li": 3.4385015093791784,
+     "melted_new": false,
+     "valid": true
+    },
+    "1000": {
+     "D": 4.708027960673167e-05,
+     "msd_Li": 4.922744430473356,
+     "melted_new": false,
+     "valid": true
+    }
+   },
+   "n_valid": 3,
+   "fitted": true,
+   "Ea_eV": 0.1352822223760357,
+   "lnD0": -8.397074777192923,
+   "D300": 1.2038028865099826e-06,
+   "log_sigma_RT": -0.4030239399815003,
+   "score": -0.4030239399815003,
+   "exp_log_sigma": -6.080921907623926
+  },
+  "LiI": {
+   "mid": "mp-570935",
+   "name": "LiI",
+   "per_T": {
+    "700": {
+     "D": 5.0833943153987384e-05,
+     "msd_Li": 5.2493846843905985,
+     "melted_new": false,
+     "valid": true
+    },
+    "850": {
+     "D": 0.0001864274080475481,
+     "msd_Li": 14.174014610723352,
+     "melted_new": false,
+     "valid": true
+    },
+    "1000": {
+     "D": 0.00015276351984023275,
+     "msd_Li": 18.46048267915505,
+     "melted_new": true,
+     "valid": false
+    }
+   },
+   "n_valid": 2,
+   "fitted": true,
+   "Ea_eV": 0.4441885802147654,
+   "lnD0": -2.5232397037647813,
+   "D300": 2.7677762008736017e-09,
+   "log_sigma_RT": -3.5922082581532804,
+   "score": -3.5922082581532804,
+   "exp_log_sigma": -7.0
+  },
+  "Li7SbO6": {
+   "mid": "mp-27453",
+   "name": "Li7SbO6",
+   "per_T": {
+    "700": {
+     "D": 0.0,
+     "msd_Li": 0.9532277663848359,
+     "melted_new": false,
+     "valid": false
+    },
+    "850": {
+     "D": 7.198142672021596e-06,
+     "msd_Li": 1.1584974421272651,
+     "melted_new": false,
+     "valid": true
+    },
+    "1000": {
+     "D": 1.3363281402034321e-05,
+     "msd_Li": 1.662635152130973,
+     "melted_new": false,
+     "valid": true
+    }
+   },
+   "n_valid": 2,
+   "fitted": true,
+   "Ea_eV": 0.3021148266802271,
+   "lnD0": -7.717102718437766,
+   "D300": 3.742820580157521e-09,
+   "log_sigma_RT": -2.9188363152389414,
+   "score": -2.9188363152389414,
+   "exp_log_sigma": -7.173925197299173
+  },
+  "Li6ZnO4": {
+   "mid": "mp-14495",
+   "name": "Li6ZnO4",
+   "per_T": {
+    "700": {
+     "D": 0.0,
+     "msd_Li": 0.16251177462851102,
+     "melted_new": false,
+     "valid": false
+    },
+    "850": {
+     "D": 0.0,
+     "msd_Li": 0.16371556415112004,
+     "melted_new": false,
+     "valid": false
+    },
+    "1000": {
+     "D": 0.0,
+     "msd_Li": 0.4184180326304424,
+     "melted_new": false,
+     "valid": false
+    }
+   },
+   "n_valid": 0,
+   "fitted": false,
+   "score": -150,
+   "exp_log_sigma": -9.117240228451024
+  },
+  "LiGa(SeO3)2": {
+   "mid": "mp-1198930",
+   "name": "LiGa(SeO3)2",
+   "per_T": {
+    "700": {
+     "D": 8.721372141753636e-06,
+     "msd_Li": 1.3228340153542917,
+     "melted_new": false,
+     "valid": true
+    },
+    "850": {
+     "D": 6.498434390772706e-05,
+     "msd_Li": 7.81273143761662,
+     "melted_new": false,
+     "valid": true
+    },
+    "1000": {
+     "D": 7.604771870091786e-06,
+     "msd_Li": 3.0617360101358133,
+     "melted_new": false,
+     "valid": true
+    }
+   },
+   "n_valid": 3,
+   "fitted": true,
+   "Ea_eV": 0.021360633987582717,
+   "lnD0": -10.728071811360914,
+   "D300": 9.594332000347302e-06,
+   "log_sigma_RT": -0.3853081758635251,
+   "score": -0.3853081758635251,
+   "exp_log_sigma": -3.958607314841775
+  }
+ },
+ "candidates": {
+  "Li8TiS6": {
+   "mid": "mp-753546",
+   "name": "Li8TiS6",
+   "per_T": {
+    "700": {
+     "D": 6.052733681335884e-05,
+     "msd_Li": 5.625663789746977,
+     "melted_new": false,
+     "valid": true
+    },
+    "850": {
+     "D": 5.614953502730856e-05,
+     "msd_Li": 6.251724367336406,
+     "melted_new": false,
+     "valid": true
+    },
+    "1000": {
+     "D": 0.00010293471752555084,
+     "msd_Li": 9.733870246880556,
+     "melted_new": false,
+     "valid": true
+    }
+   },
+   "n_valid": 3,
+   "fitted": true,
+   "Ea_eV": 0.09769807709353906,
+   "lnD0": -8.198048649275998,
+   "D300": 6.286040870283768e-06,
+   "log_sigma_RT": 0.05857714054492048,
+   "score": 0.05857714054492048,
+   "recommend": false
+  },
+  "Li4TiS4": {
+   "mid": "mp-756811",
+   "name": "Li4TiS4",
+   "per_T": {
+    "700": {
+     "D": 5.2486982530658415e-05,
+     "msd_Li": 5.294115057555612,
+     "melted_new": false,
+     "valid": true
+    },
+    "850": {
+     "D": 7.017381097870764e-05,
+     "msd_Li": 7.831253720892001,
+     "melted_new": true,
+     "valid": false
+    },
+    "1000": {
+     "D": 9.111025881794666e-05,
+     "msd_Li": 8.875717027144763,
+     "melted_new": true,
+     "valid": false
+    }
+   },
+   "n_valid": 1,
+   "fitted": false,
+   "score": -94.27994839404369,
+   "recommend": false
+  },
+  "LiGdCl4": {
+   "mid": "mp-28122",
+   "name": "LiGdCl4",
+   "per_T": {
+    "700": {
+     "D": 9.888106324262279e-06,
+     "msd_Li": 1.4605070782822223,
+     "melted_new": false,
+     "valid": true
+    },
+    "850": {
+     "D": 4.197672022523607e-05,
+     "msd_Li": 5.567844965282604,
+     "melted_new": false,
+     "valid": true
+    },
+    "1000": {
+     "D": 7.253701514100577e-06,
+     "msd_Li": 3.5189141130116153,
+     "melted_new": false,
+     "valid": true
+    }
+   },
+   "n_valid": 3,
+   "fitted": false,
+   "Ea_eV": -0.024179930181400775,
+   "lnD0": -11.48271130776027,
+   "score": -74.3769914972383,
+   "recommend": false
+  },
+  "Li5SbS4": {
+   "mid": "mp-768197",
+   "name": "Li5SbS4",
+   "per_T": {
+    "700": {
+     "D": 4.5429538796108825e-05,
+     "msd_Li": 4.990822308954145,
+     "melted_new": false,
+     "valid": true
+    },
+    "850": {
+     "D": 7.174144225357929e-05,
+     "msd_Li": 7.287257137460483,
+     "melted_new": true,
+     "valid": false
+    },
+    "1000": {
+     "D": 0.00010598757349197053,
+     "msd_Li": 10.06827143617173,
+     "melted_new": false,
+     "valid": true
+    }
+   },
+   "n_valid": 2,
+   "fitted": true,
+   "Ea_eV": 0.17033926083638815,
+   "lnD0": -7.175483602612111,
+   "D300": 1.0523333719655107e-06,
+   "log_sigma_RT": -0.7618953308567527,
+   "score": -0.7618953308567527,
+   "recommend": false
+  }
+ }
+}

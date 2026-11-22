@@ -1,0 +1,68 @@
+src/dd_round10_eval.py:31: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  c['_id'] = c.name
+sigma group seed 17 done
+sigma group seed 42 done
+sigma group seed 2026 done
+ea group seed 17 done
+ea group seed 42 done
+ea group seed 2026 done
+                target                    score  records  groups  spearman_raw_col_vs_target   lo95  hi95  fast_fraction  macro_AUCPR  AUCPR_lo95  AUCPR_hi95
+            log_target                neg_dd_3D      163      82                      -0.239 -0.417 0.087          0.503       58.736      46.888      70.750
+            log_target                neg_dd_2D      163      82                      -0.200 -0.377 0.098          0.503       59.888      49.127      70.742
+            log_target r_3D_A (bottleneck-like)      163      82                       0.313 -0.202 0.427          0.503       61.150      45.212      69.727
+Arrhenius Barrier (eV)                    dd_3D      133      69                       0.060 -0.236 0.220            NaN          NaN         NaN         NaN
+Arrhenius Barrier (eV)                    dd_2D      133      69                       0.050 -0.223 0.222            NaN          NaN         NaN         NaN
+Arrhenius Barrier (eV)                   r_3D_A      133      69                      -0.289 -0.434 0.165            NaN          NaN         NaN         NaN
+  model                   mode       vs  groups  records  group_gain_dex   lo95   hi95  widened_lo  widened_hi  base_group_MAE    target
+     RF         controls+dd_3D controls      82      163          -0.005 -0.067  0.056      -0.097       0.080           1.447 log_sigma
+     RF         controls+dd_2D controls      82      163          -0.011 -0.056  0.037      -0.075       0.055           1.447 log_sigma
+     RF controls+dd_3D+dd_pass controls      82      163          -0.005 -0.067  0.056      -0.095       0.079           1.447 log_sigma
+  Ridge         controls+dd_3D controls      82      163          -0.006 -0.109  0.091      -0.148       0.129           1.704 log_sigma
+  Ridge         controls+dd_2D controls      82      163           0.018 -0.074  0.097      -0.110       0.132           1.704 log_sigma
+  Ridge controls+dd_3D+dd_pass controls      82      163          -0.008 -0.119  0.100      -0.164       0.132           1.704 log_sigma
+XGBoost         controls+dd_3D controls      82      163           0.015 -0.089  0.113      -0.134       0.145           1.481 log_sigma
+XGBoost         controls+dd_2D controls      82      163           0.009 -0.058  0.076      -0.088       0.108           1.481 log_sigma
+XGBoost controls+dd_3D+dd_pass controls      82      163           0.015 -0.089  0.113      -0.134       0.145           1.481 log_sigma
+     RF         controls+dd_3D controls      69      133          -0.001 -0.003 -0.000      -0.003       0.001           0.115        Ea
+     RF         controls+dd_2D controls      69      133          -0.002 -0.004 -0.000      -0.004       0.000           0.115        Ea
+     RF controls+dd_3D+dd_pass controls      69      133          -0.001 -0.003 -0.000      -0.004       0.001           0.115        Ea
+  Ridge         controls+dd_3D controls      69      133          -0.002 -0.007  0.002      -0.009       0.003           0.134        Ea
+  Ridge         controls+dd_2D controls      69      133          -0.001 -0.002  0.000      -0.003       0.001           0.134        Ea
+  Ridge controls+dd_3D+dd_pass controls      69      133          -0.003 -0.007  0.001      -0.009       0.003           0.134        Ea
+XGBoost         controls+dd_3D controls      69      133          -0.001 -0.004  0.002      -0.005       0.004           0.122        Ea
+XGBoost         controls+dd_2D controls      69      133          -0.001 -0.004  0.002      -0.005       0.003           0.122        Ea
+XGBoost controls+dd_3D+dd_pass controls      69      133          -0.001 -0.004  0.002      -0.005       0.004           0.122        Ea
+  model    mode              vs  groups  records  group_gain_dex   lo95  hi95  widened_lo  widened_hi  base_group_MAE    target
+  Ridge dd_only median_baseline      82      163           0.127  0.006 0.236       0.006       0.236           1.783 log_sigma
+     RF dd_only median_baseline      82      163           0.100 -0.086 0.282      -0.086       0.282           1.783 log_sigma
+XGBoost dd_only median_baseline      82      163           0.101 -0.089 0.289      -0.089       0.289           1.783 log_sigma
+  Ridge dd_only median_baseline      69      133          -0.006 -0.016 0.002      -0.016       0.002           0.123        Ea
+     RF dd_only median_baseline      69      133          -0.007 -0.016 0.002      -0.016       0.002           0.123        Ea
+XGBoost dd_only median_baseline      69      133          -0.004 -0.013 0.006      -0.013       0.006           0.123        Ea
+{
+ "plumbing_test": false,
+ "records": 163,
+ "groups": 82,
+ "excluded_all_seeds_failed": [],
+ "seed_failures": 0,
+ "non_percolating_records": {
+  "3D": 8,
+  "2D": 5
+ },
+ "ea_records": 133,
+ "T2_cutoff": {
+  "fast_records": 82,
+  "pass_records": 115,
+  "recall_fast_passing": 0.8048780487804879,
+  "precision_pass_is_fast": 0.5739130434782609,
+  "base_rate_fast": 0.5030674846625767
+ },
+ "T3_sigma_records": 163,
+ "T3_sigma_groups": 82,
+ "T3_ea_records": 133,
+ "T3_ea_groups": 69,
+ "T3_Ea_widened_positive": 0,
+ "T3_Ea_models_passing_by_mode": {},
+ "T3_log_sigma_widened_positive": 0,
+ "T3_log_sigma_models_passing_by_mode": {}
+}

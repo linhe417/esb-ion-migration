@@ -1,0 +1,23 @@
+{
+ "errors": 0,
+ "ref_choice_pearson_vs_S1": {
+  "dd_esbts_mean": 0.585402996250324,
+  "dd_esbts_nn": 0.5062474650095943
+ },
+ "frozen": "dd_esbts_mean",
+ "dd_lin_pearson_vs_S1": 0.4692002060407904,
+ "P1_pass(>=3 ions)": 1,
+ "P1_pass": false,
+ "P2_pass(>=3 ions)": 0,
+ "P2_pass": false
+}
+ion  paths  structures  rho_ESB  AUC_ESB  rho_dd_esbts  AUC_dd_esbts  rho_dd_lin  AUC_dd_lin  rho_combo  AUC_combo P2_combo_minus_ESB_CI  rho_dd_free_matched  rho_dd_esbts_matched  AUC_dd_free_matched  AUC_dd_esbts_matched P1_ddesbts_minus_ddfree_CI
+  K    291          22    0.732   81.298         0.544        70.922       0.557      74.431      0.681     78.994        [-0.097, 0.01]                0.366                 0.529               62.906                67.631            [-0.044, 0.397]
+ Li    472          39    0.746   80.010         0.731        79.223       0.629      73.254      0.778     81.810       [-0.013, 0.085]                0.300                 0.735               59.216                76.226             [0.293, 0.556]
+ Mg    131          10    0.776   86.027         0.679        81.514       0.591      75.571      0.789     87.684       [-0.041, 0.078]                0.271                 0.651               59.702                82.753            [-0.013, 0.674]
+ Na    286          16    0.790   84.059         0.568        76.707       0.454      70.766      0.721     82.820       [-0.139, 0.061]                0.384                 0.387               57.267                64.410            [-0.219, 0.378]
+ion  rho_ESB  rho_dd_esbts  rho_dd_NEB  rho_combo  AUC_ESB  AUC_dd_esbts  AUC_dd_NEB  AUC_combo combo_minus_ddNEB_CI
+  K    0.832         0.622       0.644      0.773   89.019        78.028      80.516     86.204        [0.041, 0.24]
+ Li    0.752         0.727       0.703      0.776   76.260        76.468      76.812     77.731       [0.025, 0.128]
+ Mg    0.502         0.505       0.426      0.543   78.400        78.465      80.483     82.247      [-0.027, 0.256]
+ Na    0.596         0.557       0.606      0.622   78.089        74.416      81.247     80.293      [-0.123, 0.154]

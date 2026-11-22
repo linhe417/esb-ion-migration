@@ -1,0 +1,21 @@
+{
+  "experiment": "optimization_round20",
+  "date": "2026-11-12",
+  "hashes": {
+    "PROTOCOL.md": "df7a7274efcb31ee0fc122aa773bc98932d90b2f2311b7d6a0241a8a400d0d69",
+    "REPORT.md": "bd9cc1368497c70f9e29461b902982a44420169eca87a1e544f7568dd53c66d0",
+    "compute_candidates.py": "4b7316b464084c01bbaba84e4b4d15cabfa6fca0e29455ede9933e4c371abbc7",
+    "evaluate.py": "eb1fca2054eede3592a2a4d6f469d9e051c83b2a96b59103a861fc318e25f470",
+    "nested_cv.py": "803ceca8ac2472f61e04b3644d08619f7d5ebe1bc2b1bb8a52067831f48e4335",
+    "check.py": "59964586832daa6ca3ded4fcfdd60f4d9120a0a70569372aa5503a4051c0e7cd",
+    "candidate_features.csv": "648092b53d187714a4a2d759fc95b1f19378cfb868e07a3410ca987d4936149d",
+    "candidate_selection_metrics.csv": "0af7ef98f562f5311265836dd385a0c79f21fcd5c15a2e5fbce0ae017d3bf22b",
+    "locked_selection.json": "f9d213810e96b1520ff48a5989813e84743283cc2cd2fb6aba936fed3816bd0a",
+    "locked_metrics.csv": "5dd76e4d6849e09ad086592d9d8cef943e13829c333e540abfbfff2def256b55",
+    "calibration_metrics.csv": "a077b0b80ebbc9bb4f11158b3dff949c198de6133a2e4e309fda488c3a3b6920",
+    "test_bootstrap_draws.csv": "aa9466581c1361f07816b57cf9af01e53552d3b09264405302a00de2579cd1a8",
+    "summary.json": "1e78c48189ebc72e85dc6d8bc2f484d83d6cb3269a1020de7448777496743b25",
+    "nested_cv_summary.json": "04423975ba76baea42fb0f5dd263fbcc75d73aca8dc5b345453da8f40dd16245",
+    "checks.json": "d2fd01653cdd131538559f205069b1da14525002ab492685793273d8a4b29382"
+  }
+}

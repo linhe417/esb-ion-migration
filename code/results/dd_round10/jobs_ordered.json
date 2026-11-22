@@ -1,0 +1,3920 @@
+{
+ "n_records": 163,
+ "n_jobs": 489,
+ "missing": [],
+ "jobs": [
+  {
+   "name": "235207",
+   "seed": 17,
+   "cif": "experiments/dd_round10/cif/235207_s17.cif",
+   "formula": "Li22Al2Sn3S20",
+   "n_atoms": 94,
+   "n_Li": 44
+  },
+  {
+   "name": "254046",
+   "seed": 17,
+   "cif": "experiments/dd_round10/cif/254046_s17.cif",
+   "formula": "Li2La3Ti4AlO15",
+   "n_atoms": 100,
+   "n_Li": 8
+  },
+  {
+   "name": "254045",
+   "seed": 17,
+   "cif": "experiments/dd_round10/cif/254045_s17.cif",
+   "formula": "Li9La11Ti18Al2O60",
+   "n_atoms": 100,
+   "n_Li": 9
+  },
+  {
+   "name": "254048",
+   "seed": 17,
+   "cif": "experiments/dd_round10/cif/254048_s17.cif",
+   "formula": "Li3La7Ti6Al4O30",
+   "n_atoms": 100,
+   "n_Li": 6
+  },
+  {
+   "name": "Li5.5PS4.5Cl1.5",
+   "seed": 17,
+   "cif": "experiments/dd_round10/cif/Li5.5PS4.5Cl1.5_s17.cif",
+   "formula": "Li11P2(S3Cl)3",
+   "n_atoms": 100,
+   "n_Li": 44
+  },
+  {
+   "name": "254047",
+   "seed": 17,
+   "cif": "experiments/dd_round10/cif/254047_s17.cif",
+   "formula": "Li7La13Ti14Al6O60",
+   "n_atoms": 100,
+   "n_Li": 7
+  },
+  {
+   "name": "421479",
+   "seed": 17,
+   "cif": "experiments/dd_round10/cif/421479_s17.cif",
+   "formula": "Li6PClO5",
+   "n_atoms": 104,
+   "n_Li": 48
+  },
+  {
+   "name": "Li6PS5I_n",
+   "seed": 17,
+   "cif": "experiments/dd_round10/cif/Li6PS5I_n_s17.cif",
+   "formula": "Li6PS5I",
+   "n_atoms": 104,
+   "n_Li": 48
+  },
+  {
+   "name": "Li6PSe5I",
+   "seed": 17,
+   "cif": "experiments/dd_round10/cif/Li6PSe5I_s17.cif",
+   "formula": "Li6PSe5I",
+   "n_atoms": 104,
+   "n_Li": 48
+  },
+  {
+   "name": "Li6PS5Br_10disorder",
+   "seed": 17,
+   "cif": "experiments/dd_round10/cif/Li6PS5Br_10disorder_s17.cif",
+   "formula": "Li6PS5Br",
+   "n_atoms": 104,
+   "n_Li": 48
+  },
+  {
+   "name": "Li6PS5Cl_n",
+   "seed": 17,
+   "cif": "experiments/dd_round10/cif/Li6PS5Cl_n_s17.cif",
+   "formula": "Li6PS5Cl",
+   "n_atoms": 104,
+   "n_Li": 48
+  },
+  {
+   "name": "Li6PS5Br_0Se",
+   "seed": 17,
+   "cif": "experiments/dd_round10/cif/Li6PS5Br_0Se_s17.cif",
+   "formula": "Li6PS5Br",
+   "n_atoms": 104,
+   "n_Li": 48
+  },
+  {
+   "name": "Li6PS5Br0.75Cl0.25_n",
+   "seed": 17,
+   "cif": "experiments/dd_round10/cif/Li6PS5Br0.75Cl0.25_n_s17.cif",
+   "formula": "Li24P4S20Br3Cl",
+   "n_atoms": 104,
+   "n_Li": 48
+  },
+  {
+   "name": "Li6PS5Br_n",
+   "seed": 17,
+   "cif": "experiments/dd_round10/cif/Li6PS5Br_n_s17.cif",
+   "formula": "Li6PS5Br",
+   "n_atoms": 104,
+   "n_Li": 48
+  },
+  {
+   "name": "240749",
+   "seed": 17,
+   "cif": "experiments/dd_round10/cif/240749_s17.cif",
+   "formula": "Li9S3N",
+   "n_atoms": 104,
+   "n_Li": 72
+  },
+  {
+   "name": "Li6PS5I",
+   "seed": 17,
+   "cif": "experiments/dd_round10/cif/Li6PS5I_s17.cif",
+   "formula": "Li6PS5I",
+   "n_atoms": 104,
+   "n_Li": 48
+  },
+  {
+   "name": "Li6PS5Cl1",
+   "seed": 17,
+   "cif": "experiments/dd_round10/cif/Li6PS5Cl1_s17.cif",
+   "formula": "Li6PS5Cl",
+   "n_atoms": 104,
+   "n_Li": 48
+  },
+  {
+   "name": "Li6P1Si0S5Br",
+   "seed": 17,
+   "cif": "experiments/dd_round10/cif/Li6P1Si0S5Br_s17.cif",
+   "formula": "Li6PS5Br",
+   "n_atoms": 104,
+   "n_Li": 48
+  },
+  {
+   "name": "Li6PS5Br_18disorder",
+   "seed": 17,
+   "cif": "experiments/dd_round10/cif/Li6PS5Br_18disorder_s17.cif",
+   "formula": "Li6PS5Br",
+   "n_atoms": 104,
+   "n_Li": 48
+  },
+  {
+   "name": "259205",
+   "seed": 17,
+   "cif": "experiments/dd_round10/cif/259205_s17.cif",
+   "formula": "Li6PS5Cl",
+   "n_atoms": 104,
+   "n_Li": 48
+  },
+  {
+   "name": "Li6PS5I0.50Br0.50_n",
+   "seed": 17,
+   "cif": "experiments/dd_round10/cif/Li6PS5I0.50Br0.50_n_s17.cif",
+   "formula": "Li12P2S10IBr",
+   "n_atoms": 104,
+   "n_Li": 48
+  },
+  {
+   "name": "Li6PS4SeBr",
+   "seed": 17,
+   "cif": "experiments/dd_round10/cif/Li6PS4SeBr_s17.cif",
+   "formula": "Li6PSeS4Br",
+   "n_atoms": 104,
+   "n_Li": 48
+  },
+  {
+   "name": "LSPSI_X000",
+   "seed": 17,
+   "cif": "experiments/dd_round10/cif/LSPSI_X000_s17.cif",
+   "formula": "Li6PS5I",
+   "n_atoms": 104,
+   "n_Li": 48
+  },
+  {
+   "name": "Li6PS5Br0.25Cl0.75_n",
+   "seed": 17,
+   "cif": "experiments/dd_round10/cif/Li6PS5Br0.25Cl0.75_n_s17.cif",
+   "formula": "Li24P4S20BrCl3",
+   "n_atoms": 104,
+   "n_Li": 48
+  },
+  {
+   "name": "259201",
+   "seed": 17,
+   "cif": "experiments/dd_round10/cif/259201_s17.cif",
+   "formula": "Li12P2S10BrCl",
+   "n_atoms": 104,
+   "n_Li": 48
+  },
+  {
+   "name": "Li6PS3Se2I",
+   "seed": 17,
+   "cif": "experiments/dd_round10/cif/Li6PS3Se2I_s17.cif",
+   "formula": "Li6PSe2S3I",
+   "n_atoms": 104,
+   "n_Li": 48
+  },
+  {
+   "name": "Li6PS5Br_quench",
+   "seed": 17,
+   "cif": "experiments/dd_round10/cif/Li6PS5Br_quench_s17.cif",
+   "formula": "Li6PS5Br",
+   "n_atoms": 104,
+   "n_Li": 48
+  },
+  {
+   "name": "259200",
+   "seed": 17,
+   "cif": "experiments/dd_round10/cif/259200_s17.cif",
+   "formula": "Li6PS5Cl",
+   "n_atoms": 104,
+   "n_Li": 48
+  },
+  {
+   "name": "Li6PS2Se3I",
+   "seed": 17,
+   "cif": "experiments/dd_round10/cif/Li6PS2Se3I_s17.cif",
+   "formula": "Li6PSe3S2I",
+   "n_atoms": 104,
+   "n_Li": 48
+  },
+  {
+   "name": "Se_Sn000",
+   "seed": 17,
+   "cif": "experiments/dd_round10/cif/Se_Sn000_s17.cif",
+   "formula": "Li6PSe5I",
+   "n_atoms": 104,
+   "n_Li": 48
+  },
+  {
+   "name": "Li6PS5Br0.5Cl0.5_n",
+   "seed": 17,
+   "cif": "experiments/dd_round10/cif/Li6PS5Br0.5Cl0.5_n_s17.cif",
+   "formula": "Li12P2S10BrCl",
+   "n_atoms": 104,
+   "n_Li": 48
+  },
+  {
+   "name": "Li6.125P0.875Si0.125S5Br",
+   "seed": 17,
+   "cif": "experiments/dd_round10/cif/Li6.125P0.875Si0.125S5Br_s17.cif",
+   "formula": "Li49SiP7(S5Br)8",
+   "n_atoms": 105,
+   "n_Li": 49
+  },
+  {
+   "name": "150918",
+   "seed": 17,
+   "cif": "experiments/dd_round10/cif/150918_s17.cif",
+   "formula": "Li15VGe3O16",
+   "n_atoms": 105,
+   "n_Li": 45
+  },
+  {
+   "name": "Li6.25PS5.25Cl0.75",
+   "seed": 17,
+   "cif": "experiments/dd_round10/cif/Li6.25PS5.25Cl0.75_s17.cif",
+   "formula": "Li25P4(S7Cl)3",
+   "n_atoms": 106,
+   "n_Li": 50
+  },
+  {
+   "name": "Li2ZrCl4_p3m1",
+   "seed": 17,
+   "cif": "experiments/dd_round10/cif/Li2ZrCl4_p3m1_s17.cif",
+   "formula": "Li2ZrCl6",
+   "n_atoms": 108,
+   "n_Li": 24
+  },
+  {
+   "name": "Li6.5PS5.5Cl0.5",
+   "seed": 17,
+   "cif": "experiments/dd_round10/cif/Li6.5PS5.5Cl0.5_s17.cif",
+   "formula": "Li13P2S11Cl",
+   "n_atoms": 108,
+   "n_Li": 52
+  },
+  {
+   "name": "Li6.75PS5.75Cl0.25",
+   "seed": 17,
+   "cif": "experiments/dd_round10/cif/Li6.75PS5.75Cl0.25_s17.cif",
+   "formula": "Li27P4S23Cl",
+   "n_atoms": 110,
+   "n_Li": 54
+  },
+  {
+   "name": "263764",
+   "seed": 17,
+   "cif": "experiments/dd_round10/cif/263764_s17.cif",
+   "formula": "Li3AlGe3(PO4)6",
+   "n_atoms": 111,
+   "n_Li": 9
+  },
+  {
+   "name": "263763",
+   "seed": 17,
+   "cif": "experiments/dd_round10/cif/263763_s17.cif",
+   "formula": "Li3AlGe3(PO4)6",
+   "n_atoms": 111,
+   "n_Li": 9
+  },
+  {
+   "name": "74957",
+   "seed": 17,
+   "cif": "experiments/dd_round10/cif/74957_s17.cif",
+   "formula": "Li2MgCl4",
+   "n_atoms": 112,
+   "n_Li": 32
+  },
+  {
+   "name": "74959",
+   "seed": 17,
+   "cif": "experiments/dd_round10/cif/74959_s17.cif",
+   "formula": "Li2VCl4",
+   "n_atoms": 112,
+   "n_Li": 32
+  },
+  {
+   "name": "402062",
+   "seed": 17,
+   "cif": "experiments/dd_round10/cif/402062_s17.cif",
+   "formula": "Li2ZnI4",
+   "n_atoms": 112,
+   "n_Li": 32
+  },
+  {
+   "name": "413370",
+   "seed": 17,
+   "cif": "experiments/dd_round10/cif/413370_s17.cif",
+   "formula": "Li7SbO6",
+   "n_atoms": 112,
+   "n_Li": 56
+  },
+  {
+   "name": "Li3YCl6_mechanochemical",
+   "seed": 17,
+   "cif": "experiments/dd_round10/cif/Li3YCl6_mechanochemical_s17.cif",
+   "formula": "Li3YCl6",
+   "n_atoms": 120,
+   "n_Li": 36
+  },
+  {
+   "name": "167528",
+   "seed": 17,
+   "cif": "experiments/dd_round10/cif/167528_s17.cif",
+   "formula": "Li3H4IN2",
+   "n_atoms": 120,
+   "n_Li": 36
+  },
+  {
+   "name": "238603",
+   "seed": 17,
+   "cif": "experiments/dd_round10/cif/238603_s17.cif",
+   "formula": "Li4SiO4",
+   "n_atoms": 126,
+   "n_Li": 56
+  },
+  {
+   "name": "Li6PS5Br_60Se",
+   "seed": 17,
+   "cif": "experiments/dd_round10/cif/Li6PS5Br_60Se_s17.cif",
+   "formula": "Li30P5Se3S22Br5",
+   "n_atoms": 130,
+   "n_Li": 60
+  },
+  {
+   "name": "Li6PS5Br_33disorder",
+   "seed": 17,
+   "cif": "experiments/dd_round10/cif/Li6PS5Br_33disorder_s17.cif",
+   "formula": "Li6PS5Br",
+   "n_atoms": 130,
+   "n_Li": 60
+  },
+  {
+   "name": "Li6PS5Br_28disorder",
+   "seed": 17,
+   "cif": "experiments/dd_round10/cif/Li6PS5Br_28disorder_s17.cif",
+   "formula": "Li6PS5Br",
+   "n_atoms": 130,
+   "n_Li": 60
+  },
+  {
+   "name": "Li6PS5Br_80Se",
+   "seed": 17,
+   "cif": "experiments/dd_round10/cif/Li6PS5Br_80Se_s17.cif",
+   "formula": "Li30P5Se4S21Br5",
+   "n_atoms": 130,
+   "n_Li": 60
+  },
+  {
+   "name": "Li6PS5Br_20Se",
+   "seed": 17,
+   "cif": "experiments/dd_round10/cif/Li6PS5Br_20Se_s17.cif",
+   "formula": "Li30P5SeS24Br5",
+   "n_atoms": 130,
+   "n_Li": 60
+  },
+  {
+   "name": "Li6PS5Br_30Se",
+   "seed": 17,
+   "cif": "experiments/dd_round10/cif/Li6PS5Br_30Se_s17.cif",
+   "formula": "Li60P10Se3S47Br10",
+   "n_atoms": 130,
+   "n_Li": 60
+  },
+  {
+   "name": "Li6PS5Br_39disorder",
+   "seed": 17,
+   "cif": "experiments/dd_round10/cif/Li6PS5Br_39disorder_s17.cif",
+   "formula": "Li6PS5Br",
+   "n_atoms": 130,
+   "n_Li": 60
+  },
+  {
+   "name": "Li6PS5Br_90Se",
+   "seed": 17,
+   "cif": "experiments/dd_round10/cif/Li6PS5Br_90Se_s17.cif",
+   "formula": "Li60P10Se9S41Br10",
+   "n_atoms": 130,
+   "n_Li": 60
+  },
+  {
+   "name": "Li6PS5Br_50Se",
+   "seed": 17,
+   "cif": "experiments/dd_round10/cif/Li6PS5Br_50Se_s17.cif",
+   "formula": "Li12P2SeS9Br2",
+   "n_atoms": 130,
+   "n_Li": 60
+  },
+  {
+   "name": "234588",
+   "seed": 17,
+   "cif": "experiments/dd_round10/cif/234588_s17.cif",
+   "formula": "Li61SiP9(S5Br)10",
+   "n_atoms": 131,
+   "n_Li": 61
+  },
+  {
+   "name": "234595",
+   "seed": 17,
+   "cif": "experiments/dd_round10/cif/234595_s17.cif",
+   "formula": "Li63Si3P7(S5Br)10",
+   "n_atoms": 133,
+   "n_Li": 63
+  },
+  {
+   "name": "95607",
+   "seed": 17,
+   "cif": "experiments/dd_round10/cif/95607_s17.cif",
+   "formula": "Li4Mg(PS3)3",
+   "n_atoms": 136,
+   "n_Li": 32
+  },
+  {
+   "name": "66576",
+   "seed": 17,
+   "cif": "experiments/dd_round10/cif/66576_s17.cif",
+   "formula": "Li7VGeO8",
+   "n_atoms": 136,
+   "n_Li": 56
+  },
+  {
+   "name": "50305",
+   "seed": 17,
+   "cif": "experiments/dd_round10/cif/50305_s17.cif",
+   "formula": "Li19Mn9GaCl40",
+   "n_atoms": 138,
+   "n_Li": 38
+  },
+  {
+   "name": "95606",
+   "seed": 17,
+   "cif": "experiments/dd_round10/cif/95606_s17.cif",
+   "formula": "Li10Mg(PS3)6",
+   "n_atoms": 140,
+   "n_Li": 40
+  },
+  {
+   "name": "264463B",
+   "seed": 17,
+   "cif": "experiments/dd_round10/cif/264463B_s17.cif",
+   "formula": "Li12Zn9(PS4)10",
+   "n_atoms": 142,
+   "n_Li": 24
+  },
+  {
+   "name": "92200",
+   "seed": 17,
+   "cif": "experiments/dd_round10/cif/92200_s17.cif",
+   "formula": "Li4GeS4",
+   "n_atoms": 144,
+   "n_Li": 64
+  },
+  {
+   "name": "Li4SnS4",
+   "seed": 17,
+   "cif": "experiments/dd_round10/cif/Li4SnS4_s17.cif",
+   "formula": "Li4SnS4",
+   "n_atoms": 144,
+   "n_Li": 64
+  },
+  {
+   "name": "Li2HfCl6_Ideal Layered Structure_SSW-NN",
+   "seed": 17,
+   "cif": "experiments/dd_round10/cif/Li2HfCl6_Ideal Layered Structure_SSW-NN_s17.cif",
+   "formula": "Li2HfCl6",
+   "n_atoms": 144,
+   "n_Li": 32
+  },
+  {
+   "name": "290832",
+   "seed": 17,
+   "cif": "experiments/dd_round10/cif/290832_s17.cif",
+   "formula": "Li4SnS4",
+   "n_atoms": 144,
+   "n_Li": 64
+  },
+  {
+   "name": "Li4Ge0.25Sn0.75S4",
+   "seed": 17,
+   "cif": "experiments/dd_round10/cif/Li4Ge0.25Sn0.75S4_s17.cif",
+   "formula": "Li16Sn3GeS16",
+   "n_atoms": 144,
+   "n_Li": 64
+  },
+  {
+   "name": "156894",
+   "seed": 17,
+   "cif": "experiments/dd_round10/cif/156894_s17.cif",
+   "formula": "Li3N",
+   "n_atoms": 144,
+   "n_Li": 108
+  },
+  {
+   "name": "1125",
+   "seed": 17,
+   "cif": "experiments/dd_round10/cif/1125_s17.cif",
+   "formula": "Li4B7ClO12",
+   "n_atoms": 144,
+   "n_Li": 24
+  },
+  {
+   "name": "391258",
+   "seed": 17,
+   "cif": "experiments/dd_round10/cif/391258_s17.cif",
+   "formula": "Na5Li3(TiS4)2",
+   "n_atoms": 144,
+   "n_Li": 24
+  },
+  {
+   "name": "193768",
+   "seed": 17,
+   "cif": "experiments/dd_round10/cif/193768_s17.cif",
+   "formula": "Li4SnSe4",
+   "n_atoms": 144,
+   "n_Li": 64
+  },
+  {
+   "name": "Li4Ge0.50Sn0.50S4",
+   "seed": 17,
+   "cif": "experiments/dd_round10/cif/Li4Ge0.50Sn0.50S4_s17.cif",
+   "formula": "Li8SnGeS8",
+   "n_atoms": 144,
+   "n_Li": 64
+  },
+  {
+   "name": "83832",
+   "seed": 17,
+   "cif": "experiments/dd_round10/cif/83832_s17.cif",
+   "formula": "LiSn2(PO4)3",
+   "n_atoms": 144,
+   "n_Li": 8
+  },
+  {
+   "name": "263767",
+   "seed": 17,
+   "cif": "experiments/dd_round10/cif/263767_s17.cif",
+   "formula": "LiGe2(PO4)3",
+   "n_atoms": 144,
+   "n_Li": 8
+  },
+  {
+   "name": "642223",
+   "seed": 17,
+   "cif": "experiments/dd_round10/cif/642223_s17.cif",
+   "formula": "Li3P",
+   "n_atoms": 144,
+   "n_Li": 108
+  },
+  {
+   "name": "84765",
+   "seed": 17,
+   "cif": "experiments/dd_round10/cif/84765_s17.cif",
+   "formula": "Li5NCl2",
+   "n_atoms": 144,
+   "n_Li": 90
+  },
+  {
+   "name": "Li4Ge0.75Sn0.25S4",
+   "seed": 17,
+   "cif": "experiments/dd_round10/cif/Li4Ge0.75Sn0.25S4_s17.cif",
+   "formula": "Li16SnGe3S16",
+   "n_atoms": 144,
+   "n_Li": 64
+  },
+  {
+   "name": "84763",
+   "seed": 17,
+   "cif": "experiments/dd_round10/cif/84763_s17.cif",
+   "formula": "Li5NCl2",
+   "n_atoms": 144,
+   "n_Li": 90
+  },
+  {
+   "name": "Li2ZrCl6_c2m",
+   "seed": 17,
+   "cif": "experiments/dd_round10/cif/Li2ZrCl6_c2m_s17.cif",
+   "formula": "Li2ZrCl6",
+   "n_atoms": 144,
+   "n_Li": 32
+  },
+  {
+   "name": "255749",
+   "seed": 17,
+   "cif": "experiments/dd_round10/cif/255749_s17.cif",
+   "formula": "Li10Ge(PS6)2",
+   "n_atoms": 150,
+   "n_Li": 60
+  },
+  {
+   "name": "193755",
+   "seed": 17,
+   "cif": "experiments/dd_round10/cif/193755_s17.cif",
+   "formula": "Li10Sn(PS6)2",
+   "n_atoms": 150,
+   "n_Li": 60
+  },
+  {
+   "name": "34302",
+   "seed": 17,
+   "cif": "experiments/dd_round10/cif/34302_s17.cif",
+   "formula": "Li5ErZrCl12",
+   "n_atoms": 152,
+   "n_Li": 40
+  },
+  {
+   "name": "Li5.75PS4.75Cl1.25",
+   "seed": 17,
+   "cif": "experiments/dd_round10/cif/Li5.75PS4.75Cl1.25_s17.cif",
+   "formula": "Li23P4S19Cl5",
+   "n_atoms": 153,
+   "n_Li": 69
+  },
+  {
+   "name": "234586",
+   "seed": 17,
+   "cif": "experiments/dd_round10/cif/234586_s17.cif",
+   "formula": "Li6PS5Br",
+   "n_atoms": 156,
+   "n_Li": 72
+  },
+  {
+   "name": "234585",
+   "seed": 17,
+   "cif": "experiments/dd_round10/cif/234585_s17.cif",
+   "formula": "Li6PS5Br",
+   "n_atoms": 156,
+   "n_Li": 72
+  },
+  {
+   "name": "mp-1198930",
+   "seed": 17,
+   "cif": "experiments/dd_round10/cif/mp-1198930_s17.cif",
+   "formula": "LiGa(SeO3)2",
+   "n_atoms": 160,
+   "n_Li": 16
+  },
+  {
+   "name": "83380",
+   "seed": 17,
+   "cif": "experiments/dd_round10/cif/83380_s17.cif",
+   "formula": "Li6I3N",
+   "n_atoms": 160,
+   "n_Li": 96
+  },
+  {
+   "name": "18229",
+   "seed": 17,
+   "cif": "experiments/dd_round10/cif/18229_s17.cif",
+   "formula": "Li3ScCl6",
+   "n_atoms": 160,
+   "n_Li": 48
+  },
+  {
+   "name": "50152",
+   "seed": 17,
+   "cif": "experiments/dd_round10/cif/50152_s17.cif",
+   "formula": "Li3YbCl6",
+   "n_atoms": 160,
+   "n_Li": 48
+  },
+  {
+   "name": "420126",
+   "seed": 17,
+   "cif": "experiments/dd_round10/cif/420126_s17.cif",
+   "formula": "Li2SiN2",
+   "n_atoms": 160,
+   "n_Li": 64
+  },
+  {
+   "name": "Li2P2S6",
+   "seed": 17,
+   "cif": "experiments/dd_round10/cif/Li2P2S6_s17.cif",
+   "formula": "LiPS3",
+   "n_atoms": 160,
+   "n_Li": 32
+  },
+  {
+   "name": "Li3YBr6_mechanochemical",
+   "seed": 17,
+   "cif": "experiments/dd_round10/cif/Li3YBr6_mechanochemical_s17.cif",
+   "formula": "Li3YBr6",
+   "n_atoms": 160,
+   "n_Li": 48
+  },
+  {
+   "name": "35473",
+   "seed": 17,
+   "cif": "experiments/dd_round10/cif/35473_s17.cif",
+   "formula": "LiIO3",
+   "n_atoms": 160,
+   "n_Li": 32
+  },
+  {
+   "name": "89617",
+   "seed": 17,
+   "cif": "experiments/dd_round10/cif/89617_s17.cif",
+   "formula": "Li3InCl6",
+   "n_atoms": 160,
+   "n_Li": 48
+  },
+  {
+   "name": "432169",
+   "seed": 17,
+   "cif": "experiments/dd_round10/cif/432169_s17.cif",
+   "formula": "Li4PS4I",
+   "n_atoms": 160,
+   "n_Li": 64
+  },
+  {
+   "name": "69678",
+   "seed": 17,
+   "cif": "experiments/dd_round10/cif/69678_s17.cif",
+   "formula": "Li2MnCl4",
+   "n_atoms": 168,
+   "n_Li": 48
+  },
+  {
+   "name": "238683",
+   "seed": 17,
+   "cif": "experiments/dd_round10/cif/238683_s17.cif",
+   "formula": "LiH7C3NClO",
+   "n_atoms": 168,
+   "n_Li": 12
+  },
+  {
+   "name": "157654",
+   "seed": 17,
+   "cif": "experiments/dd_round10/cif/157654_s17.cif",
+   "formula": "Li7P3S11",
+   "n_atoms": 168,
+   "n_Li": 56
+  },
+  {
+   "name": "73276",
+   "seed": 17,
+   "cif": "experiments/dd_round10/cif/73276_s17.cif",
+   "formula": "Li2MgBr4",
+   "n_atoms": 168,
+   "n_Li": 48
+  },
+  {
+   "name": "95785",
+   "seed": 17,
+   "cif": "experiments/dd_round10/cif/95785_s17.cif",
+   "formula": "LiZnPS4",
+   "n_atoms": 168,
+   "n_Li": 24
+  },
+  {
+   "name": "49646",
+   "seed": 17,
+   "cif": "experiments/dd_round10/cif/49646_s17.cif",
+   "formula": "Li9N2Cl3",
+   "n_atoms": 168,
+   "n_Li": 108
+  },
+  {
+   "name": "424834",
+   "seed": 17,
+   "cif": "experiments/dd_round10/cif/424834_s17.cif",
+   "formula": "Li3SbS3",
+   "n_atoms": 168,
+   "n_Li": 72
+  },
+  {
+   "name": "264463A",
+   "seed": 17,
+   "cif": "experiments/dd_round10/cif/264463A_s17.cif",
+   "formula": "Li6Zn3(PS4)4",
+   "n_atoms": 174,
+   "n_Li": 36
+  },
+  {
+   "name": "429902",
+   "seed": 17,
+   "cif": "experiments/dd_round10/cif/429902_s17.cif",
+   "formula": "Li17Sb13S28",
+   "n_atoms": 174,
+   "n_Li": 51
+  },
+  {
+   "name": "154400",
+   "seed": 17,
+   "cif": "experiments/dd_round10/cif/154400_s17.cif",
+   "formula": "Li5La3Ta2O12",
+   "n_atoms": 176,
+   "n_Li": 40
+  },
+  {
+   "name": "159426",
+   "seed": 17,
+   "cif": "experiments/dd_round10/cif/159426_s17.cif",
+   "formula": "Li5Nd3(SbO6)2",
+   "n_atoms": 176,
+   "n_Li": 40
+  },
+  {
+   "name": "239762",
+   "seed": 17,
+   "cif": "experiments/dd_round10/cif/239762_s17.cif",
+   "formula": "LiY(BH4)4",
+   "n_atoms": 176,
+   "n_Li": 8
+  },
+  {
+   "name": "171171",
+   "seed": 17,
+   "cif": "experiments/dd_round10/cif/171171_s17.cif",
+   "formula": "Li5La3Nb2O12",
+   "n_atoms": 176,
+   "n_Li": 40
+  },
+  {
+   "name": "015Sb_final",
+   "seed": 17,
+   "cif": "experiments/dd_round10/cif/015Sb_final_s17.cif",
+   "formula": "Li77Ge17Sb3S80",
+   "n_atoms": 177,
+   "n_Li": 77
+  },
+  {
+   "name": "180631",
+   "seed": 17,
+   "cif": "experiments/dd_round10/cif/180631_s17.cif",
+   "formula": "Na3Li2La5Nb20O60",
+   "n_atoms": 180,
+   "n_Li": 4
+  },
+  {
+   "name": "237145",
+   "seed": 17,
+   "cif": "experiments/dd_round10/cif/237145_s17.cif",
+   "formula": "Li22La12YNb7O48",
+   "n_atoms": 180,
+   "n_Li": 44
+  },
+  {
+   "name": "259166",
+   "seed": 17,
+   "cif": "experiments/dd_round10/cif/259166_s17.cif",
+   "formula": "Li22La12SmTa7O48",
+   "n_atoms": 180,
+   "n_Li": 44
+  },
+  {
+   "name": "50151",
+   "seed": 17,
+   "cif": "experiments/dd_round10/cif/50151_s17.cif",
+   "formula": "Li3ErCl6",
+   "n_atoms": 180,
+   "n_Li": 54
+  },
+  {
+   "name": "Li3ErCl6_BM_1min",
+   "seed": 17,
+   "cif": "experiments/dd_round10/cif/Li3ErCl6_BM_1min_s17.cif",
+   "formula": "Li3ErCl6",
+   "n_atoms": 180,
+   "n_Li": 54
+  },
+  {
+   "name": "180632",
+   "seed": 17,
+   "cif": "experiments/dd_round10/cif/180632_s17.cif",
+   "formula": "Na4LiLa5Nb20O60",
+   "n_atoms": 180,
+   "n_Li": 2
+  },
+  {
+   "name": "183677",
+   "seed": 17,
+   "cif": "experiments/dd_round10/cif/183677_s17.cif",
+   "formula": "Li5Ti2Sn8(PO4)15",
+   "n_atoms": 180,
+   "n_Li": 10
+  },
+  {
+   "name": "180630",
+   "seed": 17,
+   "cif": "experiments/dd_round10/cif/180630_s17.cif",
+   "formula": "Na2Li3La5Nb20O60",
+   "n_atoms": 180,
+   "n_Li": 6
+  },
+  {
+   "name": "67265",
+   "seed": 17,
+   "cif": "experiments/dd_round10/cif/67265_s17.cif",
+   "formula": "Li3BrO",
+   "n_atoms": 180,
+   "n_Li": 108
+  },
+  {
+   "name": "180629",
+   "seed": 17,
+   "cif": "experiments/dd_round10/cif/180629_s17.cif",
+   "formula": "NaLi4La5Nb20O60",
+   "n_atoms": 180,
+   "n_Li": 8
+  },
+  {
+   "name": "183672",
+   "seed": 17,
+   "cif": "experiments/dd_round10/cif/183672_s17.cif",
+   "formula": "Li5Ti7Sn3(PO4)15",
+   "n_atoms": 180,
+   "n_Li": 10
+  },
+  {
+   "name": "264462",
+   "seed": 17,
+   "cif": "experiments/dd_round10/cif/264462_s17.cif",
+   "formula": "Li4Zn(PS4)2",
+   "n_atoms": 180,
+   "n_Li": 48
+  },
+  {
+   "name": "183676",
+   "seed": 17,
+   "cif": "experiments/dd_round10/cif/183676_s17.cif",
+   "formula": "Li5Ti3Sn7(PO4)15",
+   "n_atoms": 180,
+   "n_Li": 10
+  },
+  {
+   "name": "239663",
+   "seed": 17,
+   "cif": "experiments/dd_round10/cif/239663_s17.cif",
+   "formula": "Li23La12Zr6Ta2O48",
+   "n_atoms": 182,
+   "n_Li": 46
+  },
+  {
+   "name": "257190",
+   "seed": 17,
+   "cif": "experiments/dd_round10/cif/257190_s17.cif",
+   "formula": "Li13Ti17Al3(PO4)30",
+   "n_atoms": 183,
+   "n_Li": 13
+  },
+  {
+   "name": "253240",
+   "seed": 17,
+   "cif": "experiments/dd_round10/cif/253240_s17.cif",
+   "formula": "Li13Ti17Al3(PO4)30",
+   "n_atoms": 183,
+   "n_Li": 13
+  },
+  {
+   "name": "189530",
+   "seed": 17,
+   "cif": "experiments/dd_round10/cif/189530_s17.cif",
+   "formula": "Li11Nd6Zr4AlO24",
+   "n_atoms": 184,
+   "n_Li": 44
+  },
+  {
+   "name": "237200",
+   "seed": 17,
+   "cif": "experiments/dd_round10/cif/237200_s17.cif",
+   "formula": "SrLi6La2Ta2O12",
+   "n_atoms": 184,
+   "n_Li": 48
+  },
+  {
+   "name": "237199",
+   "seed": 17,
+   "cif": "experiments/dd_round10/cif/237199_s17.cif",
+   "formula": "BaSrLi12La4Ta4O24",
+   "n_atoms": 184,
+   "n_Li": 48
+  },
+  {
+   "name": "237141",
+   "seed": 17,
+   "cif": "experiments/dd_round10/cif/237141_s17.cif",
+   "formula": "Li12La6YNb3O24",
+   "n_atoms": 184,
+   "n_Li": 48
+  },
+  {
+   "name": "258187",
+   "seed": 17,
+   "cif": "experiments/dd_round10/cif/258187_s17.cif",
+   "formula": "Li7Ge3PS12",
+   "n_atoms": 184,
+   "n_Li": 56
+  },
+  {
+   "name": "263762",
+   "seed": 17,
+   "cif": "experiments/dd_round10/cif/263762_s17.cif",
+   "formula": "Li7Al2Ge8(PO4)15",
+   "n_atoms": 184,
+   "n_Li": 14
+  },
+  {
+   "name": "157628",
+   "seed": 17,
+   "cif": "experiments/dd_round10/cif/157628_s17.cif",
+   "formula": "SrLi6La2Nb2O12",
+   "n_atoms": 184,
+   "n_Li": 48
+  },
+  {
+   "name": "237201",
+   "seed": 17,
+   "cif": "experiments/dd_round10/cif/237201_s17.cif",
+   "formula": "BaLi6La2Ta2O12",
+   "n_atoms": 184,
+   "n_Li": 48
+  },
+  {
+   "name": "263765",
+   "seed": 17,
+   "cif": "experiments/dd_round10/cif/263765_s17.cif",
+   "formula": "Li17Al7Ge13(PO4)30",
+   "n_atoms": 187,
+   "n_Li": 17
+  },
+  {
+   "name": "195182",
+   "seed": 17,
+   "cif": "experiments/dd_round10/cif/195182_s17.cif",
+   "formula": "Li25La12Zr8AlO48",
+   "n_atoms": 188,
+   "n_Li": 50
+  },
+  {
+   "name": "258922",
+   "seed": 17,
+   "cif": "experiments/dd_round10/cif/258922_s17.cif",
+   "formula": "Li13La6Ta(SnO8)3",
+   "n_atoms": 188,
+   "n_Li": 52
+  },
+  {
+   "name": "151900",
+   "seed": 17,
+   "cif": "experiments/dd_round10/cif/151900_s17.cif",
+   "formula": "LiLa13Mg10(WO6)10",
+   "n_atoms": 188,
+   "n_Li": 2
+  },
+  {
+   "name": "263766",
+   "seed": 17,
+   "cif": "experiments/dd_round10/cif/263766_s17.cif",
+   "formula": "Li9Al4Ge6(PO4)15",
+   "n_atoms": 188,
+   "n_Li": 18
+  },
+  {
+   "name": "237146",
+   "seed": 17,
+   "cif": "experiments/dd_round10/cif/237146_s17.cif",
+   "formula": "Li26La12Y3Nb5O48",
+   "n_atoms": 188,
+   "n_Li": 52
+  },
+  {
+   "name": "183873",
+   "seed": 17,
+   "cif": "experiments/dd_round10/cif/183873_s17.cif",
+   "formula": "Li27La12Zr7TaO48",
+   "n_atoms": 190,
+   "n_Li": 54
+  },
+  {
+   "name": "183876",
+   "seed": 17,
+   "cif": "experiments/dd_round10/cif/183876_s17.cif",
+   "formula": "LiVPO4F",
+   "n_atoms": 192,
+   "n_Li": 24
+  },
+  {
+   "name": "422259",
+   "seed": 17,
+   "cif": "experiments/dd_round10/cif/422259_s17.cif",
+   "formula": "Li7La3Zr2O12",
+   "n_atoms": 192,
+   "n_Li": 56
+  },
+  {
+   "name": "261343",
+   "seed": 17,
+   "cif": "experiments/dd_round10/cif/261343_s17.cif",
+   "formula": "LiZnSO4F",
+   "n_atoms": 192,
+   "n_Li": 24
+  },
+  {
+   "name": "186450",
+   "seed": 17,
+   "cif": "experiments/dd_round10/cif/186450_s17.cif",
+   "formula": "LiCe(MoO4)2",
+   "n_atoms": 192,
+   "n_Li": 16
+  },
+  {
+   "name": "46852",
+   "seed": 17,
+   "cif": "experiments/dd_round10/cif/46852_s17.cif",
+   "formula": "Li4Al3B4BrO12",
+   "n_atoms": 192,
+   "n_Li": 32
+  },
+  {
+   "name": "46022",
+   "seed": 17,
+   "cif": "experiments/dd_round10/cif/46022_s17.cif",
+   "formula": "LiBiO2",
+   "n_atoms": 192,
+   "n_Li": 48
+  },
+  {
+   "name": "110781",
+   "seed": 17,
+   "cif": "experiments/dd_round10/cif/110781_s17.cif",
+   "formula": "LiTa2PO8",
+   "n_atoms": 192,
+   "n_Li": 16
+  },
+  {
+   "name": "257464",
+   "seed": 17,
+   "cif": "experiments/dd_round10/cif/257464_s17.cif",
+   "formula": "Li3AlN2",
+   "n_atoms": 192,
+   "n_Li": 96
+  },
+  {
+   "name": "040Zr",
+   "seed": 17,
+   "cif": "experiments/dd_round10/cif/040Zr_s17.cif",
+   "formula": "Li13Zr2(InCl10)3",
+   "n_atoms": 192,
+   "n_Li": 52
+  },
+  {
+   "name": "61337",
+   "seed": 17,
+   "cif": "experiments/dd_round10/cif/61337_s17.cif",
+   "formula": "LiGaBr4",
+   "n_atoms": 192,
+   "n_Li": 32
+  },
+  {
+   "name": "16800",
+   "seed": 17,
+   "cif": "experiments/dd_round10/cif/16800_s17.cif",
+   "formula": "Li5I2N",
+   "n_atoms": 192,
+   "n_Li": 120
+  },
+  {
+   "name": "267438",
+   "seed": 17,
+   "cif": "experiments/dd_round10/cif/267438_s17.cif",
+   "formula": "LiTa2PO8",
+   "n_atoms": 192,
+   "n_Li": 16
+  },
+  {
+   "name": "8407",
+   "seed": 17,
+   "cif": "experiments/dd_round10/cif/8407_s17.cif",
+   "formula": "Li3SbS4",
+   "n_atoms": 192,
+   "n_Li": 72
+  },
+  {
+   "name": "251656",
+   "seed": 17,
+   "cif": "experiments/dd_round10/cif/251656_s17.cif",
+   "formula": "Li2SnS3",
+   "n_atoms": 192,
+   "n_Li": 64
+  },
+  {
+   "name": "281119",
+   "seed": 17,
+   "cif": "experiments/dd_round10/cif/281119_s17.cif",
+   "formula": "LiMgSO4F",
+   "n_atoms": 192,
+   "n_Li": 24
+  },
+  {
+   "name": "46849",
+   "seed": 17,
+   "cif": "experiments/dd_round10/cif/46849_s17.cif",
+   "formula": "Li4B7ClO12",
+   "n_atoms": 192,
+   "n_Li": 32
+  },
+  {
+   "name": "180318",
+   "seed": 17,
+   "cif": "experiments/dd_round10/cif/180318_s17.cif",
+   "formula": "Li3PS4",
+   "n_atoms": 192,
+   "n_Li": 72
+  },
+  {
+   "name": "35275",
+   "seed": 17,
+   "cif": "experiments/dd_round10/cif/35275_s17.cif",
+   "formula": "LiAlCl4",
+   "n_atoms": 192,
+   "n_Li": 32
+  },
+  {
+   "name": "030Zr",
+   "seed": 17,
+   "cif": "experiments/dd_round10/cif/030Zr_s17.cif",
+   "formula": "Li27Zr3In7Cl60",
+   "n_atoms": 194,
+   "n_Li": 54
+  },
+  {
+   "name": "020Zr",
+   "seed": 17,
+   "cif": "experiments/dd_round10/cif/020Zr_s17.cif",
+   "formula": "Li14Zr(In2Cl15)2",
+   "n_atoms": 196,
+   "n_Li": 56
+  },
+  {
+   "name": "234592",
+   "seed": 17,
+   "cif": "experiments/dd_round10/cif/234592_s17.cif",
+   "formula": "Li31SiP4(S5Br)5",
+   "n_atoms": 198,
+   "n_Li": 93
+  },
+  {
+   "name": "010Zr",
+   "seed": 17,
+   "cif": "experiments/dd_round10/cif/010Zr_s17.cif",
+   "formula": "Li29Zr(In3Cl20)3",
+   "n_atoms": 198,
+   "n_Li": 58
+  },
+  {
+   "name": "LGPS_025Sb_300K",
+   "seed": 17,
+   "cif": "experiments/dd_round10/cif/LGPS_025Sb_300K_s17.cif",
+   "formula": "Li40Ge4SbP7S48",
+   "n_atoms": 200,
+   "n_Li": 80
+  },
+  {
+   "name": "235207",
+   "seed": 42,
+   "cif": "experiments/dd_round10/cif/235207_s42.cif",
+   "formula": "Li22Al2Sn3S20",
+   "n_atoms": 94,
+   "n_Li": 44
+  },
+  {
+   "name": "254046",
+   "seed": 42,
+   "cif": "experiments/dd_round10/cif/254046_s42.cif",
+   "formula": "Li2La3Ti4AlO15",
+   "n_atoms": 100,
+   "n_Li": 8
+  },
+  {
+   "name": "254045",
+   "seed": 42,
+   "cif": "experiments/dd_round10/cif/254045_s42.cif",
+   "formula": "Li9La11Ti18Al2O60",
+   "n_atoms": 100,
+   "n_Li": 9
+  },
+  {
+   "name": "254048",
+   "seed": 42,
+   "cif": "experiments/dd_round10/cif/254048_s42.cif",
+   "formula": "Li3La7Ti6Al4O30",
+   "n_atoms": 100,
+   "n_Li": 6
+  },
+  {
+   "name": "Li5.5PS4.5Cl1.5",
+   "seed": 42,
+   "cif": "experiments/dd_round10/cif/Li5.5PS4.5Cl1.5_s42.cif",
+   "formula": "Li11P2(S3Cl)3",
+   "n_atoms": 100,
+   "n_Li": 44
+  },
+  {
+   "name": "254047",
+   "seed": 42,
+   "cif": "experiments/dd_round10/cif/254047_s42.cif",
+   "formula": "Li7La13Ti14Al6O60",
+   "n_atoms": 100,
+   "n_Li": 7
+  },
+  {
+   "name": "421479",
+   "seed": 42,
+   "cif": "experiments/dd_round10/cif/421479_s42.cif",
+   "formula": "Li6PClO5",
+   "n_atoms": 104,
+   "n_Li": 48
+  },
+  {
+   "name": "Li6PS5I_n",
+   "seed": 42,
+   "cif": "experiments/dd_round10/cif/Li6PS5I_n_s42.cif",
+   "formula": "Li6PS5I",
+   "n_atoms": 104,
+   "n_Li": 48
+  },
+  {
+   "name": "Li6PSe5I",
+   "seed": 42,
+   "cif": "experiments/dd_round10/cif/Li6PSe5I_s42.cif",
+   "formula": "Li6PSe5I",
+   "n_atoms": 104,
+   "n_Li": 48
+  },
+  {
+   "name": "Li6PS5Br_10disorder",
+   "seed": 42,
+   "cif": "experiments/dd_round10/cif/Li6PS5Br_10disorder_s42.cif",
+   "formula": "Li6PS5Br",
+   "n_atoms": 104,
+   "n_Li": 48
+  },
+  {
+   "name": "Li6PS5Cl_n",
+   "seed": 42,
+   "cif": "experiments/dd_round10/cif/Li6PS5Cl_n_s42.cif",
+   "formula": "Li6PS5Cl",
+   "n_atoms": 104,
+   "n_Li": 48
+  },
+  {
+   "name": "Li6PS5Br_0Se",
+   "seed": 42,
+   "cif": "experiments/dd_round10/cif/Li6PS5Br_0Se_s42.cif",
+   "formula": "Li6PS5Br",
+   "n_atoms": 104,
+   "n_Li": 48
+  },
+  {
+   "name": "Li6PS5Br0.75Cl0.25_n",
+   "seed": 42,
+   "cif": "experiments/dd_round10/cif/Li6PS5Br0.75Cl0.25_n_s42.cif",
+   "formula": "Li24P4S20Br3Cl",
+   "n_atoms": 104,
+   "n_Li": 48
+  },
+  {
+   "name": "Li6PS5Br_n",
+   "seed": 42,
+   "cif": "experiments/dd_round10/cif/Li6PS5Br_n_s42.cif",
+   "formula": "Li6PS5Br",
+   "n_atoms": 104,
+   "n_Li": 48
+  },
+  {
+   "name": "240749",
+   "seed": 42,
+   "cif": "experiments/dd_round10/cif/240749_s42.cif",
+   "formula": "Li9S3N",
+   "n_atoms": 104,
+   "n_Li": 72
+  },
+  {
+   "name": "Li6PS5I",
+   "seed": 42,
+   "cif": "experiments/dd_round10/cif/Li6PS5I_s42.cif",
+   "formula": "Li6PS5I",
+   "n_atoms": 104,
+   "n_Li": 48
+  },
+  {
+   "name": "Li6PS5Cl1",
+   "seed": 42,
+   "cif": "experiments/dd_round10/cif/Li6PS5Cl1_s42.cif",
+   "formula": "Li6PS5Cl",
+   "n_atoms": 104,
+   "n_Li": 48
+  },
+  {
+   "name": "Li6P1Si0S5Br",
+   "seed": 42,
+   "cif": "experiments/dd_round10/cif/Li6P1Si0S5Br_s42.cif",
+   "formula": "Li6PS5Br",
+   "n_atoms": 104,
+   "n_Li": 48
+  },
+  {
+   "name": "Li6PS5Br_18disorder",
+   "seed": 42,
+   "cif": "experiments/dd_round10/cif/Li6PS5Br_18disorder_s42.cif",
+   "formula": "Li6PS5Br",
+   "n_atoms": 104,
+   "n_Li": 48
+  },
+  {
+   "name": "259205",
+   "seed": 42,
+   "cif": "experiments/dd_round10/cif/259205_s42.cif",
+   "formula": "Li6PS5Cl",
+   "n_atoms": 104,
+   "n_Li": 48
+  },
+  {
+   "name": "Li6PS5I0.50Br0.50_n",
+   "seed": 42,
+   "cif": "experiments/dd_round10/cif/Li6PS5I0.50Br0.50_n_s42.cif",
+   "formula": "Li12P2S10IBr",
+   "n_atoms": 104,
+   "n_Li": 48
+  },
+  {
+   "name": "Li6PS4SeBr",
+   "seed": 42,
+   "cif": "experiments/dd_round10/cif/Li6PS4SeBr_s42.cif",
+   "formula": "Li6PSeS4Br",
+   "n_atoms": 104,
+   "n_Li": 48
+  },
+  {
+   "name": "LSPSI_X000",
+   "seed": 42,
+   "cif": "experiments/dd_round10/cif/LSPSI_X000_s42.cif",
+   "formula": "Li6PS5I",
+   "n_atoms": 104,
+   "n_Li": 48
+  },
+  {
+   "name": "Li6PS5Br0.25Cl0.75_n",
+   "seed": 42,
+   "cif": "experiments/dd_round10/cif/Li6PS5Br0.25Cl0.75_n_s42.cif",
+   "formula": "Li24P4S20BrCl3",
+   "n_atoms": 104,
+   "n_Li": 48
+  },
+  {
+   "name": "259201",
+   "seed": 42,
+   "cif": "experiments/dd_round10/cif/259201_s42.cif",
+   "formula": "Li12P2S10BrCl",
+   "n_atoms": 104,
+   "n_Li": 48
+  },
+  {
+   "name": "Li6PS3Se2I",
+   "seed": 42,
+   "cif": "experiments/dd_round10/cif/Li6PS3Se2I_s42.cif",
+   "formula": "Li6PSe2S3I",
+   "n_atoms": 104,
+   "n_Li": 48
+  },
+  {
+   "name": "Li6PS5Br_quench",
+   "seed": 42,
+   "cif": "experiments/dd_round10/cif/Li6PS5Br_quench_s42.cif",
+   "formula": "Li6PS5Br",
+   "n_atoms": 104,
+   "n_Li": 48
+  },
+  {
+   "name": "259200",
+   "seed": 42,
+   "cif": "experiments/dd_round10/cif/259200_s42.cif",
+   "formula": "Li6PS5Cl",
+   "n_atoms": 104,
+   "n_Li": 48
+  },
+  {
+   "name": "Li6PS2Se3I",
+   "seed": 42,
+   "cif": "experiments/dd_round10/cif/Li6PS2Se3I_s42.cif",
+   "formula": "Li6PSe3S2I",
+   "n_atoms": 104,
+   "n_Li": 48
+  },
+  {
+   "name": "Se_Sn000",
+   "seed": 42,
+   "cif": "experiments/dd_round10/cif/Se_Sn000_s42.cif",
+   "formula": "Li6PSe5I",
+   "n_atoms": 104,
+   "n_Li": 48
+  },
+  {
+   "name": "Li6PS5Br0.5Cl0.5_n",
+   "seed": 42,
+   "cif": "experiments/dd_round10/cif/Li6PS5Br0.5Cl0.5_n_s42.cif",
+   "formula": "Li12P2S10BrCl",
+   "n_atoms": 104,
+   "n_Li": 48
+  },
+  {
+   "name": "Li6.125P0.875Si0.125S5Br",
+   "seed": 42,
+   "cif": "experiments/dd_round10/cif/Li6.125P0.875Si0.125S5Br_s42.cif",
+   "formula": "Li49SiP7(S5Br)8",
+   "n_atoms": 105,
+   "n_Li": 49
+  },
+  {
+   "name": "150918",
+   "seed": 42,
+   "cif": "experiments/dd_round10/cif/150918_s42.cif",
+   "formula": "Li15VGe3O16",
+   "n_atoms": 105,
+   "n_Li": 45
+  },
+  {
+   "name": "Li6.25PS5.25Cl0.75",
+   "seed": 42,
+   "cif": "experiments/dd_round10/cif/Li6.25PS5.25Cl0.75_s42.cif",
+   "formula": "Li25P4(S7Cl)3",
+   "n_atoms": 106,
+   "n_Li": 50
+  },
+  {
+   "name": "Li2ZrCl4_p3m1",
+   "seed": 42,
+   "cif": "experiments/dd_round10/cif/Li2ZrCl4_p3m1_s42.cif",
+   "formula": "Li2ZrCl6",
+   "n_atoms": 108,
+   "n_Li": 24
+  },
+  {
+   "name": "Li6.5PS5.5Cl0.5",
+   "seed": 42,
+   "cif": "experiments/dd_round10/cif/Li6.5PS5.5Cl0.5_s42.cif",
+   "formula": "Li13P2S11Cl",
+   "n_atoms": 108,
+   "n_Li": 52
+  },
+  {
+   "name": "Li6.75PS5.75Cl0.25",
+   "seed": 42,
+   "cif": "experiments/dd_round10/cif/Li6.75PS5.75Cl0.25_s42.cif",
+   "formula": "Li27P4S23Cl",
+   "n_atoms": 110,
+   "n_Li": 54
+  },
+  {
+   "name": "263764",
+   "seed": 42,
+   "cif": "experiments/dd_round10/cif/263764_s42.cif",
+   "formula": "Li3AlGe3(PO4)6",
+   "n_atoms": 111,
+   "n_Li": 9
+  },
+  {
+   "name": "263763",
+   "seed": 42,
+   "cif": "experiments/dd_round10/cif/263763_s42.cif",
+   "formula": "Li3AlGe3(PO4)6",
+   "n_atoms": 111,
+   "n_Li": 9
+  },
+  {
+   "name": "74957",
+   "seed": 42,
+   "cif": "experiments/dd_round10/cif/74957_s42.cif",
+   "formula": "Li2MgCl4",
+   "n_atoms": 112,
+   "n_Li": 32
+  },
+  {
+   "name": "74959",
+   "seed": 42,
+   "cif": "experiments/dd_round10/cif/74959_s42.cif",
+   "formula": "Li2VCl4",
+   "n_atoms": 112,
+   "n_Li": 32
+  },
+  {
+   "name": "402062",
+   "seed": 42,
+   "cif": "experiments/dd_round10/cif/402062_s42.cif",
+   "formula": "Li2ZnI4",
+   "n_atoms": 112,
+   "n_Li": 32
+  },
+  {
+   "name": "413370",
+   "seed": 42,
+   "cif": "experiments/dd_round10/cif/413370_s42.cif",
+   "formula": "Li7SbO6",
+   "n_atoms": 112,
+   "n_Li": 56
+  },
+  {
+   "name": "Li3YCl6_mechanochemical",
+   "seed": 42,
+   "cif": "experiments/dd_round10/cif/Li3YCl6_mechanochemical_s42.cif",
+   "formula": "Li3YCl6",
+   "n_atoms": 120,
+   "n_Li": 36
+  },
+  {
+   "name": "167528",
+   "seed": 42,
+   "cif": "experiments/dd_round10/cif/167528_s42.cif",
+   "formula": "Li3H4IN2",
+   "n_atoms": 120,
+   "n_Li": 36
+  },
+  {
+   "name": "238603",
+   "seed": 42,
+   "cif": "experiments/dd_round10/cif/238603_s42.cif",
+   "formula": "Li4SiO4",
+   "n_atoms": 126,
+   "n_Li": 56
+  },
+  {
+   "name": "Li6PS5Br_60Se",
+   "seed": 42,
+   "cif": "experiments/dd_round10/cif/Li6PS5Br_60Se_s42.cif",
+   "formula": "Li30P5Se3S22Br5",
+   "n_atoms": 130,
+   "n_Li": 60
+  },
+  {
+   "name": "Li6PS5Br_33disorder",
+   "seed": 42,
+   "cif": "experiments/dd_round10/cif/Li6PS5Br_33disorder_s42.cif",
+   "formula": "Li6PS5Br",
+   "n_atoms": 130,
+   "n_Li": 60
+  },
+  {
+   "name": "Li6PS5Br_28disorder",
+   "seed": 42,
+   "cif": "experiments/dd_round10/cif/Li6PS5Br_28disorder_s42.cif",
+   "formula": "Li6PS5Br",
+   "n_atoms": 130,
+   "n_Li": 60
+  },
+  {
+   "name": "Li6PS5Br_80Se",
+   "seed": 42,
+   "cif": "experiments/dd_round10/cif/Li6PS5Br_80Se_s42.cif",
+   "formula": "Li30P5Se4S21Br5",
+   "n_atoms": 130,
+   "n_Li": 60
+  },
+  {
+   "name": "Li6PS5Br_20Se",
+   "seed": 42,
+   "cif": "experiments/dd_round10/cif/Li6PS5Br_20Se_s42.cif",
+   "formula": "Li30P5SeS24Br5",
+   "n_atoms": 130,
+   "n_Li": 60
+  },
+  {
+   "name": "Li6PS5Br_30Se",
+   "seed": 42,
+   "cif": "experiments/dd_round10/cif/Li6PS5Br_30Se_s42.cif",
+   "formula": "Li60P10Se3S47Br10",
+   "n_atoms": 130,
+   "n_Li": 60
+  },
+  {
+   "name": "Li6PS5Br_39disorder",
+   "seed": 42,
+   "cif": "experiments/dd_round10/cif/Li6PS5Br_39disorder_s42.cif",
+   "formula": "Li6PS5Br",
+   "n_atoms": 130,
+   "n_Li": 60
+  },
+  {
+   "name": "Li6PS5Br_90Se",
+   "seed": 42,
+   "cif": "experiments/dd_round10/cif/Li6PS5Br_90Se_s42.cif",
+   "formula": "Li60P10Se9S41Br10",
+   "n_atoms": 130,
+   "n_Li": 60
+  },
+  {
+   "name": "Li6PS5Br_50Se",
+   "seed": 42,
+   "cif": "experiments/dd_round10/cif/Li6PS5Br_50Se_s42.cif",
+   "formula": "Li12P2SeS9Br2",
+   "n_atoms": 130,
+   "n_Li": 60
+  },
+  {
+   "name": "234588",
+   "seed": 42,
+   "cif": "experiments/dd_round10/cif/234588_s42.cif",
+   "formula": "Li61SiP9(S5Br)10",
+   "n_atoms": 131,
+   "n_Li": 61
+  },
+  {
+   "name": "234595",
+   "seed": 42,
+   "cif": "experiments/dd_round10/cif/234595_s42.cif",
+   "formula": "Li63Si3P7(S5Br)10",
+   "n_atoms": 133,
+   "n_Li": 63
+  },
+  {
+   "name": "95607",
+   "seed": 42,
+   "cif": "experiments/dd_round10/cif/95607_s42.cif",
+   "formula": "Li4Mg(PS3)3",
+   "n_atoms": 136,
+   "n_Li": 32
+  },
+  {
+   "name": "66576",
+   "seed": 42,
+   "cif": "experiments/dd_round10/cif/66576_s42.cif",
+   "formula": "Li7VGeO8",
+   "n_atoms": 136,
+   "n_Li": 56
+  },
+  {
+   "name": "50305",
+   "seed": 42,
+   "cif": "experiments/dd_round10/cif/50305_s42.cif",
+   "formula": "Li19Mn9GaCl40",
+   "n_atoms": 138,
+   "n_Li": 38
+  },
+  {
+   "name": "95606",
+   "seed": 42,
+   "cif": "experiments/dd_round10/cif/95606_s42.cif",
+   "formula": "Li10Mg(PS3)6",
+   "n_atoms": 140,
+   "n_Li": 40
+  },
+  {
+   "name": "264463B",
+   "seed": 42,
+   "cif": "experiments/dd_round10/cif/264463B_s42.cif",
+   "formula": "Li12Zn9(PS4)10",
+   "n_atoms": 142,
+   "n_Li": 24
+  },
+  {
+   "name": "92200",
+   "seed": 42,
+   "cif": "experiments/dd_round10/cif/92200_s42.cif",
+   "formula": "Li4GeS4",
+   "n_atoms": 144,
+   "n_Li": 64
+  },
+  {
+   "name": "Li4SnS4",
+   "seed": 42,
+   "cif": "experiments/dd_round10/cif/Li4SnS4_s42.cif",
+   "formula": "Li4SnS4",
+   "n_atoms": 144,
+   "n_Li": 64
+  },
+  {
+   "name": "Li2HfCl6_Ideal Layered Structure_SSW-NN",
+   "seed": 42,
+   "cif": "experiments/dd_round10/cif/Li2HfCl6_Ideal Layered Structure_SSW-NN_s42.cif",
+   "formula": "Li2HfCl6",
+   "n_atoms": 144,
+   "n_Li": 32
+  },
+  {
+   "name": "290832",
+   "seed": 42,
+   "cif": "experiments/dd_round10/cif/290832_s42.cif",
+   "formula": "Li4SnS4",
+   "n_atoms": 144,
+   "n_Li": 64
+  },
+  {
+   "name": "Li4Ge0.25Sn0.75S4",
+   "seed": 42,
+   "cif": "experiments/dd_round10/cif/Li4Ge0.25Sn0.75S4_s42.cif",
+   "formula": "Li16Sn3GeS16",
+   "n_atoms": 144,
+   "n_Li": 64
+  },
+  {
+   "name": "156894",
+   "seed": 42,
+   "cif": "experiments/dd_round10/cif/156894_s42.cif",
+   "formula": "Li3N",
+   "n_atoms": 144,
+   "n_Li": 108
+  },
+  {
+   "name": "1125",
+   "seed": 42,
+   "cif": "experiments/dd_round10/cif/1125_s42.cif",
+   "formula": "Li4B7ClO12",
+   "n_atoms": 144,
+   "n_Li": 24
+  },
+  {
+   "name": "391258",
+   "seed": 42,
+   "cif": "experiments/dd_round10/cif/391258_s42.cif",
+   "formula": "Na5Li3(TiS4)2",
+   "n_atoms": 144,
+   "n_Li": 24
+  },
+  {
+   "name": "193768",
+   "seed": 42,
+   "cif": "experiments/dd_round10/cif/193768_s42.cif",
+   "formula": "Li4SnSe4",
+   "n_atoms": 144,
+   "n_Li": 64
+  },
+  {
+   "name": "Li4Ge0.50Sn0.50S4",
+   "seed": 42,
+   "cif": "experiments/dd_round10/cif/Li4Ge0.50Sn0.50S4_s42.cif",
+   "formula": "Li8SnGeS8",
+   "n_atoms": 144,
+   "n_Li": 64
+  },
+  {
+   "name": "83832",
+   "seed": 42,
+   "cif": "experiments/dd_round10/cif/83832_s42.cif",
+   "formula": "LiSn2(PO4)3",
+   "n_atoms": 144,
+   "n_Li": 8
+  },
+  {
+   "name": "263767",
+   "seed": 42,
+   "cif": "experiments/dd_round10/cif/263767_s42.cif",
+   "formula": "LiGe2(PO4)3",
+   "n_atoms": 144,
+   "n_Li": 8
+  },
+  {
+   "name": "642223",
+   "seed": 42,
+   "cif": "experiments/dd_round10/cif/642223_s42.cif",
+   "formula": "Li3P",
+   "n_atoms": 144,
+   "n_Li": 108
+  },
+  {
+   "name": "84765",
+   "seed": 42,
+   "cif": "experiments/dd_round10/cif/84765_s42.cif",
+   "formula": "Li5NCl2",
+   "n_atoms": 144,
+   "n_Li": 90
+  },
+  {
+   "name": "Li4Ge0.75Sn0.25S4",
+   "seed": 42,
+   "cif": "experiments/dd_round10/cif/Li4Ge0.75Sn0.25S4_s42.cif",
+   "formula": "Li16SnGe3S16",
+   "n_atoms": 144,
+   "n_Li": 64
+  },
+  {
+   "name": "84763",
+   "seed": 42,
+   "cif": "experiments/dd_round10/cif/84763_s42.cif",
+   "formula": "Li5NCl2",
+   "n_atoms": 144,
+   "n_Li": 90
+  },
+  {
+   "name": "Li2ZrCl6_c2m",
+   "seed": 42,
+   "cif": "experiments/dd_round10/cif/Li2ZrCl6_c2m_s42.cif",
+   "formula": "Li2ZrCl6",
+   "n_atoms": 144,
+   "n_Li": 32
+  },
+  {
+   "name": "255749",
+   "seed": 42,
+   "cif": "experiments/dd_round10/cif/255749_s42.cif",
+   "formula": "Li10Ge(PS6)2",
+   "n_atoms": 150,
+   "n_Li": 60
+  },
+  {
+   "name": "193755",
+   "seed": 42,
+   "cif": "experiments/dd_round10/cif/193755_s42.cif",
+   "formula": "Li10Sn(PS6)2",
+   "n_atoms": 150,
+   "n_Li": 60
+  },
+  {
+   "name": "34302",
+   "seed": 42,
+   "cif": "experiments/dd_round10/cif/34302_s42.cif",
+   "formula": "Li5ErZrCl12",
+   "n_atoms": 152,
+   "n_Li": 40
+  },
+  {
+   "name": "Li5.75PS4.75Cl1.25",
+   "seed": 42,
+   "cif": "experiments/dd_round10/cif/Li5.75PS4.75Cl1.25_s42.cif",
+   "formula": "Li23P4S19Cl5",
+   "n_atoms": 153,
+   "n_Li": 69
+  },
+  {
+   "name": "234586",
+   "seed": 42,
+   "cif": "experiments/dd_round10/cif/234586_s42.cif",
+   "formula": "Li6PS5Br",
+   "n_atoms": 156,
+   "n_Li": 72
+  },
+  {
+   "name": "234585",
+   "seed": 42,
+   "cif": "experiments/dd_round10/cif/234585_s42.cif",
+   "formula": "Li6PS5Br",
+   "n_atoms": 156,
+   "n_Li": 72
+  },
+  {
+   "name": "mp-1198930",
+   "seed": 42,
+   "cif": "experiments/dd_round10/cif/mp-1198930_s42.cif",
+   "formula": "LiGa(SeO3)2",
+   "n_atoms": 160,
+   "n_Li": 16
+  },
+  {
+   "name": "83380",
+   "seed": 42,
+   "cif": "experiments/dd_round10/cif/83380_s42.cif",
+   "formula": "Li6I3N",
+   "n_atoms": 160,
+   "n_Li": 96
+  },
+  {
+   "name": "18229",
+   "seed": 42,
+   "cif": "experiments/dd_round10/cif/18229_s42.cif",
+   "formula": "Li3ScCl6",
+   "n_atoms": 160,
+   "n_Li": 48
+  },
+  {
+   "name": "50152",
+   "seed": 42,
+   "cif": "experiments/dd_round10/cif/50152_s42.cif",
+   "formula": "Li3YbCl6",
+   "n_atoms": 160,
+   "n_Li": 48
+  },
+  {
+   "name": "420126",
+   "seed": 42,
+   "cif": "experiments/dd_round10/cif/420126_s42.cif",
+   "formula": "Li2SiN2",
+   "n_atoms": 160,
+   "n_Li": 64
+  },
+  {
+   "name": "Li2P2S6",
+   "seed": 42,
+   "cif": "experiments/dd_round10/cif/Li2P2S6_s42.cif",
+   "formula": "LiPS3",
+   "n_atoms": 160,
+   "n_Li": 32
+  },
+  {
+   "name": "Li3YBr6_mechanochemical",
+   "seed": 42,
+   "cif": "experiments/dd_round10/cif/Li3YBr6_mechanochemical_s42.cif",
+   "formula": "Li3YBr6",
+   "n_atoms": 160,
+   "n_Li": 48
+  },
+  {
+   "name": "35473",
+   "seed": 42,
+   "cif": "experiments/dd_round10/cif/35473_s42.cif",
+   "formula": "LiIO3",
+   "n_atoms": 160,
+   "n_Li": 32
+  },
+  {
+   "name": "89617",
+   "seed": 42,
+   "cif": "experiments/dd_round10/cif/89617_s42.cif",
+   "formula": "Li3InCl6",
+   "n_atoms": 160,
+   "n_Li": 48
+  },
+  {
+   "name": "432169",
+   "seed": 42,
+   "cif": "experiments/dd_round10/cif/432169_s42.cif",
+   "formula": "Li4PS4I",
+   "n_atoms": 160,
+   "n_Li": 64
+  },
+  {
+   "name": "69678",
+   "seed": 42,
+   "cif": "experiments/dd_round10/cif/69678_s42.cif",
+   "formula": "Li2MnCl4",
+   "n_atoms": 168,
+   "n_Li": 48
+  },
+  {
+   "name": "238683",
+   "seed": 42,
+   "cif": "experiments/dd_round10/cif/238683_s42.cif",
+   "formula": "LiH7C3NClO",
+   "n_atoms": 168,
+   "n_Li": 12
+  },
+  {
+   "name": "157654",
+   "seed": 42,
+   "cif": "experiments/dd_round10/cif/157654_s42.cif",
+   "formula": "Li7P3S11",
+   "n_atoms": 168,
+   "n_Li": 56
+  },
+  {
+   "name": "73276",
+   "seed": 42,
+   "cif": "experiments/dd_round10/cif/73276_s42.cif",
+   "formula": "Li2MgBr4",
+   "n_atoms": 168,
+   "n_Li": 48
+  },
+  {
+   "name": "95785",
+   "seed": 42,
+   "cif": "experiments/dd_round10/cif/95785_s42.cif",
+   "formula": "LiZnPS4",
+   "n_atoms": 168,
+   "n_Li": 24
+  },
+  {
+   "name": "49646",
+   "seed": 42,
+   "cif": "experiments/dd_round10/cif/49646_s42.cif",
+   "formula": "Li9N2Cl3",
+   "n_atoms": 168,
+   "n_Li": 108
+  },
+  {
+   "name": "424834",
+   "seed": 42,
+   "cif": "experiments/dd_round10/cif/424834_s42.cif",
+   "formula": "Li3SbS3",
+   "n_atoms": 168,
+   "n_Li": 72
+  },
+  {
+   "name": "264463A",
+   "seed": 42,
+   "cif": "experiments/dd_round10/cif/264463A_s42.cif",
+   "formula": "Li6Zn3(PS4)4",
+   "n_atoms": 174,
+   "n_Li": 36
+  },
+  {
+   "name": "429902",
+   "seed": 42,
+   "cif": "experiments/dd_round10/cif/429902_s42.cif",
+   "formula": "Li17Sb13S28",
+   "n_atoms": 174,
+   "n_Li": 51
+  },
+  {
+   "name": "154400",
+   "seed": 42,
+   "cif": "experiments/dd_round10/cif/154400_s42.cif",
+   "formula": "Li5La3Ta2O12",
+   "n_atoms": 176,
+   "n_Li": 40
+  },
+  {
+   "name": "159426",
+   "seed": 42,
+   "cif": "experiments/dd_round10/cif/159426_s42.cif",
+   "formula": "Li5Nd3(SbO6)2",
+   "n_atoms": 176,
+   "n_Li": 40
+  },
+  {
+   "name": "239762",
+   "seed": 42,
+   "cif": "experiments/dd_round10/cif/239762_s42.cif",
+   "formula": "LiY(BH4)4",
+   "n_atoms": 176,
+   "n_Li": 8
+  },
+  {
+   "name": "171171",
+   "seed": 42,
+   "cif": "experiments/dd_round10/cif/171171_s42.cif",
+   "formula": "Li5La3Nb2O12",
+   "n_atoms": 176,
+   "n_Li": 40
+  },
+  {
+   "name": "015Sb_final",
+   "seed": 42,
+   "cif": "experiments/dd_round10/cif/015Sb_final_s42.cif",
+   "formula": "Li77Ge17Sb3S80",
+   "n_atoms": 177,
+   "n_Li": 77
+  },
+  {
+   "name": "180631",
+   "seed": 42,
+   "cif": "experiments/dd_round10/cif/180631_s42.cif",
+   "formula": "Na3Li2La5Nb20O60",
+   "n_atoms": 180,
+   "n_Li": 4
+  },
+  {
+   "name": "237145",
+   "seed": 42,
+   "cif": "experiments/dd_round10/cif/237145_s42.cif",
+   "formula": "Li22La12YNb7O48",
+   "n_atoms": 180,
+   "n_Li": 44
+  },
+  {
+   "name": "259166",
+   "seed": 42,
+   "cif": "experiments/dd_round10/cif/259166_s42.cif",
+   "formula": "Li22La12SmTa7O48",
+   "n_atoms": 180,
+   "n_Li": 44
+  },
+  {
+   "name": "50151",
+   "seed": 42,
+   "cif": "experiments/dd_round10/cif/50151_s42.cif",
+   "formula": "Li3ErCl6",
+   "n_atoms": 180,
+   "n_Li": 54
+  },
+  {
+   "name": "Li3ErCl6_BM_1min",
+   "seed": 42,
+   "cif": "experiments/dd_round10/cif/Li3ErCl6_BM_1min_s42.cif",
+   "formula": "Li3ErCl6",
+   "n_atoms": 180,
+   "n_Li": 54
+  },
+  {
+   "name": "180632",
+   "seed": 42,
+   "cif": "experiments/dd_round10/cif/180632_s42.cif",
+   "formula": "Na4LiLa5Nb20O60",
+   "n_atoms": 180,
+   "n_Li": 2
+  },
+  {
+   "name": "183677",
+   "seed": 42,
+   "cif": "experiments/dd_round10/cif/183677_s42.cif",
+   "formula": "Li5Ti2Sn8(PO4)15",
+   "n_atoms": 180,
+   "n_Li": 10
+  },
+  {
+   "name": "180630",
+   "seed": 42,
+   "cif": "experiments/dd_round10/cif/180630_s42.cif",
+   "formula": "Na2Li3La5Nb20O60",
+   "n_atoms": 180,
+   "n_Li": 6
+  },
+  {
+   "name": "67265",
+   "seed": 42,
+   "cif": "experiments/dd_round10/cif/67265_s42.cif",
+   "formula": "Li3BrO",
+   "n_atoms": 180,
+   "n_Li": 108
+  },
+  {
+   "name": "180629",
+   "seed": 42,
+   "cif": "experiments/dd_round10/cif/180629_s42.cif",
+   "formula": "NaLi4La5Nb20O60",
+   "n_atoms": 180,
+   "n_Li": 8
+  },
+  {
+   "name": "183672",
+   "seed": 42,
+   "cif": "experiments/dd_round10/cif/183672_s42.cif",
+   "formula": "Li5Ti7Sn3(PO4)15",
+   "n_atoms": 180,
+   "n_Li": 10
+  },
+  {
+   "name": "264462",
+   "seed": 42,
+   "cif": "experiments/dd_round10/cif/264462_s42.cif",
+   "formula": "Li4Zn(PS4)2",
+   "n_atoms": 180,
+   "n_Li": 48
+  },
+  {
+   "name": "183676",
+   "seed": 42,
+   "cif": "experiments/dd_round10/cif/183676_s42.cif",
+   "formula": "Li5Ti3Sn7(PO4)15",
+   "n_atoms": 180,
+   "n_Li": 10
+  },
+  {
+   "name": "239663",
+   "seed": 42,
+   "cif": "experiments/dd_round10/cif/239663_s42.cif",
+   "formula": "Li23La12Zr6Ta2O48",
+   "n_atoms": 182,
+   "n_Li": 46
+  },
+  {
+   "name": "257190",
+   "seed": 42,
+   "cif": "experiments/dd_round10/cif/257190_s42.cif",
+   "formula": "Li13Ti17Al3(PO4)30",
+   "n_atoms": 183,
+   "n_Li": 13
+  },
+  {
+   "name": "253240",
+   "seed": 42,
+   "cif": "experiments/dd_round10/cif/253240_s42.cif",
+   "formula": "Li13Ti17Al3(PO4)30",
+   "n_atoms": 183,
+   "n_Li": 13
+  },
+  {
+   "name": "189530",
+   "seed": 42,
+   "cif": "experiments/dd_round10/cif/189530_s42.cif",
+   "formula": "Li11Nd6Zr4AlO24",
+   "n_atoms": 184,
+   "n_Li": 44
+  },
+  {
+   "name": "237200",
+   "seed": 42,
+   "cif": "experiments/dd_round10/cif/237200_s42.cif",
+   "formula": "SrLi6La2Ta2O12",
+   "n_atoms": 184,
+   "n_Li": 48
+  },
+  {
+   "name": "237199",
+   "seed": 42,
+   "cif": "experiments/dd_round10/cif/237199_s42.cif",
+   "formula": "BaSrLi12La4Ta4O24",
+   "n_atoms": 184,
+   "n_Li": 48
+  },
+  {
+   "name": "237141",
+   "seed": 42,
+   "cif": "experiments/dd_round10/cif/237141_s42.cif",
+   "formula": "Li12La6YNb3O24",
+   "n_atoms": 184,
+   "n_Li": 48
+  },
+  {
+   "name": "258187",
+   "seed": 42,
+   "cif": "experiments/dd_round10/cif/258187_s42.cif",
+   "formula": "Li7Ge3PS12",
+   "n_atoms": 184,
+   "n_Li": 56
+  },
+  {
+   "name": "263762",
+   "seed": 42,
+   "cif": "experiments/dd_round10/cif/263762_s42.cif",
+   "formula": "Li7Al2Ge8(PO4)15",
+   "n_atoms": 184,
+   "n_Li": 14
+  },
+  {
+   "name": "157628",
+   "seed": 42,
+   "cif": "experiments/dd_round10/cif/157628_s42.cif",
+   "formula": "SrLi6La2Nb2O12",
+   "n_atoms": 184,
+   "n_Li": 48
+  },
+  {
+   "name": "237201",
+   "seed": 42,
+   "cif": "experiments/dd_round10/cif/237201_s42.cif",
+   "formula": "BaLi6La2Ta2O12",
+   "n_atoms": 184,
+   "n_Li": 48
+  },
+  {
+   "name": "263765",
+   "seed": 42,
+   "cif": "experiments/dd_round10/cif/263765_s42.cif",
+   "formula": "Li17Al7Ge13(PO4)30",
+   "n_atoms": 187,
+   "n_Li": 17
+  },
+  {
+   "name": "195182",
+   "seed": 42,
+   "cif": "experiments/dd_round10/cif/195182_s42.cif",
+   "formula": "Li25La12Zr8AlO48",
+   "n_atoms": 188,
+   "n_Li": 50
+  },
+  {
+   "name": "258922",
+   "seed": 42,
+   "cif": "experiments/dd_round10/cif/258922_s42.cif",
+   "formula": "Li13La6Ta(SnO8)3",
+   "n_atoms": 188,
+   "n_Li": 52
+  },
+  {
+   "name": "151900",
+   "seed": 42,
+   "cif": "experiments/dd_round10/cif/151900_s42.cif",
+   "formula": "LiLa13Mg10(WO6)10",
+   "n_atoms": 188,
+   "n_Li": 2
+  },
+  {
+   "name": "263766",
+   "seed": 42,
+   "cif": "experiments/dd_round10/cif/263766_s42.cif",
+   "formula": "Li9Al4Ge6(PO4)15",
+   "n_atoms": 188,
+   "n_Li": 18
+  },
+  {
+   "name": "237146",
+   "seed": 42,
+   "cif": "experiments/dd_round10/cif/237146_s42.cif",
+   "formula": "Li26La12Y3Nb5O48",
+   "n_atoms": 188,
+   "n_Li": 52
+  },
+  {
+   "name": "183873",
+   "seed": 42,
+   "cif": "experiments/dd_round10/cif/183873_s42.cif",
+   "formula": "Li27La12Zr7TaO48",
+   "n_atoms": 190,
+   "n_Li": 54
+  },
+  {
+   "name": "183876",
+   "seed": 42,
+   "cif": "experiments/dd_round10/cif/183876_s42.cif",
+   "formula": "LiVPO4F",
+   "n_atoms": 192,
+   "n_Li": 24
+  },
+  {
+   "name": "422259",
+   "seed": 42,
+   "cif": "experiments/dd_round10/cif/422259_s42.cif",
+   "formula": "Li7La3Zr2O12",
+   "n_atoms": 192,
+   "n_Li": 56
+  },
+  {
+   "name": "261343",
+   "seed": 42,
+   "cif": "experiments/dd_round10/cif/261343_s42.cif",
+   "formula": "LiZnSO4F",
+   "n_atoms": 192,
+   "n_Li": 24
+  },
+  {
+   "name": "186450",
+   "seed": 42,
+   "cif": "experiments/dd_round10/cif/186450_s42.cif",
+   "formula": "LiCe(MoO4)2",
+   "n_atoms": 192,
+   "n_Li": 16
+  },
+  {
+   "name": "46852",
+   "seed": 42,
+   "cif": "experiments/dd_round10/cif/46852_s42.cif",
+   "formula": "Li4Al3B4BrO12",
+   "n_atoms": 192,
+   "n_Li": 32
+  },
+  {
+   "name": "46022",
+   "seed": 42,
+   "cif": "experiments/dd_round10/cif/46022_s42.cif",
+   "formula": "LiBiO2",
+   "n_atoms": 192,
+   "n_Li": 48
+  },
+  {
+   "name": "110781",
+   "seed": 42,
+   "cif": "experiments/dd_round10/cif/110781_s42.cif",
+   "formula": "LiTa2PO8",
+   "n_atoms": 192,
+   "n_Li": 16
+  },
+  {
+   "name": "257464",
+   "seed": 42,
+   "cif": "experiments/dd_round10/cif/257464_s42.cif",
+   "formula": "Li3AlN2",
+   "n_atoms": 192,
+   "n_Li": 96
+  },
+  {
+   "name": "040Zr",
+   "seed": 42,
+   "cif": "experiments/dd_round10/cif/040Zr_s42.cif",
+   "formula": "Li13Zr2(InCl10)3",
+   "n_atoms": 192,
+   "n_Li": 52
+  },
+  {
+   "name": "61337",
+   "seed": 42,
+   "cif": "experiments/dd_round10/cif/61337_s42.cif",
+   "formula": "LiGaBr4",
+   "n_atoms": 192,
+   "n_Li": 32
+  },
+  {
+   "name": "16800",
+   "seed": 42,
+   "cif": "experiments/dd_round10/cif/16800_s42.cif",
+   "formula": "Li5I2N",
+   "n_atoms": 192,
+   "n_Li": 120
+  },
+  {
+   "name": "267438",
+   "seed": 42,
+   "cif": "experiments/dd_round10/cif/267438_s42.cif",
+   "formula": "LiTa2PO8",
+   "n_atoms": 192,
+   "n_Li": 16
+  },
+  {
+   "name": "8407",
+   "seed": 42,
+   "cif": "experiments/dd_round10/cif/8407_s42.cif",
+   "formula": "Li3SbS4",
+   "n_atoms": 192,
+   "n_Li": 72
+  },
+  {
+   "name": "251656",
+   "seed": 42,
+   "cif": "experiments/dd_round10/cif/251656_s42.cif",
+   "formula": "Li2SnS3",
+   "n_atoms": 192,
+   "n_Li": 64
+  },
+  {
+   "name": "281119",
+   "seed": 42,
+   "cif": "experiments/dd_round10/cif/281119_s42.cif",
+   "formula": "LiMgSO4F",
+   "n_atoms": 192,
+   "n_Li": 24
+  },
+  {
+   "name": "46849",
+   "seed": 42,
+   "cif": "experiments/dd_round10/cif/46849_s42.cif",
+   "formula": "Li4B7ClO12",
+   "n_atoms": 192,
+   "n_Li": 32
+  },
+  {
+   "name": "180318",
+   "seed": 42,
+   "cif": "experiments/dd_round10/cif/180318_s42.cif",
+   "formula": "Li3PS4",
+   "n_atoms": 192,
+   "n_Li": 72
+  },
+  {
+   "name": "35275",
+   "seed": 42,
+   "cif": "experiments/dd_round10/cif/35275_s42.cif",
+   "formula": "LiAlCl4",
+   "n_atoms": 192,
+   "n_Li": 32
+  },
+  {
+   "name": "030Zr",
+   "seed": 42,
+   "cif": "experiments/dd_round10/cif/030Zr_s42.cif",
+   "formula": "Li27Zr3In7Cl60",
+   "n_atoms": 194,
+   "n_Li": 54
+  },
+  {
+   "name": "020Zr",
+   "seed": 42,
+   "cif": "experiments/dd_round10/cif/020Zr_s42.cif",
+   "formula": "Li14Zr(In2Cl15)2",
+   "n_atoms": 196,
+   "n_Li": 56
+  },
+  {
+   "name": "234592",
+   "seed": 42,
+   "cif": "experiments/dd_round10/cif/234592_s42.cif",
+   "formula": "Li31SiP4(S5Br)5",
+   "n_atoms": 198,
+   "n_Li": 93
+  },
+  {
+   "name": "010Zr",
+   "seed": 42,
+   "cif": "experiments/dd_round10/cif/010Zr_s42.cif",
+   "formula": "Li29Zr(In3Cl20)3",
+   "n_atoms": 198,
+   "n_Li": 58
+  },
+  {
+   "name": "LGPS_025Sb_300K",
+   "seed": 42,
+   "cif": "experiments/dd_round10/cif/LGPS_025Sb_300K_s42.cif",
+   "formula": "Li40Ge4SbP7S48",
+   "n_atoms": 200,
+   "n_Li": 80
+  },
+  {
+   "name": "235207",
+   "seed": 2026,
+   "cif": "experiments/dd_round10/cif/235207_s2026.cif",
+   "formula": "Li22Al2Sn3S20",
+   "n_atoms": 94,
+   "n_Li": 44
+  },
+  {
+   "name": "254046",
+   "seed": 2026,
+   "cif": "experiments/dd_round10/cif/254046_s2026.cif",
+   "formula": "Li2La3Ti4AlO15",
+   "n_atoms": 100,
+   "n_Li": 8
+  },
+  {
+   "name": "254045",
+   "seed": 2026,
+   "cif": "experiments/dd_round10/cif/254045_s2026.cif",
+   "formula": "Li9La11Ti18Al2O60",
+   "n_atoms": 100,
+   "n_Li": 9
+  },
+  {
+   "name": "254048",
+   "seed": 2026,
+   "cif": "experiments/dd_round10/cif/254048_s2026.cif",
+   "formula": "Li3La7Ti6Al4O30",
+   "n_atoms": 100,
+   "n_Li": 6
+  },
+  {
+   "name": "Li5.5PS4.5Cl1.5",
+   "seed": 2026,
+   "cif": "experiments/dd_round10/cif/Li5.5PS4.5Cl1.5_s2026.cif",
+   "formula": "Li11P2(S3Cl)3",
+   "n_atoms": 100,
+   "n_Li": 44
+  },
+  {
+   "name": "254047",
+   "seed": 2026,
+   "cif": "experiments/dd_round10/cif/254047_s2026.cif",
+   "formula": "Li7La13Ti14Al6O60",
+   "n_atoms": 100,
+   "n_Li": 7
+  },
+  {
+   "name": "421479",
+   "seed": 2026,
+   "cif": "experiments/dd_round10/cif/421479_s2026.cif",
+   "formula": "Li6PClO5",
+   "n_atoms": 104,
+   "n_Li": 48
+  },
+  {
+   "name": "Li6PS5I_n",
+   "seed": 2026,
+   "cif": "experiments/dd_round10/cif/Li6PS5I_n_s2026.cif",
+   "formula": "Li6PS5I",
+   "n_atoms": 104,
+   "n_Li": 48
+  },
+  {
+   "name": "Li6PSe5I",
+   "seed": 2026,
+   "cif": "experiments/dd_round10/cif/Li6PSe5I_s2026.cif",
+   "formula": "Li6PSe5I",
+   "n_atoms": 104,
+   "n_Li": 48
+  },
+  {
+   "name": "Li6PS5Br_10disorder",
+   "seed": 2026,
+   "cif": "experiments/dd_round10/cif/Li6PS5Br_10disorder_s2026.cif",
+   "formula": "Li6PS5Br",
+   "n_atoms": 104,
+   "n_Li": 48
+  },
+  {
+   "name": "Li6PS5Cl_n",
+   "seed": 2026,
+   "cif": "experiments/dd_round10/cif/Li6PS5Cl_n_s2026.cif",
+   "formula": "Li6PS5Cl",
+   "n_atoms": 104,
+   "n_Li": 48
+  },
+  {
+   "name": "Li6PS5Br_0Se",
+   "seed": 2026,
+   "cif": "experiments/dd_round10/cif/Li6PS5Br_0Se_s2026.cif",
+   "formula": "Li6PS5Br",
+   "n_atoms": 104,
+   "n_Li": 48
+  },
+  {
+   "name": "Li6PS5Br0.75Cl0.25_n",
+   "seed": 2026,
+   "cif": "experiments/dd_round10/cif/Li6PS5Br0.75Cl0.25_n_s2026.cif",
+   "formula": "Li24P4S20Br3Cl",
+   "n_atoms": 104,
+   "n_Li": 48
+  },
+  {
+   "name": "Li6PS5Br_n",
+   "seed": 2026,
+   "cif": "experiments/dd_round10/cif/Li6PS5Br_n_s2026.cif",
+   "formula": "Li6PS5Br",
+   "n_atoms": 104,
+   "n_Li": 48
+  },
+  {
+   "name": "240749",
+   "seed": 2026,
+   "cif": "experiments/dd_round10/cif/240749_s2026.cif",
+   "formula": "Li9S3N",
+   "n_atoms": 104,
+   "n_Li": 72
+  },
+  {
+   "name": "Li6PS5I",
+   "seed": 2026,
+   "cif": "experiments/dd_round10/cif/Li6PS5I_s2026.cif",
+   "formula": "Li6PS5I",
+   "n_atoms": 104,
+   "n_Li": 48
+  },
+  {
+   "name": "Li6PS5Cl1",
+   "seed": 2026,
+   "cif": "experiments/dd_round10/cif/Li6PS5Cl1_s2026.cif",
+   "formula": "Li6PS5Cl",
+   "n_atoms": 104,
+   "n_Li": 48
+  },
+  {
+   "name": "Li6P1Si0S5Br",
+   "seed": 2026,
+   "cif": "experiments/dd_round10/cif/Li6P1Si0S5Br_s2026.cif",
+   "formula": "Li6PS5Br",
+   "n_atoms": 104,
+   "n_Li": 48
+  },
+  {
+   "name": "Li6PS5Br_18disorder",
+   "seed": 2026,
+   "cif": "experiments/dd_round10/cif/Li6PS5Br_18disorder_s2026.cif",
+   "formula": "Li6PS5Br",
+   "n_atoms": 104,
+   "n_Li": 48
+  },
+  {
+   "name": "259205",
+   "seed": 2026,
+   "cif": "experiments/dd_round10/cif/259205_s2026.cif",
+   "formula": "Li6PS5Cl",
+   "n_atoms": 104,
+   "n_Li": 48
+  },
+  {
+   "name": "Li6PS5I0.50Br0.50_n",
+   "seed": 2026,
+   "cif": "experiments/dd_round10/cif/Li6PS5I0.50Br0.50_n_s2026.cif",
+   "formula": "Li12P2S10IBr",
+   "n_atoms": 104,
+   "n_Li": 48
+  },
+  {
+   "name": "Li6PS4SeBr",
+   "seed": 2026,
+   "cif": "experiments/dd_round10/cif/Li6PS4SeBr_s2026.cif",
+   "formula": "Li6PSeS4Br",
+   "n_atoms": 104,
+   "n_Li": 48
+  },
+  {
+   "name": "LSPSI_X000",
+   "seed": 2026,
+   "cif": "experiments/dd_round10/cif/LSPSI_X000_s2026.cif",
+   "formula": "Li6PS5I",
+   "n_atoms": 104,
+   "n_Li": 48
+  },
+  {
+   "name": "Li6PS5Br0.25Cl0.75_n",
+   "seed": 2026,
+   "cif": "experiments/dd_round10/cif/Li6PS5Br0.25Cl0.75_n_s2026.cif",
+   "formula": "Li24P4S20BrCl3",
+   "n_atoms": 104,
+   "n_Li": 48
+  },
+  {
+   "name": "259201",
+   "seed": 2026,
+   "cif": "experiments/dd_round10/cif/259201_s2026.cif",
+   "formula": "Li12P2S10BrCl",
+   "n_atoms": 104,
+   "n_Li": 48
+  },
+  {
+   "name": "Li6PS3Se2I",
+   "seed": 2026,
+   "cif": "experiments/dd_round10/cif/Li6PS3Se2I_s2026.cif",
+   "formula": "Li6PSe2S3I",
+   "n_atoms": 104,
+   "n_Li": 48
+  },
+  {
+   "name": "Li6PS5Br_quench",
+   "seed": 2026,
+   "cif": "experiments/dd_round10/cif/Li6PS5Br_quench_s2026.cif",
+   "formula": "Li6PS5Br",
+   "n_atoms": 104,
+   "n_Li": 48
+  },
+  {
+   "name": "259200",
+   "seed": 2026,
+   "cif": "experiments/dd_round10/cif/259200_s2026.cif",
+   "formula": "Li6PS5Cl",
+   "n_atoms": 104,
+   "n_Li": 48
+  },
+  {
+   "name": "Li6PS2Se3I",
+   "seed": 2026,
+   "cif": "experiments/dd_round10/cif/Li6PS2Se3I_s2026.cif",
+   "formula": "Li6PSe3S2I",
+   "n_atoms": 104,
+   "n_Li": 48
+  },
+  {
+   "name": "Se_Sn000",
+   "seed": 2026,
+   "cif": "experiments/dd_round10/cif/Se_Sn000_s2026.cif",
+   "formula": "Li6PSe5I",
+   "n_atoms": 104,
+   "n_Li": 48
+  },
+  {
+   "name": "Li6PS5Br0.5Cl0.5_n",
+   "seed": 2026,
+   "cif": "experiments/dd_round10/cif/Li6PS5Br0.5Cl0.5_n_s2026.cif",
+   "formula": "Li12P2S10BrCl",
+   "n_atoms": 104,
+   "n_Li": 48
+  },
+  {
+   "name": "Li6.125P0.875Si0.125S5Br",
+   "seed": 2026,
+   "cif": "experiments/dd_round10/cif/Li6.125P0.875Si0.125S5Br_s2026.cif",
+   "formula": "Li49SiP7(S5Br)8",
+   "n_atoms": 105,
+   "n_Li": 49
+  },
+  {
+   "name": "150918",
+   "seed": 2026,
+   "cif": "experiments/dd_round10/cif/150918_s2026.cif",
+   "formula": "Li15VGe3O16",
+   "n_atoms": 105,
+   "n_Li": 45
+  },
+  {
+   "name": "Li6.25PS5.25Cl0.75",
+   "seed": 2026,
+   "cif": "experiments/dd_round10/cif/Li6.25PS5.25Cl0.75_s2026.cif",
+   "formula": "Li25P4(S7Cl)3",
+   "n_atoms": 106,
+   "n_Li": 50
+  },
+  {
+   "name": "Li2ZrCl4_p3m1",
+   "seed": 2026,
+   "cif": "experiments/dd_round10/cif/Li2ZrCl4_p3m1_s2026.cif",
+   "formula": "Li2ZrCl6",
+   "n_atoms": 108,
+   "n_Li": 24
+  },
+  {
+   "name": "Li6.5PS5.5Cl0.5",
+   "seed": 2026,
+   "cif": "experiments/dd_round10/cif/Li6.5PS5.5Cl0.5_s2026.cif",
+   "formula": "Li13P2S11Cl",
+   "n_atoms": 108,
+   "n_Li": 52
+  },
+  {
+   "name": "Li6.75PS5.75Cl0.25",
+   "seed": 2026,
+   "cif": "experiments/dd_round10/cif/Li6.75PS5.75Cl0.25_s2026.cif",
+   "formula": "Li27P4S23Cl",
+   "n_atoms": 110,
+   "n_Li": 54
+  },
+  {
+   "name": "263764",
+   "seed": 2026,
+   "cif": "experiments/dd_round10/cif/263764_s2026.cif",
+   "formula": "Li3AlGe3(PO4)6",
+   "n_atoms": 111,
+   "n_Li": 9
+  },
+  {
+   "name": "263763",
+   "seed": 2026,
+   "cif": "experiments/dd_round10/cif/263763_s2026.cif",
+   "formula": "Li3AlGe3(PO4)6",
+   "n_atoms": 111,
+   "n_Li": 9
+  },
+  {
+   "name": "74957",
+   "seed": 2026,
+   "cif": "experiments/dd_round10/cif/74957_s2026.cif",
+   "formula": "Li2MgCl4",
+   "n_atoms": 112,
+   "n_Li": 32
+  },
+  {
+   "name": "74959",
+   "seed": 2026,
+   "cif": "experiments/dd_round10/cif/74959_s2026.cif",
+   "formula": "Li2VCl4",
+   "n_atoms": 112,
+   "n_Li": 32
+  },
+  {
+   "name": "402062",
+   "seed": 2026,
+   "cif": "experiments/dd_round10/cif/402062_s2026.cif",
+   "formula": "Li2ZnI4",
+   "n_atoms": 112,
+   "n_Li": 32
+  },
+  {
+   "name": "413370",
+   "seed": 2026,
+   "cif": "experiments/dd_round10/cif/413370_s2026.cif",
+   "formula": "Li7SbO6",
+   "n_atoms": 112,
+   "n_Li": 56
+  },
+  {
+   "name": "Li3YCl6_mechanochemical",
+   "seed": 2026,
+   "cif": "experiments/dd_round10/cif/Li3YCl6_mechanochemical_s2026.cif",
+   "formula": "Li3YCl6",
+   "n_atoms": 120,
+   "n_Li": 36
+  },
+  {
+   "name": "167528",
+   "seed": 2026,
+   "cif": "experiments/dd_round10/cif/167528_s2026.cif",
+   "formula": "Li3H4IN2",
+   "n_atoms": 120,
+   "n_Li": 36
+  },
+  {
+   "name": "238603",
+   "seed": 2026,
+   "cif": "experiments/dd_round10/cif/238603_s2026.cif",
+   "formula": "Li4SiO4",
+   "n_atoms": 126,
+   "n_Li": 56
+  },
+  {
+   "name": "Li6PS5Br_60Se",
+   "seed": 2026,
+   "cif": "experiments/dd_round10/cif/Li6PS5Br_60Se_s2026.cif",
+   "formula": "Li30P5Se3S22Br5",
+   "n_atoms": 130,
+   "n_Li": 60
+  },
+  {
+   "name": "Li6PS5Br_33disorder",
+   "seed": 2026,
+   "cif": "experiments/dd_round10/cif/Li6PS5Br_33disorder_s2026.cif",
+   "formula": "Li6PS5Br",
+   "n_atoms": 130,
+   "n_Li": 60
+  },
+  {
+   "name": "Li6PS5Br_28disorder",
+   "seed": 2026,
+   "cif": "experiments/dd_round10/cif/Li6PS5Br_28disorder_s2026.cif",
+   "formula": "Li6PS5Br",
+   "n_atoms": 130,
+   "n_Li": 60
+  },
+  {
+   "name": "Li6PS5Br_80Se",
+   "seed": 2026,
+   "cif": "experiments/dd_round10/cif/Li6PS5Br_80Se_s2026.cif",
+   "formula": "Li30P5Se4S21Br5",
+   "n_atoms": 130,
+   "n_Li": 60
+  },
+  {
+   "name": "Li6PS5Br_20Se",
+   "seed": 2026,
+   "cif": "experiments/dd_round10/cif/Li6PS5Br_20Se_s2026.cif",
+   "formula": "Li30P5SeS24Br5",
+   "n_atoms": 130,
+   "n_Li": 60
+  },
+  {
+   "name": "Li6PS5Br_30Se",
+   "seed": 2026,
+   "cif": "experiments/dd_round10/cif/Li6PS5Br_30Se_s2026.cif",
+   "formula": "Li60P10Se3S47Br10",
+   "n_atoms": 130,
+   "n_Li": 60
+  },
+  {
+   "name": "Li6PS5Br_39disorder",
+   "seed": 2026,
+   "cif": "experiments/dd_round10/cif/Li6PS5Br_39disorder_s2026.cif",
+   "formula": "Li6PS5Br",
+   "n_atoms": 130,
+   "n_Li": 60
+  },
+  {
+   "name": "Li6PS5Br_90Se",
+   "seed": 2026,
+   "cif": "experiments/dd_round10/cif/Li6PS5Br_90Se_s2026.cif",
+   "formula": "Li60P10Se9S41Br10",
+   "n_atoms": 130,
+   "n_Li": 60
+  },
+  {
+   "name": "Li6PS5Br_50Se",
+   "seed": 2026,
+   "cif": "experiments/dd_round10/cif/Li6PS5Br_50Se_s2026.cif",
+   "formula": "Li12P2SeS9Br2",
+   "n_atoms": 130,
+   "n_Li": 60
+  },
+  {
+   "name": "234588",
+   "seed": 2026,
+   "cif": "experiments/dd_round10/cif/234588_s2026.cif",
+   "formula": "Li61SiP9(S5Br)10",
+   "n_atoms": 131,
+   "n_Li": 61
+  },
+  {
+   "name": "234595",
+   "seed": 2026,
+   "cif": "experiments/dd_round10/cif/234595_s2026.cif",
+   "formula": "Li63Si3P7(S5Br)10",
+   "n_atoms": 133,
+   "n_Li": 63
+  },
+  {
+   "name": "95607",
+   "seed": 2026,
+   "cif": "experiments/dd_round10/cif/95607_s2026.cif",
+   "formula": "Li4Mg(PS3)3",
+   "n_atoms": 136,
+   "n_Li": 32
+  },
+  {
+   "name": "66576",
+   "seed": 2026,
+   "cif": "experiments/dd_round10/cif/66576_s2026.cif",
+   "formula": "Li7VGeO8",
+   "n_atoms": 136,
+   "n_Li": 56
+  },
+  {
+   "name": "50305",
+   "seed": 2026,
+   "cif": "experiments/dd_round10/cif/50305_s2026.cif",
+   "formula": "Li19Mn9GaCl40",
+   "n_atoms": 138,
+   "n_Li": 38
+  },
+  {
+   "name": "95606",
+   "seed": 2026,
+   "cif": "experiments/dd_round10/cif/95606_s2026.cif",
+   "formula": "Li10Mg(PS3)6",
+   "n_atoms": 140,
+   "n_Li": 40
+  },
+  {
+   "name": "264463B",
+   "seed": 2026,
+   "cif": "experiments/dd_round10/cif/264463B_s2026.cif",
+   "formula": "Li12Zn9(PS4)10",
+   "n_atoms": 142,
+   "n_Li": 24
+  },
+  {
+   "name": "92200",
+   "seed": 2026,
+   "cif": "experiments/dd_round10/cif/92200_s2026.cif",
+   "formula": "Li4GeS4",
+   "n_atoms": 144,
+   "n_Li": 64
+  },
+  {
+   "name": "Li4SnS4",
+   "seed": 2026,
+   "cif": "experiments/dd_round10/cif/Li4SnS4_s2026.cif",
+   "formula": "Li4SnS4",
+   "n_atoms": 144,
+   "n_Li": 64
+  },
+  {
+   "name": "Li2HfCl6_Ideal Layered Structure_SSW-NN",
+   "seed": 2026,
+   "cif": "experiments/dd_round10/cif/Li2HfCl6_Ideal Layered Structure_SSW-NN_s2026.cif",
+   "formula": "Li2HfCl6",
+   "n_atoms": 144,
+   "n_Li": 32
+  },
+  {
+   "name": "290832",
+   "seed": 2026,
+   "cif": "experiments/dd_round10/cif/290832_s2026.cif",
+   "formula": "Li4SnS4",
+   "n_atoms": 144,
+   "n_Li": 64
+  },
+  {
+   "name": "Li4Ge0.25Sn0.75S4",
+   "seed": 2026,
+   "cif": "experiments/dd_round10/cif/Li4Ge0.25Sn0.75S4_s2026.cif",
+   "formula": "Li16Sn3GeS16",
+   "n_atoms": 144,
+   "n_Li": 64
+  },
+  {
+   "name": "156894",
+   "seed": 2026,
+   "cif": "experiments/dd_round10/cif/156894_s2026.cif",
+   "formula": "Li3N",
+   "n_atoms": 144,
+   "n_Li": 108
+  },
+  {
+   "name": "1125",
+   "seed": 2026,
+   "cif": "experiments/dd_round10/cif/1125_s2026.cif",
+   "formula": "Li4B7ClO12",
+   "n_atoms": 144,
+   "n_Li": 24
+  },
+  {
+   "name": "391258",
+   "seed": 2026,
+   "cif": "experiments/dd_round10/cif/391258_s2026.cif",
+   "formula": "Na5Li3(TiS4)2",
+   "n_atoms": 144,
+   "n_Li": 24
+  },
+  {
+   "name": "193768",
+   "seed": 2026,
+   "cif": "experiments/dd_round10/cif/193768_s2026.cif",
+   "formula": "Li4SnSe4",
+   "n_atoms": 144,
+   "n_Li": 64
+  },
+  {
+   "name": "Li4Ge0.50Sn0.50S4",
+   "seed": 2026,
+   "cif": "experiments/dd_round10/cif/Li4Ge0.50Sn0.50S4_s2026.cif",
+   "formula": "Li8SnGeS8",
+   "n_atoms": 144,
+   "n_Li": 64
+  },
+  {
+   "name": "83832",
+   "seed": 2026,
+   "cif": "experiments/dd_round10/cif/83832_s2026.cif",
+   "formula": "LiSn2(PO4)3",
+   "n_atoms": 144,
+   "n_Li": 8
+  },
+  {
+   "name": "263767",
+   "seed": 2026,
+   "cif": "experiments/dd_round10/cif/263767_s2026.cif",
+   "formula": "LiGe2(PO4)3",
+   "n_atoms": 144,
+   "n_Li": 8
+  },
+  {
+   "name": "642223",
+   "seed": 2026,
+   "cif": "experiments/dd_round10/cif/642223_s2026.cif",
+   "formula": "Li3P",
+   "n_atoms": 144,
+   "n_Li": 108
+  },
+  {
+   "name": "84765",
+   "seed": 2026,
+   "cif": "experiments/dd_round10/cif/84765_s2026.cif",
+   "formula": "Li5NCl2",
+   "n_atoms": 144,
+   "n_Li": 90
+  },
+  {
+   "name": "Li4Ge0.75Sn0.25S4",
+   "seed": 2026,
+   "cif": "experiments/dd_round10/cif/Li4Ge0.75Sn0.25S4_s2026.cif",
+   "formula": "Li16SnGe3S16",
+   "n_atoms": 144,
+   "n_Li": 64
+  },
+  {
+   "name": "84763",
+   "seed": 2026,
+   "cif": "experiments/dd_round10/cif/84763_s2026.cif",
+   "formula": "Li5NCl2",
+   "n_atoms": 144,
+   "n_Li": 90
+  },
+  {
+   "name": "Li2ZrCl6_c2m",
+   "seed": 2026,
+   "cif": "experiments/dd_round10/cif/Li2ZrCl6_c2m_s2026.cif",
+   "formula": "Li2ZrCl6",
+   "n_atoms": 144,
+   "n_Li": 32
+  },
+  {
+   "name": "255749",
+   "seed": 2026,
+   "cif": "experiments/dd_round10/cif/255749_s2026.cif",
+   "formula": "Li10Ge(PS6)2",
+   "n_atoms": 150,
+   "n_Li": 60
+  },
+  {
+   "name": "193755",
+   "seed": 2026,
+   "cif": "experiments/dd_round10/cif/193755_s2026.cif",
+   "formula": "Li10Sn(PS6)2",
+   "n_atoms": 150,
+   "n_Li": 60
+  },
+  {
+   "name": "34302",
+   "seed": 2026,
+   "cif": "experiments/dd_round10/cif/34302_s2026.cif",
+   "formula": "Li5ErZrCl12",
+   "n_atoms": 152,
+   "n_Li": 40
+  },
+  {
+   "name": "Li5.75PS4.75Cl1.25",
+   "seed": 2026,
+   "cif": "experiments/dd_round10/cif/Li5.75PS4.75Cl1.25_s2026.cif",
+   "formula": "Li23P4S19Cl5",
+   "n_atoms": 153,
+   "n_Li": 69
+  },
+  {
+   "name": "234586",
+   "seed": 2026,
+   "cif": "experiments/dd_round10/cif/234586_s2026.cif",
+   "formula": "Li6PS5Br",
+   "n_atoms": 156,
+   "n_Li": 72
+  },
+  {
+   "name": "234585",
+   "seed": 2026,
+   "cif": "experiments/dd_round10/cif/234585_s2026.cif",
+   "formula": "Li6PS5Br",
+   "n_atoms": 156,
+   "n_Li": 72
+  },
+  {
+   "name": "mp-1198930",
+   "seed": 2026,
+   "cif": "experiments/dd_round10/cif/mp-1198930_s2026.cif",
+   "formula": "LiGa(SeO3)2",
+   "n_atoms": 160,
+   "n_Li": 16
+  },
+  {
+   "name": "83380",
+   "seed": 2026,
+   "cif": "experiments/dd_round10/cif/83380_s2026.cif",
+   "formula": "Li6I3N",
+   "n_atoms": 160,
+   "n_Li": 96
+  },
+  {
+   "name": "18229",
+   "seed": 2026,
+   "cif": "experiments/dd_round10/cif/18229_s2026.cif",
+   "formula": "Li3ScCl6",
+   "n_atoms": 160,
+   "n_Li": 48
+  },
+  {
+   "name": "50152",
+   "seed": 2026,
+   "cif": "experiments/dd_round10/cif/50152_s2026.cif",
+   "formula": "Li3YbCl6",
+   "n_atoms": 160,
+   "n_Li": 48
+  },
+  {
+   "name": "420126",
+   "seed": 2026,
+   "cif": "experiments/dd_round10/cif/420126_s2026.cif",
+   "formula": "Li2SiN2",
+   "n_atoms": 160,
+   "n_Li": 64
+  },
+  {
+   "name": "Li2P2S6",
+   "seed": 2026,
+   "cif": "experiments/dd_round10/cif/Li2P2S6_s2026.cif",
+   "formula": "LiPS3",
+   "n_atoms": 160,
+   "n_Li": 32
+  },
+  {
+   "name": "Li3YBr6_mechanochemical",
+   "seed": 2026,
+   "cif": "experiments/dd_round10/cif/Li3YBr6_mechanochemical_s2026.cif",
+   "formula": "Li3YBr6",
+   "n_atoms": 160,
+   "n_Li": 48
+  },
+  {
+   "name": "35473",
+   "seed": 2026,
+   "cif": "experiments/dd_round10/cif/35473_s2026.cif",
+   "formula": "LiIO3",
+   "n_atoms": 160,
+   "n_Li": 32
+  },
+  {
+   "name": "89617",
+   "seed": 2026,
+   "cif": "experiments/dd_round10/cif/89617_s2026.cif",
+   "formula": "Li3InCl6",
+   "n_atoms": 160,
+   "n_Li": 48
+  },
+  {
+   "name": "432169",
+   "seed": 2026,
+   "cif": "experiments/dd_round10/cif/432169_s2026.cif",
+   "formula": "Li4PS4I",
+   "n_atoms": 160,
+   "n_Li": 64
+  },
+  {
+   "name": "69678",
+   "seed": 2026,
+   "cif": "experiments/dd_round10/cif/69678_s2026.cif",
+   "formula": "Li2MnCl4",
+   "n_atoms": 168,
+   "n_Li": 48
+  },
+  {
+   "name": "238683",
+   "seed": 2026,
+   "cif": "experiments/dd_round10/cif/238683_s2026.cif",
+   "formula": "LiH7C3NClO",
+   "n_atoms": 168,
+   "n_Li": 12
+  },
+  {
+   "name": "157654",
+   "seed": 2026,
+   "cif": "experiments/dd_round10/cif/157654_s2026.cif",
+   "formula": "Li7P3S11",
+   "n_atoms": 168,
+   "n_Li": 56
+  },
+  {
+   "name": "73276",
+   "seed": 2026,
+   "cif": "experiments/dd_round10/cif/73276_s2026.cif",
+   "formula": "Li2MgBr4",
+   "n_atoms": 168,
+   "n_Li": 48
+  },
+  {
+   "name": "95785",
+   "seed": 2026,
+   "cif": "experiments/dd_round10/cif/95785_s2026.cif",
+   "formula": "LiZnPS4",
+   "n_atoms": 168,
+   "n_Li": 24
+  },
+  {
+   "name": "49646",
+   "seed": 2026,
+   "cif": "experiments/dd_round10/cif/49646_s2026.cif",
+   "formula": "Li9N2Cl3",
+   "n_atoms": 168,
+   "n_Li": 108
+  },
+  {
+   "name": "424834",
+   "seed": 2026,
+   "cif": "experiments/dd_round10/cif/424834_s2026.cif",
+   "formula": "Li3SbS3",
+   "n_atoms": 168,
+   "n_Li": 72
+  },
+  {
+   "name": "264463A",
+   "seed": 2026,
+   "cif": "experiments/dd_round10/cif/264463A_s2026.cif",
+   "formula": "Li6Zn3(PS4)4",
+   "n_atoms": 174,
+   "n_Li": 36
+  },
+  {
+   "name": "429902",
+   "seed": 2026,
+   "cif": "experiments/dd_round10/cif/429902_s2026.cif",
+   "formula": "Li17Sb13S28",
+   "n_atoms": 174,
+   "n_Li": 51
+  },
+  {
+   "name": "154400",
+   "seed": 2026,
+   "cif": "experiments/dd_round10/cif/154400_s2026.cif",
+   "formula": "Li5La3Ta2O12",
+   "n_atoms": 176,
+   "n_Li": 40
+  },
+  {
+   "name": "159426",
+   "seed": 2026,
+   "cif": "experiments/dd_round10/cif/159426_s2026.cif",
+   "formula": "Li5Nd3(SbO6)2",
+   "n_atoms": 176,
+   "n_Li": 40
+  },
+  {
+   "name": "239762",
+   "seed": 2026,
+   "cif": "experiments/dd_round10/cif/239762_s2026.cif",
+   "formula": "LiY(BH4)4",
+   "n_atoms": 176,
+   "n_Li": 8
+  },
+  {
+   "name": "171171",
+   "seed": 2026,
+   "cif": "experiments/dd_round10/cif/171171_s2026.cif",
+   "formula": "Li5La3Nb2O12",
+   "n_atoms": 176,
+   "n_Li": 40
+  },
+  {
+   "name": "015Sb_final",
+   "seed": 2026,
+   "cif": "experiments/dd_round10/cif/015Sb_final_s2026.cif",
+   "formula": "Li77Ge17Sb3S80",
+   "n_atoms": 177,
+   "n_Li": 77
+  },
+  {
+   "name": "180631",
+   "seed": 2026,
+   "cif": "experiments/dd_round10/cif/180631_s2026.cif",
+   "formula": "Na3Li2La5Nb20O60",
+   "n_atoms": 180,
+   "n_Li": 4
+  },
+  {
+   "name": "237145",
+   "seed": 2026,
+   "cif": "experiments/dd_round10/cif/237145_s2026.cif",
+   "formula": "Li22La12YNb7O48",
+   "n_atoms": 180,
+   "n_Li": 44
+  },
+  {
+   "name": "259166",
+   "seed": 2026,
+   "cif": "experiments/dd_round10/cif/259166_s2026.cif",
+   "formula": "Li22La12SmTa7O48",
+   "n_atoms": 180,
+   "n_Li": 44
+  },
+  {
+   "name": "50151",
+   "seed": 2026,
+   "cif": "experiments/dd_round10/cif/50151_s2026.cif",
+   "formula": "Li3ErCl6",
+   "n_atoms": 180,
+   "n_Li": 54
+  },
+  {
+   "name": "Li3ErCl6_BM_1min",
+   "seed": 2026,
+   "cif": "experiments/dd_round10/cif/Li3ErCl6_BM_1min_s2026.cif",
+   "formula": "Li3ErCl6",
+   "n_atoms": 180,
+   "n_Li": 54
+  },
+  {
+   "name": "180632",
+   "seed": 2026,
+   "cif": "experiments/dd_round10/cif/180632_s2026.cif",
+   "formula": "Na4LiLa5Nb20O60",
+   "n_atoms": 180,
+   "n_Li": 2
+  },
+  {
+   "name": "183677",
+   "seed": 2026,
+   "cif": "experiments/dd_round10/cif/183677_s2026.cif",
+   "formula": "Li5Ti2Sn8(PO4)15",
+   "n_atoms": 180,
+   "n_Li": 10
+  },
+  {
+   "name": "180630",
+   "seed": 2026,
+   "cif": "experiments/dd_round10/cif/180630_s2026.cif",
+   "formula": "Na2Li3La5Nb20O60",
+   "n_atoms": 180,
+   "n_Li": 6
+  },
+  {
+   "name": "67265",
+   "seed": 2026,
+   "cif": "experiments/dd_round10/cif/67265_s2026.cif",
+   "formula": "Li3BrO",
+   "n_atoms": 180,
+   "n_Li": 108
+  },
+  {
+   "name": "180629",
+   "seed": 2026,
+   "cif": "experiments/dd_round10/cif/180629_s2026.cif",
+   "formula": "NaLi4La5Nb20O60",
+   "n_atoms": 180,
+   "n_Li": 8
+  },
+  {
+   "name": "183672",
+   "seed": 2026,
+   "cif": "experiments/dd_round10/cif/183672_s2026.cif",
+   "formula": "Li5Ti7Sn3(PO4)15",
+   "n_atoms": 180,
+   "n_Li": 10
+  },
+  {
+   "name": "264462",
+   "seed": 2026,
+   "cif": "experiments/dd_round10/cif/264462_s2026.cif",
+   "formula": "Li4Zn(PS4)2",
+   "n_atoms": 180,
+   "n_Li": 48
+  },
+  {
+   "name": "183676",
+   "seed": 2026,
+   "cif": "experiments/dd_round10/cif/183676_s2026.cif",
+   "formula": "Li5Ti3Sn7(PO4)15",
+   "n_atoms": 180,
+   "n_Li": 10
+  },
+  {
+   "name": "239663",
+   "seed": 2026,
+   "cif": "experiments/dd_round10/cif/239663_s2026.cif",
+   "formula": "Li23La12Zr6Ta2O48",
+   "n_atoms": 182,
+   "n_Li": 46
+  },
+  {
+   "name": "257190",
+   "seed": 2026,
+   "cif": "experiments/dd_round10/cif/257190_s2026.cif",
+   "formula": "Li13Ti17Al3(PO4)30",
+   "n_atoms": 183,
+   "n_Li": 13
+  },
+  {
+   "name": "253240",
+   "seed": 2026,
+   "cif": "experiments/dd_round10/cif/253240_s2026.cif",
+   "formula": "Li13Ti17Al3(PO4)30",
+   "n_atoms": 183,
+   "n_Li": 13
+  },
+  {
+   "name": "189530",
+   "seed": 2026,
+   "cif": "experiments/dd_round10/cif/189530_s2026.cif",
+   "formula": "Li11Nd6Zr4AlO24",
+   "n_atoms": 184,
+   "n_Li": 44
+  },
+  {
+   "name": "237200",
+   "seed": 2026,
+   "cif": "experiments/dd_round10/cif/237200_s2026.cif",
+   "formula": "SrLi6La2Ta2O12",
+   "n_atoms": 184,
+   "n_Li": 48
+  },
+  {
+   "name": "237199",
+   "seed": 2026,
+   "cif": "experiments/dd_round10/cif/237199_s2026.cif",
+   "formula": "BaSrLi12La4Ta4O24",
+   "n_atoms": 184,
+   "n_Li": 48
+  },
+  {
+   "name": "237141",
+   "seed": 2026,
+   "cif": "experiments/dd_round10/cif/237141_s2026.cif",
+   "formula": "Li12La6YNb3O24",
+   "n_atoms": 184,
+   "n_Li": 48
+  },
+  {
+   "name": "258187",
+   "seed": 2026,
+   "cif": "experiments/dd_round10/cif/258187_s2026.cif",
+   "formula": "Li7Ge3PS12",
+   "n_atoms": 184,
+   "n_Li": 56
+  },
+  {
+   "name": "263762",
+   "seed": 2026,
+   "cif": "experiments/dd_round10/cif/263762_s2026.cif",
+   "formula": "Li7Al2Ge8(PO4)15",
+   "n_atoms": 184,
+   "n_Li": 14
+  },
+  {
+   "name": "157628",
+   "seed": 2026,
+   "cif": "experiments/dd_round10/cif/157628_s2026.cif",
+   "formula": "SrLi6La2Nb2O12",
+   "n_atoms": 184,
+   "n_Li": 48
+  },
+  {
+   "name": "237201",
+   "seed": 2026,
+   "cif": "experiments/dd_round10/cif/237201_s2026.cif",
+   "formula": "BaLi6La2Ta2O12",
+   "n_atoms": 184,
+   "n_Li": 48
+  },
+  {
+   "name": "263765",
+   "seed": 2026,
+   "cif": "experiments/dd_round10/cif/263765_s2026.cif",
+   "formula": "Li17Al7Ge13(PO4)30",
+   "n_atoms": 187,
+   "n_Li": 17
+  },
+  {
+   "name": "195182",
+   "seed": 2026,
+   "cif": "experiments/dd_round10/cif/195182_s2026.cif",
+   "formula": "Li25La12Zr8AlO48",
+   "n_atoms": 188,
+   "n_Li": 50
+  },
+  {
+   "name": "258922",
+   "seed": 2026,
+   "cif": "experiments/dd_round10/cif/258922_s2026.cif",
+   "formula": "Li13La6Ta(SnO8)3",
+   "n_atoms": 188,
+   "n_Li": 52
+  },
+  {
+   "name": "151900",
+   "seed": 2026,
+   "cif": "experiments/dd_round10/cif/151900_s2026.cif",
+   "formula": "LiLa13Mg10(WO6)10",
+   "n_atoms": 188,
+   "n_Li": 2
+  },
+  {
+   "name": "263766",
+   "seed": 2026,
+   "cif": "experiments/dd_round10/cif/263766_s2026.cif",
+   "formula": "Li9Al4Ge6(PO4)15",
+   "n_atoms": 188,
+   "n_Li": 18
+  },
+  {
+   "name": "237146",
+   "seed": 2026,
+   "cif": "experiments/dd_round10/cif/237146_s2026.cif",
+   "formula": "Li26La12Y3Nb5O48",
+   "n_atoms": 188,
+   "n_Li": 52
+  },
+  {
+   "name": "183873",
+   "seed": 2026,
+   "cif": "experiments/dd_round10/cif/183873_s2026.cif",
+   "formula": "Li27La12Zr7TaO48",
+   "n_atoms": 190,
+   "n_Li": 54
+  },
+  {
+   "name": "183876",
+   "seed": 2026,
+   "cif": "experiments/dd_round10/cif/183876_s2026.cif",
+   "formula": "LiVPO4F",
+   "n_atoms": 192,
+   "n_Li": 24
+  },
+  {
+   "name": "422259",
+   "seed": 2026,
+   "cif": "experiments/dd_round10/cif/422259_s2026.cif",
+   "formula": "Li7La3Zr2O12",
+   "n_atoms": 192,
+   "n_Li": 56
+  },
+  {
+   "name": "261343",
+   "seed": 2026,
+   "cif": "experiments/dd_round10/cif/261343_s2026.cif",
+   "formula": "LiZnSO4F",
+   "n_atoms": 192,
+   "n_Li": 24
+  },
+  {
+   "name": "186450",
+   "seed": 2026,
+   "cif": "experiments/dd_round10/cif/186450_s2026.cif",
+   "formula": "LiCe(MoO4)2",
+   "n_atoms": 192,
+   "n_Li": 16
+  },
+  {
+   "name": "46852",
+   "seed": 2026,
+   "cif": "experiments/dd_round10/cif/46852_s2026.cif",
+   "formula": "Li4Al3B4BrO12",
+   "n_atoms": 192,
+   "n_Li": 32
+  },
+  {
+   "name": "46022",
+   "seed": 2026,
+   "cif": "experiments/dd_round10/cif/46022_s2026.cif",
+   "formula": "LiBiO2",
+   "n_atoms": 192,
+   "n_Li": 48
+  },
+  {
+   "name": "110781",
+   "seed": 2026,
+   "cif": "experiments/dd_round10/cif/110781_s2026.cif",
+   "formula": "LiTa2PO8",
+   "n_atoms": 192,
+   "n_Li": 16
+  },
+  {
+   "name": "257464",
+   "seed": 2026,
+   "cif": "experiments/dd_round10/cif/257464_s2026.cif",
+   "formula": "Li3AlN2",
+   "n_atoms": 192,
+   "n_Li": 96
+  },
+  {
+   "name": "040Zr",
+   "seed": 2026,
+   "cif": "experiments/dd_round10/cif/040Zr_s2026.cif",
+   "formula": "Li13Zr2(InCl10)3",
+   "n_atoms": 192,
+   "n_Li": 52
+  },
+  {
+   "name": "61337",
+   "seed": 2026,
+   "cif": "experiments/dd_round10/cif/61337_s2026.cif",
+   "formula": "LiGaBr4",
+   "n_atoms": 192,
+   "n_Li": 32
+  },
+  {
+   "name": "16800",
+   "seed": 2026,
+   "cif": "experiments/dd_round10/cif/16800_s2026.cif",
+   "formula": "Li5I2N",
+   "n_atoms": 192,
+   "n_Li": 120
+  },
+  {
+   "name": "267438",
+   "seed": 2026,
+   "cif": "experiments/dd_round10/cif/267438_s2026.cif",
+   "formula": "LiTa2PO8",
+   "n_atoms": 192,
+   "n_Li": 16
+  },
+  {
+   "name": "8407",
+   "seed": 2026,
+   "cif": "experiments/dd_round10/cif/8407_s2026.cif",
+   "formula": "Li3SbS4",
+   "n_atoms": 192,
+   "n_Li": 72
+  },
+  {
+   "name": "251656",
+   "seed": 2026,
+   "cif": "experiments/dd_round10/cif/251656_s2026.cif",
+   "formula": "Li2SnS3",
+   "n_atoms": 192,
+   "n_Li": 64
+  },
+  {
+   "name": "281119",
+   "seed": 2026,
+   "cif": "experiments/dd_round10/cif/281119_s2026.cif",
+   "formula": "LiMgSO4F",
+   "n_atoms": 192,
+   "n_Li": 24
+  },
+  {
+   "name": "46849",
+   "seed": 2026,
+   "cif": "experiments/dd_round10/cif/46849_s2026.cif",
+   "formula": "Li4B7ClO12",
+   "n_atoms": 192,
+   "n_Li": 32
+  },
+  {
+   "name": "180318",
+   "seed": 2026,
+   "cif": "experiments/dd_round10/cif/180318_s2026.cif",
+   "formula": "Li3PS4",
+   "n_atoms": 192,
+   "n_Li": 72
+  },
+  {
+   "name": "35275",
+   "seed": 2026,
+   "cif": "experiments/dd_round10/cif/35275_s2026.cif",
+   "formula": "LiAlCl4",
+   "n_atoms": 192,
+   "n_Li": 32
+  },
+  {
+   "name": "030Zr",
+   "seed": 2026,
+   "cif": "experiments/dd_round10/cif/030Zr_s2026.cif",
+   "formula": "Li27Zr3In7Cl60",
+   "n_atoms": 194,
+   "n_Li": 54
+  },
+  {
+   "name": "020Zr",
+   "seed": 2026,
+   "cif": "experiments/dd_round10/cif/020Zr_s2026.cif",
+   "formula": "Li14Zr(In2Cl15)2",
+   "n_atoms": 196,
+   "n_Li": 56
+  },
+  {
+   "name": "234592",
+   "seed": 2026,
+   "cif": "experiments/dd_round10/cif/234592_s2026.cif",
+   "formula": "Li31SiP4(S5Br)5",
+   "n_atoms": 198,
+   "n_Li": 93
+  },
+  {
+   "name": "010Zr",
+   "seed": 2026,
+   "cif": "experiments/dd_round10/cif/010Zr_s2026.cif",
+   "formula": "Li29Zr(In3Cl20)3",
+   "n_atoms": 198,
+   "n_Li": 58
+  },
+  {
+   "name": "LGPS_025Sb_300K",
+   "seed": 2026,
+   "cif": "experiments/dd_round10/cif/LGPS_025Sb_300K_s2026.cif",
+   "formula": "Li40Ge4SbP7S48",
+   "n_atoms": 200,
+   "n_Li": 80
+  }
+ ],
+ "note": "same jobs as jobs.json, ordered seed 17 first (all records), then 42, then 2026; smallest cells first"
+}

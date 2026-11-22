@@ -1,0 +1,44 @@
+                  variable  expected_sign  papers  records  mean_rho   lo95  hi95  lo_bonf  hi_bonf supported  weighted_mean_rho  frac_positive  fixed_effect_spearman  cross_paper_spearman_all_units
+            H1_Li_fraction            0.0      71      481     0.218  0.059 0.374    0.008    0.415      True              0.258          0.648                  0.215                           0.208
+        H2a_cation_entropy            1.0      78      521    -0.009 -0.146 0.129   -0.191    0.176     False              0.066          0.487                  0.142                          -0.030
+         H2b_anion_entropy            1.0      11       96    -0.134 -0.455 0.207   -0.548    0.322     False             -0.144          0.364                 -0.016                           0.272
+   H3_cation_size_mismatch            1.0      89      562    -0.117 -0.260 0.022   -0.307    0.070     False             -0.055          0.438                 -0.061                          -0.061
+H4_volume_per_formula_unit            1.0      39      261     0.052 -0.173 0.279   -0.262    0.348     False              0.078          0.564                  0.040                           0.267
+H5_anion_electronegativity           -1.0      12       99    -0.151 -0.471 0.200   -0.584    0.342     False             -0.135          0.250                  0.000                          -0.285
+          NEG_random_noise            NaN     101      617    -0.039 -0.137 0.057   -0.169    0.097       NaN              0.005          0.436                  0.007                          -0.017
+  POS_label_plus_noise_sd1            NaN     101      617     0.445  0.346 0.540    0.311    0.571       NaN              0.451          0.822                  0.640                           0.843
+  POS_label_plus_noise_sd2            NaN     101      617     0.258  0.152 0.359    0.113    0.388       NaN              0.283          0.693                  0.384                           0.644
+                  variable  oxide_papers  oxide_mean_rho  oxide_lo95  oxide_hi95  sulfide_papers  sulfide_mean_rho  sulfide_lo95  sulfide_hi95
+            H1_Li_fraction          49.0           0.259       0.080       0.431              20             0.189        -0.136         0.497
+        H2a_cation_entropy          57.0          -0.089      -0.256       0.078              20             0.181        -0.060         0.417
+         H2b_anion_entropy           NaN             NaN         NaN         NaN               9            -0.129        -0.469         0.253
+   H3_cation_size_mismatch          67.0          -0.176      -0.342      -0.013              21             0.029        -0.221         0.272
+H4_volume_per_formula_unit          26.0           0.073      -0.196       0.340              13             0.010        -0.397         0.402
+H5_anion_electronegativity           NaN             NaN         NaN         NaN              10            -0.130        -0.488         0.281
+          NEG_random_noise          70.0          -0.044      -0.166       0.078              27            -0.039        -0.204         0.138
+  POS_label_plus_noise_sd1          70.0           0.423       0.294       0.545              27             0.468         0.321         0.605
+  POS_label_plus_noise_sd2          70.0           0.189       0.054       0.315              27             0.374         0.196         0.540
+{
+ "units_all": 997,
+ "papers_ge3": 103,
+ "papers_excluded_mixed_class": 2,
+ "H4_papers_dropped_mixed_spacegroup": 9,
+ "H1_quadratic": {
+  "linear_coef": 3.8787485874491168,
+  "quadratic_coef": -67.3690086508981,
+  "quad_lo95": -264.2970991675153,
+  "quad_hi95": 2.1027764695299656,
+  "note": "Li fraction and log sigma demeaned within paper; quadratic < 0 means an interior optimum"
+ },
+ "series_units": 617,
+ "series_papers": 101,
+ "class_papers": {
+  "oxide / oxyanion": 70,
+  "sulfide / thioanion": 27,
+  "halide (no O/S)": 3,
+  "mixed O/S": 1
+ },
+ "supported": [
+  "H1_Li_fraction"
+ ]
+}

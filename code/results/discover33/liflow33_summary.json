@@ -1,0 +1,1528 @@
+{
+ "primary (29, defect-flagged excluded)": {
+  "n": 29,
+  "n_fast": 10,
+  "rho LiFlow": 0.541243894122658,
+  "rho LiFlow 95%": [
+   0.2545060599857276,
+   0.7470140524093188
+  ],
+  "rho -BVSE": 0.3331690892566789,
+  "LiFlow - BVSE": 0.20807480486597918,
+  "LiFlow - BVSE 95%": [
+   -0.17839686580611427,
+   0.5959344337674201
+  ],
+  "P@10 LiFlow": 6,
+  "P@10 BVSE": 4,
+  "rho(LiFlow, CHGNet MD score)": 0.46055736178862544,
+  "n with CHGNet": 29,
+  "passed (lo > 0)": true
+ },
+ "soft-anion subset": {
+  "n": 17,
+  "n_fast": 8,
+  "rho LiFlow": 0.3519943751961344,
+  "rho LiFlow 95%": [
+   -0.11675619566532512,
+   0.7352358989841199
+  ],
+  "rho -BVSE": 0.04910996664395722,
+  "LiFlow - BVSE": 0.3028844085521772,
+  "LiFlow - BVSE 95%": [
+   -0.13935269554054153,
+   0.7524773282866426
+  ],
+  "P@8 LiFlow": 5,
+  "P@8 BVSE": 3,
+  "rho(LiFlow, CHGNet MD score)": 0.1853920552634445,
+  "n with CHGNet": 17
+ },
+ "all 31": {
+  "n": 31,
+  "n_fast": 12,
+  "rho LiFlow": 0.4830514646098295,
+  "rho LiFlow 95%": [
+   0.18292214660969378,
+   0.7191692151533842
+  ],
+  "rho -BVSE": 0.23255346789217218,
+  "LiFlow - BVSE": 0.2504979967176573,
+  "LiFlow - BVSE 95%": [
+   -0.13609825956063584,
+   0.6186172597266127
+  ],
+  "P@12 LiFlow": 7,
+  "P@12 BVSE": 4,
+  "rho(LiFlow, CHGNet MD score)": 0.3779399163075797,
+  "n with CHGNet": 31
+ },
+ "mean seconds per (structure, T)": 199.59921839804878,
+ "compounds": [
+  {
+   "mid": "mp-985592",
+   "name": "Li6PS5Cl",
+   "set": "val1",
+   "logsig": -2.886056647693163,
+   "fast": true,
+   "chem": "sulfide",
+   "BVSE_E3D": 0.293,
+   "ESB_3D": 0.010202315985510357,
+   "defect_flag": false,
+   "per_T": {
+    "600": {
+     "D": 6.872703552246095e-06,
+     "msd_Li": 10.30905532836914,
+     "prior": 1,
+     "melted": false,
+     "valid": true,
+     "seconds": 66.78583884239197
+    },
+    "800": {
+     "D": 1.4362034691704642e-05,
+     "msd_Li": 21.543052037556965,
+     "prior": 1,
+     "melted": false,
+     "valid": true,
+     "seconds": 66.56175208091736
+    },
+    "1000": {
+     "D": 1.90723999871148e-05,
+     "msd_Li": 28.6085999806722,
+     "prior": 1,
+     "melted": false,
+     "valid": true,
+     "seconds": 77.40601396560669
+    }
+   },
+   "n_valid": 3,
+   "fitted": true,
+   "Ea_eV": 0.13402513166860786,
+   "log_sigma_RT": -1.1414927264323282,
+   "score": -1.1414927264323282,
+   "chgnet_score": -0.2836821979277783
+  },
+  {
+   "mid": "mp-1211324",
+   "name": "Li7PS6",
+   "set": "val1",
+   "logsig": -4.875890719404962,
+   "fast": false,
+   "chem": "sulfide",
+   "BVSE_E3D": 0.3027,
+   "ESB_3D": -0.029387316989806428,
+   "defect_flag": false,
+   "per_T": {
+    "600": {
+     "D": 7.15563866827223e-07,
+     "msd_Li": 1.0733458002408345,
+     "prior": 0,
+     "melted": false,
+     "valid": true,
+     "seconds": 105.15456795692444
+    },
+    "800": {
+     "D": 1.1075687143537733e-06,
+     "msd_Li": 1.66135307153066,
+     "prior": 0,
+     "melted": false,
+     "valid": true,
+     "seconds": 136.85965991020203
+    },
+    "1000": {
+     "D": 1.222091950310601e-05,
+     "msd_Li": 18.331379254659016,
+     "prior": 1,
+     "melted": false,
+     "valid": true,
+     "seconds": 334.3317611217499
+    }
+   },
+   "n_valid": 3,
+   "fitted": true,
+   "Ea_eV": 0.338607089560947,
+   "log_sigma_RT": -3.8929172281584625,
+   "score": -3.8929172281584625,
+   "chgnet_score": -0.3535988660985156
+  },
+  {
+   "mid": "mp-7535",
+   "name": "Li5AlO4",
+   "set": "val1",
+   "logsig": -9.301029995663981,
+   "fast": false,
+   "chem": "oxide",
+   "BVSE_E3D": 0.49315,
+   "ESB_3D": -0.023734128611882427,
+   "defect_flag": false,
+   "per_T": {
+    "600": {
+     "D": 2.8723514742321438e-08,
+     "msd_Li": 0.043085272113482155,
+     "prior": 0,
+     "melted": false,
+     "valid": false,
+     "seconds": 286.9326467514038
+    },
+    "800": {
+     "D": 5.704814195632935e-08,
+     "msd_Li": 0.08557221293449402,
+     "prior": 0,
+     "melted": false,
+     "valid": false,
+     "seconds": 296.8648569583893
+    },
+    "1000": {
+     "D": 1.1307052771250408e-07,
+     "msd_Li": 0.1696057915687561,
+     "prior": 0,
+     "melted": false,
+     "valid": false,
+     "seconds": 288.92801570892334
+    }
+   },
+   "n_valid": 0,
+   "fitted": false,
+   "score": -150,
+   "chgnet_score": -94.83699684777069
+  },
+  {
+   "mid": "mp-4556",
+   "name": "Li2SO4",
+   "set": "val1",
+   "logsig": -13.853871964321762,
+   "fast": false,
+   "chem": "mixed",
+   "BVSE_E3D": 0.4004,
+   "ESB_3D": 0.00979554798171503,
+   "defect_flag": false,
+   "per_T": {
+    "600": {
+     "D": 9.133927358521356e-08,
+     "msd_Li": 0.13700891037782034,
+     "prior": 0,
+     "melted": false,
+     "valid": false,
+     "seconds": 222.39183902740479
+    },
+    "800": {
+     "D": 1.8867389029926726e-07,
+     "msd_Li": 0.2830108354489009,
+     "prior": 0,
+     "melted": false,
+     "valid": false,
+     "seconds": 223.91374111175537
+    },
+    "1000": {
+     "D": 3.161169290542603e-07,
+     "msd_Li": 0.4741753935813904,
+     "prior": 0,
+     "melted": false,
+     "valid": false,
+     "seconds": 216.7799949645996
+    }
+   },
+   "n_valid": 0,
+   "fitted": false,
+   "score": -150,
+   "chgnet_score": -94.9039716134581
+  },
+  {
+   "mid": "mp-985585",
+   "name": "Li3OCl",
+   "set": "val1",
+   "logsig": -2.336320532806835,
+   "fast": true,
+   "chem": "oxide",
+   "BVSE_E3D": 0.498,
+   "ESB_3D": 0.009290458577015187,
+   "defect_flag": true,
+   "per_T": {
+    "600": {
+     "D": 4.140376134051217e-08,
+     "msd_Li": 0.06210564201076826,
+     "prior": 0,
+     "melted": false,
+     "valid": false,
+     "seconds": 153.7324960231781
+    },
+    "800": {
+     "D": 6.15415076414744e-08,
+     "msd_Li": 0.09231226146221161,
+     "prior": 0,
+     "melted": false,
+     "valid": false,
+     "seconds": 144.5914478302002
+    },
+    "1000": {
+     "D": 7.56784760289722e-08,
+     "msd_Li": 0.1135177140434583,
+     "prior": 0,
+     "melted": false,
+     "valid": false,
+     "seconds": 143.2569601535797
+    }
+   },
+   "n_valid": 0,
+   "fitted": false,
+   "score": -150,
+   "chgnet_score": -150
+  },
+  {
+   "mid": "mp-2251",
+   "name": "Li3N",
+   "set": "val1",
+   "logsig": -3.2403321553103694,
+   "fast": true,
+   "chem": "nitride",
+   "BVSE_E3D": 0.47850000000000004,
+   "ESB_3D": -0.022215548065738056,
+   "defect_flag": false,
+   "per_T": {
+    "600": {
+     "D": 5.3007354338963825e-08,
+     "msd_Li": 0.07951103150844574,
+     "prior": 0,
+     "melted": false,
+     "valid": false,
+     "seconds": 122.09317016601562
+    },
+    "800": {
+     "D": 1.6122332546446062e-07,
+     "msd_Li": 0.2418349881966909,
+     "prior": 0,
+     "melted": false,
+     "valid": false,
+     "seconds": 122.41009306907654
+    },
+    "1000": {
+     "D": 2.629380060566796e-07,
+     "msd_Li": 0.3944070090850194,
+     "prior": 0,
+     "melted": false,
+     "valid": false,
+     "seconds": 123.90158224105835
+    }
+   },
+   "n_valid": 0,
+   "fitted": false,
+   "score": -150,
+   "chgnet_score": 0.612907503897782
+  },
+  {
+   "mid": "mp-557964",
+   "name": "Li9S3N",
+   "set": "val1",
+   "logsig": -6.080921907623926,
+   "fast": false,
+   "chem": "sulfide",
+   "BVSE_E3D": 0.4199,
+   "ESB_3D": -0.05563449585550406,
+   "defect_flag": false,
+   "per_T": {
+    "600": {
+     "D": 7.22543994585673e-08,
+     "msd_Li": 0.10838159918785095,
+     "prior": 0,
+     "melted": false,
+     "valid": false,
+     "seconds": 111.9784722328186
+    },
+    "800": {
+     "D": 1.917324894004398e-07,
+     "msd_Li": 0.28759873410065967,
+     "prior": 0,
+     "melted": false,
+     "valid": false,
+     "seconds": 100.6147027015686
+    },
+    "1000": {
+     "D": 5.618085861206055e-07,
+     "msd_Li": 0.8427128791809082,
+     "prior": 0,
+     "melted": false,
+     "valid": false,
+     "seconds": 98.77656412124634
+    }
+   },
+   "n_valid": 0,
+   "fitted": false,
+   "score": -150,
+   "chgnet_score": -0.4030239399815003
+  },
+  {
+   "mid": "mp-570935",
+   "name": "LiI",
+   "set": "val1",
+   "logsig": -7.0,
+   "fast": false,
+   "chem": "halide",
+   "BVSE_E3D": 0.4004,
+   "ESB_3D": 0.0659143099460818,
+   "defect_flag": false,
+   "per_T": {
+    "600": {
+     "D": 1.2613889906141493e-06,
+     "msd_Li": 1.8920834859212239,
+     "prior": 0,
+     "melted": false,
+     "valid": true,
+     "seconds": 30.257261991500854
+    },
+    "800": {
+     "D": 2.3431140475802953e-05,
+     "msd_Li": 35.14671071370443,
+     "prior": 1,
+     "melted": false,
+     "valid": true,
+     "seconds": 58.77670407295227
+    },
+    "1000": {
+     "D": 2.894576432969835e-05,
+     "msd_Li": 43.418646494547524,
+     "prior": 1,
+     "melted": false,
+     "valid": true,
+     "seconds": 58.984675884246826
+    }
+   },
+   "n_valid": 3,
+   "fitted": true,
+   "Ea_eV": 0.42533417347804214,
+   "log_sigma_RT": -4.4036541406555605,
+   "score": -4.4036541406555605,
+   "chgnet_score": -3.5922082581532804
+  },
+  {
+   "mid": "mp-27453",
+   "name": "Li7SbO6",
+   "set": "val1",
+   "logsig": -7.173925197299173,
+   "fast": false,
+   "chem": "oxide",
+   "BVSE_E3D": 0.5713,
+   "ESB_3D": 0.021118993436907596,
+   "defect_flag": false,
+   "per_T": {
+    "600": {
+     "D": 1.3122331102689107e-07,
+     "msd_Li": 0.1968349665403366,
+     "prior": 0,
+     "melted": false,
+     "valid": false,
+     "seconds": 114.67465782165527
+    },
+    "800": {
+     "D": 2.443323797649808e-07,
+     "msd_Li": 0.36649856964747113,
+     "prior": 0,
+     "melted": false,
+     "valid": false,
+     "seconds": 103.76639008522034
+    },
+    "1000": {
+     "D": 3.3773079183366566e-07,
+     "msd_Li": 0.5065961877504984,
+     "prior": 0,
+     "melted": false,
+     "valid": false,
+     "seconds": 90.46575808525085
+    }
+   },
+   "n_valid": 0,
+   "fitted": false,
+   "score": -150,
+   "chgnet_score": -2.9188363152389414
+  },
+  {
+   "mid": "mp-14495",
+   "name": "Li6ZnO4",
+   "set": "val1",
+   "logsig": -9.117240228451024,
+   "fast": false,
+   "chem": "oxide",
+   "BVSE_E3D": 0.3516,
+   "ESB_3D": -0.055591322084335426,
+   "defect_flag": false,
+   "per_T": {
+    "600": {
+     "D": 2.380758606725269e-08,
+     "msd_Li": 0.035711379100879036,
+     "prior": 0,
+     "melted": false,
+     "valid": false,
+     "seconds": 220.52383184432983
+    },
+    "800": {
+     "D": 3.622967253128688e-08,
+     "msd_Li": 0.05434450879693031,
+     "prior": 0,
+     "melted": false,
+     "valid": false,
+     "seconds": 254.49502897262573
+    },
+    "1000": {
+     "D": 5.1424750023418005e-08,
+     "msd_Li": 0.077137125035127,
+     "prior": 0,
+     "melted": false,
+     "valid": false,
+     "seconds": 268.32940006256104
+    }
+   },
+   "n_valid": 0,
+   "fitted": false,
+   "score": -150,
+   "chgnet_score": -150
+  },
+  {
+   "mid": "mp-1198930",
+   "name": "LiGa(SeO3)2",
+   "set": "val1",
+   "logsig": -3.958607314841775,
+   "fast": true,
+   "chem": "mixed",
+   "BVSE_E3D": 0.3223,
+   "ESB_3D": 0.025169170687813127,
+   "defect_flag": false,
+   "per_T": {
+    "600": {
+     "D": 1.1856429047054716e-06,
+     "msd_Li": 1.7784643570582073,
+     "prior": 0,
+     "melted": false,
+     "valid": true,
+     "seconds": 204.99098110198975
+    },
+    "800": {
+     "D": 1.5962246788872613e-06,
+     "msd_Li": 2.394337018330892,
+     "prior": 0,
+     "melted": false,
+     "valid": true,
+     "seconds": 231.92419004440308
+    },
+    "1000": {
+     "D": 1.6423064867655435e-06,
+     "msd_Li": 2.4634597301483154,
+     "prior": 0,
+     "melted": false,
+     "valid": true,
+     "seconds": 234.2536518573761
+    }
+   },
+   "n_valid": 3,
+   "fitted": true,
+   "Ea_eV": 0.044092890296855876,
+   "log_sigma_RT": -1.6537650597913696,
+   "score": -1.6537650597913696,
+   "chgnet_score": -0.3853081758635251
+  },
+  {
+   "mid": "mp-720509",
+   "name": "Li10Si(PS6)2",
+   "set": "val2",
+   "logsig": -2.638272163982407,
+   "fast": true,
+   "chem": "sulfide",
+   "BVSE_E3D": 0.6543,
+   "ESB_3D": -0.00300520269310256,
+   "defect_flag": false,
+   "per_T": {
+    "600": {
+     "D": 1.1370108392503528e-06,
+     "msd_Li": 1.705516258875529,
+     "prior": 0,
+     "melted": false,
+     "valid": true,
+     "seconds": 126.72606301307678
+    },
+    "800": {
+     "D": 1.6280053986443416e-06,
+     "msd_Li": 2.442008097966512,
+     "prior": 0,
+     "melted": false,
+     "valid": true,
+     "seconds": 124.54204893112183
+    },
+    "1000": {
+     "D": 1.6952431996663413e-05,
+     "msd_Li": 25.428647994995117,
+     "prior": 1,
+     "melted": false,
+     "valid": true,
+     "seconds": 242.42297315597534
+    }
+   },
+   "n_valid": 3,
+   "fitted": true,
+   "Ea_eV": 0.32119789556545175,
+   "log_sigma_RT": -3.6851470094441785,
+   "score": -3.6851470094441785,
+   "chgnet_score": -1.2106960000861002
+  },
+  {
+   "mid": "mp-676361",
+   "name": "Li3ErCl6",
+   "set": "val2",
+   "logsig": -3.4814860601221125,
+   "fast": true,
+   "chem": "halide",
+   "BVSE_E3D": 0.7129,
+   "ESB_3D": 0.08052166978276994,
+   "defect_flag": false,
+   "per_T": {
+    "600": {
+     "D": 1.2142457564671835e-07,
+     "msd_Li": 0.18213686347007751,
+     "prior": 0,
+     "melted": false,
+     "valid": false,
+     "seconds": 28.953737258911133
+    },
+    "800": {
+     "D": 2.0370581414964467e-07,
+     "msd_Li": 0.305558721224467,
+     "prior": 0,
+     "melted": false,
+     "valid": false,
+     "seconds": 25.74045729637146
+    },
+    "1000": {
+     "D": 4.684609903229608e-07,
+     "msd_Li": 0.7026914854844412,
+     "prior": 0,
+     "melted": false,
+     "valid": false,
+     "seconds": 25.492271900177002
+    }
+   },
+   "n_valid": 0,
+   "fitted": false,
+   "score": -150,
+   "chgnet_score": -5.365018933869519
+  },
+  {
+   "mid": "mp-1147621",
+   "name": "Li3InBr6",
+   "set": "val2",
+   "logsig": -3.3979291515814154,
+   "fast": true,
+   "chem": "halide",
+   "BVSE_E3D": 0.5468500000000001,
+   "ESB_3D": 0.13897743163376775,
+   "defect_flag": false,
+   "per_T": {
+    "600": {
+     "D": 2.2773136032952202e-07,
+     "msd_Li": 0.341597040494283,
+     "prior": 0,
+     "melted": false,
+     "valid": false,
+     "seconds": 34.34293818473816
+    },
+    "800": {
+     "D": 6.148889462153117e-07,
+     "msd_Li": 0.9223334193229675,
+     "prior": 0,
+     "melted": false,
+     "valid": false,
+     "seconds": 33.35647678375244
+    },
+    "1000": {
+     "D": 7.828517622417874e-07,
+     "msd_Li": 1.1742776433626811,
+     "prior": 0,
+     "melted": false,
+     "valid": true,
+     "seconds": 38.58499002456665
+    }
+   },
+   "n_valid": 1,
+   "fitted": false,
+   "score": -96.10632046646732,
+   "chgnet_score": -1.3217687383787309
+  },
+  {
+   "mid": "mp-676109",
+   "name": "Li3InCl6",
+   "set": "val2",
+   "logsig": -2.6903698325741012,
+   "fast": true,
+   "chem": "halide",
+   "BVSE_E3D": 0.459,
+   "ESB_3D": 0.09067005276998291,
+   "defect_flag": false,
+   "per_T": {
+    "600": {
+     "D": 1.5889350242084929e-07,
+     "msd_Li": 0.2383402536312739,
+     "prior": 0,
+     "melted": false,
+     "valid": false,
+     "seconds": 117.19952416419983
+    },
+    "800": {
+     "D": 3.5198665327495997e-07,
+     "msd_Li": 0.52797997991244,
+     "prior": 0,
+     "melted": false,
+     "valid": false,
+     "seconds": 114.82280087471008
+    },
+    "1000": {
+     "D": 6.194329261779786e-07,
+     "msd_Li": 0.9291493892669678,
+     "prior": 0,
+     "melted": false,
+     "valid": false,
+     "seconds": 105.12239503860474
+    }
+   },
+   "n_valid": 0,
+   "fitted": false,
+   "score": -150,
+   "chgnet_score": -1.4295274192084588
+  },
+  {
+   "mid": "mp-1147619",
+   "name": "Li3YBr6",
+   "set": "val2",
+   "logsig": -2.7166987712964503,
+   "fast": true,
+   "chem": "halide",
+   "BVSE_E3D": 0.4102,
+   "ESB_3D": 0.15407982411604074,
+   "defect_flag": false,
+   "per_T": {
+    "600": {
+     "D": 4.081274469693502e-07,
+     "msd_Li": 0.6121911704540253,
+     "prior": 0,
+     "melted": false,
+     "valid": false,
+     "seconds": 25.01969003677368
+    },
+    "800": {
+     "D": 9.114158285988701e-07,
+     "msd_Li": 1.3671237428983052,
+     "prior": 0,
+     "melted": false,
+     "valid": true,
+     "seconds": 24.86600399017334
+    },
+    "1000": {
+     "D": 1.1134363545311821e-06,
+     "msd_Li": 1.6701545317967732,
+     "prior": 0,
+     "melted": false,
+     "valid": true,
+     "seconds": 28.470376014709473
+    }
+   },
+   "n_valid": 2,
+   "fitted": true,
+   "Ea_eV": 0.06901004343981247,
+   "log_sigma_RT": -1.9372947929989683,
+   "score": -1.9372947929989683,
+   "chgnet_score": -1.6217490831647778
+  },
+  {
+   "mid": "mp-985591",
+   "name": "Li6PS5Br",
+   "set": "val2",
+   "logsig": -2.939302159646388,
+   "fast": true,
+   "chem": "sulfide",
+   "BVSE_E3D": 0.3711,
+   "ESB_3D": 0.12029915313134018,
+   "defect_flag": false,
+   "per_T": {
+    "600": {
+     "D": 1.594779438442654e-06,
+     "msd_Li": 2.392169157663981,
+     "prior": 0,
+     "melted": false,
+     "valid": true,
+     "seconds": 61.11730194091797
+    },
+    "800": {
+     "D": 1.5056553734673395e-05,
+     "msd_Li": 22.58483060201009,
+     "prior": 1,
+     "melted": false,
+     "valid": true,
+     "seconds": 132.15710401535034
+    },
+    "1000": {
+     "D": 1.9778089735243056e-05,
+     "msd_Li": 29.667134602864582,
+     "prior": 1,
+     "melted": false,
+     "valid": true,
+     "seconds": 139.99739170074463
+    }
+   },
+   "n_valid": 3,
+   "fitted": true,
+   "Ea_eV": 0.33962549980885365,
+   "log_sigma_RT": -3.4452840060796746,
+   "score": -3.4452840060796746,
+   "chgnet_score": -0.2599848887341283
+  },
+  {
+   "mid": "mp-641703",
+   "name": "Li7P3S11",
+   "set": "val2",
+   "logsig": -2.494850021680094,
+   "fast": true,
+   "chem": "sulfide",
+   "BVSE_E3D": 0.459,
+   "ESB_3D": 0.040426403962184485,
+   "defect_flag": false,
+   "per_T": {
+    "600": {
+     "D": 1.421611812379625e-06,
+     "msd_Li": 2.1324177185694375,
+     "prior": 0,
+     "melted": false,
+     "valid": true,
+     "seconds": 58.89526605606079
+    },
+    "800": {
+     "D": 1.6188184685177274e-06,
+     "msd_Li": 2.428227702776591,
+     "prior": 0,
+     "melted": false,
+     "valid": true,
+     "seconds": 62.63641119003296
+    },
+    "1000": {
+     "D": 2.5899747212727867e-05,
+     "msd_Li": 38.8496208190918,
+     "prior": 1,
+     "melted": false,
+     "valid": true,
+     "seconds": 138.16278910636902
+    }
+   },
+   "n_valid": 3,
+   "fitted": true,
+   "Ea_eV": 0.339628488379854,
+   "log_sigma_RT": -3.887512129729974,
+   "score": -3.887512129729974,
+   "chgnet_score": -0.26742753456990603
+  },
+  {
+   "mid": "mp-767402",
+   "name": "LiLaTi2O6",
+   "set": "val2",
+   "logsig": -3.0,
+   "fast": true,
+   "chem": "oxide",
+   "BVSE_E3D": 5.0977,
+   "ESB_3D": 0.44710865232692354,
+   "defect_flag": true,
+   "per_T": {
+    "600": {
+     "D": 2.649367438422309e-06,
+     "msd_Li": 3.9740511576334634,
+     "prior": 1,
+     "melted": false,
+     "valid": true,
+     "seconds": 4845.288676261902
+    },
+    "800": {
+     "D": 3.2243518829345706e-06,
+     "msd_Li": 4.8365278244018555,
+     "prior": 1,
+     "melted": false,
+     "valid": true,
+     "seconds": 4785.8991458415985
+    },
+    "1000": {
+     "D": 3.2054494751824274e-06,
+     "msd_Li": 4.808174212773641,
+     "prior": 1,
+     "melted": false,
+     "valid": true,
+     "seconds": 128.29526925086975
+    }
+   },
+   "n_valid": 3,
+   "fitted": true,
+   "Ea_eV": 0.02626001377957771,
+   "log_sigma_RT": -1.0736503665882633,
+   "score": -1.0736503665882633,
+   "chgnet_score": -94.96391406354988
+  },
+  {
+   "mid": "mp-38008",
+   "name": "Li2CdCl4",
+   "set": "val2",
+   "logsig": -6.146044667143448,
+   "fast": false,
+   "chem": "halide",
+   "BVSE_E3D": 0.3906,
+   "ESB_3D": 0.12655824997627887,
+   "defect_flag": false,
+   "per_T": {
+    "600": {
+     "D": 5.366890231768291e-07,
+     "msd_Li": 0.8050335347652435,
+     "prior": 0,
+     "melted": false,
+     "valid": false,
+     "seconds": 24.25241494178772
+    },
+    "800": {
+     "D": 1.27886790699429e-06,
+     "msd_Li": 1.9183018604914348,
+     "prior": 0,
+     "melted": false,
+     "valid": true,
+     "seconds": 23.63906693458557
+    },
+    "1000": {
+     "D": 1.5857305261823868e-06,
+     "msd_Li": 2.37859578927358,
+     "prior": 0,
+     "melted": false,
+     "valid": true,
+     "seconds": 23.486963033676147
+    }
+   },
+   "n_valid": 2,
+   "fitted": true,
+   "Ea_eV": 0.07413317924472376,
+   "log_sigma_RT": -1.7657495969806938,
+   "score": -1.7657495969806938,
+   "chgnet_score": -4.918003985171972
+  },
+  {
+   "mid": "mp-38684",
+   "name": "Li2MgCl4",
+   "set": "val2",
+   "logsig": -6.204815410317576,
+   "fast": false,
+   "chem": "halide",
+   "BVSE_E3D": 0.3711,
+   "ESB_3D": 0.16488042701119238,
+   "defect_flag": false,
+   "per_T": {
+    "600": {
+     "D": 1.248502360449897e-06,
+     "msd_Li": 1.8727535406748455,
+     "prior": 0,
+     "melted": false,
+     "valid": true,
+     "seconds": 24.661268949508667
+    },
+    "800": {
+     "D": 1.6222174962361655e-06,
+     "msd_Li": 2.433326244354248,
+     "prior": 0,
+     "melted": false,
+     "valid": true,
+     "seconds": 23.792052268981934
+    },
+    "1000": {
+     "D": 7.858570522732205e-06,
+     "msd_Li": 11.787855784098307,
+     "prior": 1,
+     "melted": false,
+     "valid": true,
+     "seconds": 47.24810194969177
+    }
+   },
+   "n_valid": 3,
+   "fitted": true,
+   "Ea_eV": 0.21905568578508106,
+   "log_sigma_RT": -2.9032485775937227,
+   "score": -2.9032485775937227,
+   "chgnet_score": -94.34457076091509
+  },
+  {
+   "mid": "mp-1210804",
+   "name": "Li2ZnGeS4",
+   "set": "val2",
+   "logsig": -8.853871964321762,
+   "fast": false,
+   "chem": "sulfide",
+   "BVSE_E3D": 1.5527,
+   "ESB_3D": 0.6129197084257871,
+   "defect_flag": false,
+   "per_T": {
+    "600": {
+     "D": 1.0095881753497654e-07,
+     "msd_Li": 0.1514382263024648,
+     "prior": 0,
+     "melted": false,
+     "valid": false,
+     "seconds": 29.03498888015747
+    },
+    "800": {
+     "D": 1.2426020701726278e-07,
+     "msd_Li": 0.18639031052589417,
+     "prior": 0,
+     "melted": false,
+     "valid": false,
+     "seconds": 29.202011823654175
+    },
+    "1000": {
+     "D": 1.697372463014391e-07,
+     "msd_Li": 0.25460586945215863,
+     "prior": 0,
+     "melted": false,
+     "valid": false,
+     "seconds": 29.62890911102295
+    }
+   },
+   "n_valid": 0,
+   "fitted": false,
+   "score": -150,
+   "chgnet_score": -12.909757902900425
+  },
+  {
+   "mid": "mp-15254",
+   "name": "Li3AlF6",
+   "set": "val2",
+   "logsig": -6.301029995663981,
+   "fast": false,
+   "chem": "halide",
+   "BVSE_E3D": 0.4199,
+   "ESB_3D": 0.06986050990276339,
+   "defect_flag": false,
+   "per_T": {
+    "600": {
+     "D": 5.521213842762841e-08,
+     "msd_Li": 0.08281820764144261,
+     "prior": 0,
+     "melted": false,
+     "valid": false,
+     "seconds": 243.97832608222961
+    },
+    "800": {
+     "D": 8.543312880727981e-08,
+     "msd_Li": 0.1281496932109197,
+     "prior": 0,
+     "melted": false,
+     "valid": false,
+     "seconds": 242.77472305297852
+    },
+    "1000": {
+     "D": 1.1871934599346586e-07,
+     "msd_Li": 0.17807901899019876,
+     "prior": 0,
+     "melted": false,
+     "valid": false,
+     "seconds": 233.77112412452698
+    }
+   },
+   "n_valid": 0,
+   "fitted": false,
+   "score": -150,
+   "chgnet_score": -94.81623487438506
+  },
+  {
+   "mid": "mp-756316",
+   "name": "Li3SbS4",
+   "set": "val2",
+   "logsig": -8.318758762624412,
+   "fast": false,
+   "chem": "sulfide",
+   "BVSE_E3D": 0.5566,
+   "ESB_3D": 0.17591477813924938,
+   "defect_flag": false,
+   "per_T": {
+    "600": {
+     "D": 2.2237264116605122e-07,
+     "msd_Li": 0.33355896174907684,
+     "prior": 0,
+     "melted": false,
+     "valid": false,
+     "seconds": 28.879364728927612
+    },
+    "800": {
+     "D": 4.02469363477495e-07,
+     "msd_Li": 0.6037040452162424,
+     "prior": 0,
+     "melted": false,
+     "valid": false,
+     "seconds": 28.649568796157837
+    },
+    "1000": {
+     "D": 5.706629421975877e-07,
+     "msd_Li": 0.8559944132963816,
+     "prior": 0,
+     "melted": false,
+     "valid": false,
+     "seconds": 28.37934398651123
+    }
+   },
+   "n_valid": 0,
+   "fitted": false,
+   "score": -150,
+   "chgnet_score": -0.42932482351544826
+  },
+  {
+   "mid": "mp-1194700",
+   "name": "Li4SnSe4",
+   "set": "val2",
+   "logsig": -4.698970004336019,
+   "fast": false,
+   "chem": "sulfide",
+   "BVSE_E3D": 1.1035,
+   "ESB_3D": 0.026405415873066496,
+   "defect_flag": false,
+   "per_T": {
+    "600": {
+     "D": 3.427921533584595e-07,
+     "msd_Li": 0.5141882300376892,
+     "prior": 0,
+     "melted": false,
+     "valid": false,
+     "seconds": 30.290199995040894
+    },
+    "800": {
+     "D": 8.55410549375746e-07,
+     "msd_Li": 1.283115824063619,
+     "prior": 0,
+     "melted": false,
+     "valid": true,
+     "seconds": 30.065147161483765
+    },
+    "1000": {
+     "D": 1.3098349041408964e-06,
+     "msd_Li": 1.9647523562113445,
+     "prior": 0,
+     "melted": false,
+     "valid": true,
+     "seconds": 29.949110984802246
+    }
+   },
+   "n_valid": 2,
+   "fitted": true,
+   "Ea_eV": 0.14686515547034834,
+   "log_sigma_RT": -2.5391315314039837,
+   "score": -2.5391315314039837,
+   "chgnet_score": -5.180309408007272
+  },
+  {
+   "mid": "mp-1222565",
+   "name": "Li4B7ClO12",
+   "set": "val2",
+   "logsig": -5.159379381312206,
+   "fast": false,
+   "chem": "oxide",
+   "BVSE_E3D": 0.4785,
+   "ESB_3D": 0.08639743517610032,
+   "defect_flag": false,
+   "per_T": {
+    "600": {
+     "D": 9.136496318711176e-08,
+     "msd_Li": 0.13704744478066763,
+     "prior": 0,
+     "melted": false,
+     "valid": false,
+     "seconds": 198.963054895401
+    },
+    "800": {
+     "D": 1.2250016464127436e-07,
+     "msd_Li": 0.18375024696191153,
+     "prior": 0,
+     "melted": false,
+     "valid": false,
+     "seconds": 200.8001070022583
+    },
+    "1000": {
+     "D": 2.483508421315087e-07,
+     "msd_Li": 0.37252626319726306,
+     "prior": 0,
+     "melted": false,
+     "valid": false,
+     "seconds": 198.22941303253174
+    }
+   },
+   "n_valid": 0,
+   "fitted": false,
+   "score": -150,
+   "chgnet_score": -4.345546364314842
+  },
+  {
+   "mid": "mp-557756",
+   "name": "Li4Zn(PO4)2",
+   "set": "val2",
+   "logsig": -17.255707016877324,
+   "fast": false,
+   "chem": "oxide",
+   "BVSE_E3D": 0.5957,
+   "ESB_3D": 0.07564078957031273,
+   "defect_flag": false,
+   "per_T": {
+    "600": {
+     "D": 4.791291720337339e-08,
+     "msd_Li": 0.07186937580506007,
+     "prior": 0,
+     "melted": false,
+     "valid": false,
+     "seconds": 99.08613896369934
+    },
+    "800": {
+     "D": 7.947341435485416e-08,
+     "msd_Li": 0.11921012153228124,
+     "prior": 0,
+     "melted": false,
+     "valid": false,
+     "seconds": 98.92458891868591
+    },
+    "1000": {
+     "D": 1.1755404207441543e-07,
+     "msd_Li": 0.17633106311162314,
+     "prior": 0,
+     "melted": false,
+     "valid": false,
+     "seconds": 98.90303015708923
+    }
+   },
+   "n_valid": 0,
+   "fitted": false,
+   "score": -150,
+   "chgnet_score": -150
+  },
+  {
+   "mid": "mp-4657",
+   "name": "Li5GaO4",
+   "set": "val2",
+   "logsig": -8.301029995663981,
+   "fast": false,
+   "chem": "oxide",
+   "BVSE_E3D": 0.6592,
+   "ESB_3D": -0.01824154154272309,
+   "defect_flag": false,
+   "per_T": {
+    "600": {
+     "D": 3.048277646303177e-08,
+     "msd_Li": 0.04572416469454765,
+     "prior": 0,
+     "melted": false,
+     "valid": false,
+     "seconds": 316.8564040660858
+    },
+    "800": {
+     "D": 4.997211363580493e-08,
+     "msd_Li": 0.07495817045370738,
+     "prior": 0,
+     "melted": false,
+     "valid": false,
+     "seconds": 320.60303115844727
+    },
+    "1000": {
+     "D": 1.0902502139409384e-07,
+     "msd_Li": 0.16353753209114075,
+     "prior": 0,
+     "melted": false,
+     "valid": false,
+     "seconds": 316.2440969944
+    }
+   },
+   "n_valid": 0,
+   "fitted": false,
+   "score": -150,
+   "chgnet_score": -150
+  },
+  {
+   "mid": "mp-6248",
+   "name": "LiGd(PO3)4",
+   "set": "val2",
+   "logsig": -24.39902710431325,
+   "fast": false,
+   "chem": "oxide",
+   "BVSE_E3D": 1.5918,
+   "ESB_3D": 0.24762397158715144,
+   "defect_flag": false,
+   "per_T": {
+    "600": {
+     "D": 5.0725068483087746e-08,
+     "msd_Li": 0.07608760272463162,
+     "prior": 0,
+     "melted": false,
+     "valid": false,
+     "seconds": 111.54835081100464
+    },
+    "800": {
+     "D": 6.057068871127235e-08,
+     "msd_Li": 0.09085603306690852,
+     "prior": 0,
+     "melted": false,
+     "valid": false,
+     "seconds": 109.82537508010864
+    },
+    "1000": {
+     "D": 9.562990566094717e-08,
+     "msd_Li": 0.14344485849142075,
+     "prior": 0,
+     "melted": false,
+     "valid": false,
+     "seconds": 115.25804710388184
+    }
+   },
+   "n_valid": 0,
+   "fitted": false,
+   "score": -150,
+   "chgnet_score": -85.03717480298128
+  },
+  {
+   "mid": "mp-3524",
+   "name": "LiPN2",
+   "set": "val2",
+   "logsig": -7.730713133096572,
+   "fast": false,
+   "chem": "nitride",
+   "BVSE_E3D": 1.1914,
+   "ESB_3D": 0.13894792146361556,
+   "defect_flag": false,
+   "per_T": {
+    "600": {
+     "D": 5.849743882815044e-08,
+     "msd_Li": 0.08774615824222565,
+     "prior": 0,
+     "melted": false,
+     "valid": false,
+     "seconds": 117.23645687103271
+    },
+    "800": {
+     "D": 8.369468152523042e-08,
+     "msd_Li": 0.1255420222878456,
+     "prior": 0,
+     "melted": false,
+     "valid": false,
+     "seconds": 113.69840908050537
+    },
+    "1000": {
+     "D": 1.1584304769833884e-07,
+     "msd_Li": 0.17376457154750824,
+     "prior": 0,
+     "melted": false,
+     "valid": false,
+     "seconds": 110.99566078186035
+    }
+   },
+   "n_valid": 0,
+   "fitted": false,
+   "score": -150,
+   "chgnet_score": -150
+  },
+  {
+   "mid": "mp-1198780",
+   "name": "LiSbO2",
+   "set": "val2",
+   "logsig": -13.247183568811728,
+   "fast": false,
+   "chem": "oxide",
+   "BVSE_E3D": 1.8017500000000002,
+   "ESB_3D": 0.09439551580974967,
+   "defect_flag": false,
+   "per_T": {
+    "600": {
+     "D": 6.79721752802531e-07,
+     "msd_Li": 1.0195826292037964,
+     "prior": 0,
+     "melted": false,
+     "valid": true,
+     "seconds": 37.819953203201294
+    },
+    "800": {
+     "D": 4.207674927181667e-07,
+     "msd_Li": 0.6311512390772501,
+     "prior": 0,
+     "melted": false,
+     "valid": false,
+     "seconds": 37.36306881904602
+    },
+    "1000": {
+     "D": 4.573602279027304e-07,
+     "msd_Li": 0.6860403418540955,
+     "prior": 0,
+     "melted": false,
+     "valid": false,
+     "seconds": 36.84309506416321
+    }
+   },
+   "n_valid": 1,
+   "fitted": false,
+   "score": -96.16766883134163,
+   "chgnet_score": -10.61721180616554
+  },
+  {
+   "mid": "mp-753546",
+   "name": "Li8TiS6",
+   "set": "candidate",
+   "logsig": null,
+   "fast": null,
+   "chem": "sulfide",
+   "BVSE_E3D": 0.4004,
+   "ESB_3D": 0.010691745429693728,
+   "defect_flag": false,
+   "per_T": {
+    "600": {
+     "D": 1.9705289602279663e-07,
+     "msd_Li": 0.29557934403419495,
+     "prior": 0,
+     "melted": false,
+     "valid": false,
+     "seconds": 33.3152711391449
+    },
+    "800": {
+     "D": 5.051956971486409e-07,
+     "msd_Li": 0.7577935457229614,
+     "prior": 0,
+     "melted": false,
+     "valid": false,
+     "seconds": 32.557567834854126
+    },
+    "1000": {
+     "D": 1.1825459003448487e-06,
+     "msd_Li": 1.773818850517273,
+     "prior": 0,
+     "melted": false,
+     "valid": true,
+     "seconds": 31.981392860412598
+    }
+   },
+   "n_valid": 1,
+   "fitted": false,
+   "score": -95.92718199318668,
+   "chgnet_score": 0.05857714054492048
+  },
+  {
+   "mid": "mp-756811",
+   "name": "Li4TiS4",
+   "set": "candidate",
+   "logsig": null,
+   "fast": null,
+   "chem": "sulfide",
+   "BVSE_E3D": 0.4785,
+   "ESB_3D": 0.019065727197656396,
+   "defect_flag": false,
+   "per_T": {
+    "600": {
+     "D": 3.992169366942512e-07,
+     "msd_Li": 0.5988254050413767,
+     "prior": 0,
+     "melted": false,
+     "valid": false,
+     "seconds": 36.32370400428772
+    },
+    "800": {
+     "D": 1.1837005880143909e-06,
+     "msd_Li": 1.7755508820215862,
+     "prior": 0,
+     "melted": false,
+     "valid": true,
+     "seconds": 38.14633870124817
+    },
+    "1000": {
+     "D": 1.3726767222086589e-05,
+     "msd_Li": 20.590150833129883,
+     "prior": 1,
+     "melted": false,
+     "valid": true,
+     "seconds": 74.71745705604553
+    }
+   },
+   "n_valid": 2,
+   "fitted": true,
+   "Ea_eV": 0.8447406485986072,
+   "log_sigma_RT": -9.645947378946547,
+   "score": -9.645947378946547,
+   "chgnet_score": -94.27994839404369
+  },
+  {
+   "mid": "mp-28122",
+   "name": "LiGdCl4",
+   "set": "candidate",
+   "logsig": null,
+   "fast": null,
+   "chem": "halide",
+   "BVSE_E3D": 0.4785,
+   "ESB_3D": 0.023555551970286713,
+   "defect_flag": false,
+   "per_T": {
+    "600": {
+     "D": 9.748084545135499e-07,
+     "msd_Li": 1.4622126817703247,
+     "prior": 0,
+     "melted": false,
+     "valid": true,
+     "seconds": 19.597591876983643
+    },
+    "800": {
+     "D": 1.2609104050530328e-06,
+     "msd_Li": 1.891365607579549,
+     "prior": 0,
+     "melted": false,
+     "valid": true,
+     "seconds": 19.612996101379395
+    },
+    "1000": {
+     "D": 1.3994044833713107e-05,
+     "msd_Li": 20.99106725056966,
+     "prior": 1,
+     "melted": false,
+     "valid": true,
+     "seconds": 38.978503942489624
+    }
+   },
+   "n_valid": 3,
+   "fitted": true,
+   "Ea_eV": 0.3146589698971854,
+   "log_sigma_RT": -4.159128790424898,
+   "score": -4.159128790424898,
+   "chgnet_score": -74.3769914972383
+  },
+  {
+   "mid": "mp-768197",
+   "name": "Li5SbS4",
+   "set": "candidate",
+   "logsig": null,
+   "fast": null,
+   "chem": "sulfide",
+   "BVSE_E3D": 0.2148,
+   "ESB_3D": 0.03152457652537742,
+   "defect_flag": false,
+   "per_T": {
+    "600": {
+     "D": 2.711983323097229e-07,
+     "msd_Li": 0.40679749846458435,
+     "prior": 0,
+     "melted": false,
+     "valid": false,
+     "seconds": 21.72200083732605
+    },
+    "800": {
+     "D": 1.1500631305906508e-06,
+     "msd_Li": 1.725094695885976,
+     "prior": 0,
+     "melted": false,
+     "valid": true,
+     "seconds": 20.991376876831055
+    },
+    "1000": {
+     "D": 9.964730580647787e-06,
+     "msd_Li": 14.94709587097168,
+     "prior": 1,
+     "melted": false,
+     "valid": true,
+     "seconds": 35.2719509601593
+    }
+   },
+   "n_valid": 2,
+   "fitted": true,
+   "Ea_eV": 0.7442739082829025,
+   "log_sigma_RT": -8.537859328558648,
+   "score": -8.537859328558648,
+   "chgnet_score": -0.7618953308567527
+  }
+ ]
+}

@@ -1,0 +1,24 @@
+{
+ "errors_uma": 0,
+ "errors_litraj": 0,
+ "uma_paths": 3179,
+ "litraj_hops": 1681,
+ "check: our \u0394d@NEB_TS vs authors S1 \u0394d (Pearson, discovery)": 0.5508984448795513,
+ "check: our \u0394d@NEB_TS vs round-20 dd_NEB (Spearman, LiTraj)": 1.0,
+ "check: v6@ESB_TS vs round-20 ESB steric only (Spearman, LiTraj)": 0.9988115229242546,
+ "H_acc UMA final": {
+  "location": "NEB_TS",
+  "step": "total v5 \u2212 v1",
+  "point": 0.11165384487672103,
+  "lo95": 0.06298974739354064,
+  "hi95": 0.15712575653911443
+ },
+ "H_acc LiTraj": {
+  "location": "NEB_TS",
+  "step": "total v5 \u2212 v1",
+  "point": 0.022288750750678488,
+  "lo95": -0.0007358283333988592,
+  "hi95": 0.04451338276739846
+ },
+ "H_acc pass": false
+}

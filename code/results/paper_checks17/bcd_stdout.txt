@@ -1,0 +1,45 @@
+== 17b TS location error (Å), median [IQR]; ts_offaxis = how far the NEB TS lies off the straight line
+  K n=808: mid 0.48 [0.28-0.73]  dd_lin 0.70 [0.40-1.04]  C2 0.42 [0.24-0.68]  | NEB TS off-axis median 0.38; C2 closest in 49% of paths
+  Li n=1198: mid 0.59 [0.32-0.84]  dd_lin 0.72 [0.46-1.04]  C2 0.58 [0.29-0.95]  | NEB TS off-axis median 0.47; C2 closest in 42% of paths
+  Mg n=551: mid 0.65 [0.55-0.77]  dd_lin 0.65 [0.50-0.80]  C2 0.50 [0.35-0.70]  | NEB TS off-axis median 0.43; C2 closest in 58% of paths
+  Na n=622: mid 0.53 [0.29-0.92]  dd_lin 0.74 [0.45-1.15]  C2 0.52 [0.28-0.80]  | NEB TS off-axis median 0.41; C2 closest in 47% of paths
+
+== 17c single-descriptor macro AUC-PR on the discovery subset (authors KRA); top 15
+ion                               K    Li    Mg    Na  mean_AUC
+descriptor                                                     
+C2_r1.5_deq_l0.1               89.0  76.3  78.4  78.1      80.4
+dd(TS_d),all                   80.5  76.8  80.5  81.2      79.8
+dd(TS_d)  - Cation             77.9  77.2  71.5  82.6      77.3
+BVSE-cation-KRA                65.3  75.2  88.9  76.6      76.5
+distance_deviation-TS          87.7  71.4  71.4  75.3      76.4
+distance_deviation_cation-TS   84.8  70.5  70.3  76.5      75.5
+distance_deviation_avg-KRA     79.2  67.5  60.4  81.9      72.2
+perc_channel_expansion         77.9  69.8  70.3  70.0      72.0
+hop_A                          90.5  72.5  68.9  55.8      71.9
+BVSE-cation-TS                 66.2  64.8  78.2  75.3      71.1
+distance_deviation_cation-KRA  88.9  69.4  57.2  68.7      71.0
+BVSE-TS                        69.6  61.7  73.0  79.7      71.0
+distance_deviation-KRA         87.3  70.2  56.4  64.5      69.6
+BVSE-KRA                       70.5  58.5  71.6  76.4      69.3
+distance_deviation_avg-TS      80.4  69.1  63.2  62.1      68.7
+
+== 17d TS vs KRA formalism and Δd components (mean AUC over ions)
+ion                             K    Li    Mg    Na  mean_AUC
+descriptor                                                   
+dd(TS_d),all                 80.5  76.8  80.5  81.2      79.8
+dd(TS_d)  - Cation           77.9  77.2  71.5  82.6      77.3
+dd(TS_d) - anion             67.2  58.2  68.8  62.6      64.2
+dd(TS_d) - framework_cation  69.1  67.6  61.4  58.8      64.2
+distance_deviation-TS        87.7  71.4  71.4  75.3      76.4
+distance_deviation-KRA       87.3  70.2  56.4  64.5      69.6
+BVSE-TS                      69.6  61.7  73.0  79.7      71.0
+BVSE-KRA                     70.5  58.5  71.6  76.4      69.3
+BVSE-cation-TS               66.2  64.8  78.2  75.3      71.1
+BVSE-cation-KRA              65.3  75.2  88.9  76.6      76.5
+BVS-TS                       66.7  53.1  59.9  62.4      60.5
+BVS-KRA                      78.7  58.5  59.6  63.8      65.1
+bottleneck_radius-TS         75.4  56.5  66.9  74.3      68.3
+bottleneck_radius-KRA        74.1  49.2  63.0  63.8      62.5
+C2_r1.5_deq_l0.1             89.0  76.3  78.4  78.1      80.4
+hop_A                        90.5  72.5  68.9  55.8      71.9
+rank of C2 among 49 descriptors by mean AUC: 1

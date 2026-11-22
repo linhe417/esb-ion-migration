@@ -1,0 +1,39 @@
+{
+ "E_3D missing (not applicable or failed)": 0,
+ "-E_3D": {
+  "per series rho": {
+   "5": -0.2,
+   "10": 0.975,
+   "12": -0.5,
+   "15": -1.0,
+   "17": 0.103,
+   "20": 0.033,
+   "64": 1.0,
+   "138": -1.0
+  },
+  "mean rho": -0.0736810743706915,
+  "n series rho>0": 4,
+  "perm p (one-sided)": 0.6353,
+  "pairs correct": 0.3333333333333333,
+  "PREMISE HOLDS": false,
+  "group 20 (argyrodites, n=43)": 0.0332741353450561
+ },
+ "-ESB_3D": {
+  "per series rho": {
+   "5": 0.2,
+   "10": -0.4,
+   "12": 0.5,
+   "15": 1.0,
+   "17": 0.8,
+   "20": 0.419,
+   "64": 1.0,
+   "138": 1.0
+  },
+  "mean rho": 0.5649010872848083,
+  "n series rho>0": 7,
+  "perm p (one-sided)": 0.002,
+  "pairs correct": 0.6666666666666666,
+  "PREMISE HOLDS": true,
+  "group 20 (argyrodites, n=43)": 0.41920869827846574
+ }
+}

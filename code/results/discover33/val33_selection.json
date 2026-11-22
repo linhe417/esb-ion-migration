@@ -1,0 +1,262 @@
+{
+ "rule": "protocol.md \u72ec\u7acb\u590d\u6838",
+ "compounds": [
+  {
+   "mid": "mp-720509",
+   "name": "Li10Si(PS6)2",
+   "logsig": -2.638272163982407,
+   "fast": true,
+   "chem": "sulfide",
+   "ESB_3D": -0.00300520269310256,
+   "BVSE_E3D": 0.6543,
+   "defect_flag": false,
+   "polymorph_e_per_atom": {},
+   "n6_min": 50
+  },
+  {
+   "mid": "mp-676361",
+   "name": "Li3ErCl6",
+   "logsig": -3.4814860601221125,
+   "fast": true,
+   "chem": "halide",
+   "ESB_3D": 0.08052166978276994,
+   "BVSE_E3D": 0.7129,
+   "defect_flag": false,
+   "polymorph_e_per_atom": {},
+   "n6_min": 30
+  },
+  {
+   "mid": "mp-1147621",
+   "name": "Li3InBr6",
+   "logsig": -3.3979291515814154,
+   "fast": true,
+   "chem": "halide",
+   "ESB_3D": 0.13897743163376775,
+   "BVSE_E3D": 0.5468500000000001,
+   "defect_flag": false,
+   "polymorph_e_per_atom": {
+    "mp-1120720": -3.3890357971191407,
+    "mp-1147621": -3.4020957946777344
+   },
+   "n6_min": 20
+  },
+  {
+   "mid": "mp-676109",
+   "name": "Li3InCl6",
+   "logsig": -2.6903698325741012,
+   "fast": true,
+   "chem": "halide",
+   "ESB_3D": 0.09067005276998291,
+   "BVSE_E3D": 0.459,
+   "defect_flag": false,
+   "polymorph_e_per_atom": {
+    "mp-676109": -3.8378262837727863,
+    "mp-1111288": -3.579009246826172
+   },
+   "n6_min": 80
+  },
+  {
+   "mid": "mp-1147619",
+   "name": "Li3YBr6",
+   "logsig": -2.7166987712964503,
+   "fast": true,
+   "chem": "halide",
+   "ESB_3D": 0.15407982411604074,
+   "BVSE_E3D": 0.4102,
+   "defect_flag": false,
+   "polymorph_e_per_atom": {},
+   "n6_min": 80
+  },
+  {
+   "mid": "mp-985591",
+   "name": "Li6PS5Br",
+   "logsig": -2.939302159646388,
+   "fast": true,
+   "chem": "sulfide",
+   "ESB_3D": 0.12029915313134018,
+   "BVSE_E3D": 0.3711,
+   "defect_flag": false,
+   "polymorph_e_per_atom": {},
+   "n6_min": 104
+  },
+  {
+   "mid": "mp-641703",
+   "name": "Li7P3S11",
+   "logsig": -2.494850021680094,
+   "fast": true,
+   "chem": "sulfide",
+   "ESB_3D": 0.040426403962184485,
+   "BVSE_E3D": 0.459,
+   "defect_flag": false,
+   "polymorph_e_per_atom": {},
+   "n6_min": 84
+  },
+  {
+   "mid": "mp-767402",
+   "name": "LiLaTi2O6",
+   "logsig": -3.0,
+   "fast": true,
+   "chem": "oxide",
+   "ESB_3D": 0.44710865232692354,
+   "BVSE_E3D": 5.0977,
+   "defect_flag": true,
+   "polymorph_e_per_atom": {},
+   "n6_min": 80
+  },
+  {
+   "mid": "mp-38008",
+   "name": "Li2CdCl4",
+   "logsig": -6.146044667143448,
+   "fast": false,
+   "chem": "halide",
+   "ESB_3D": 0.12655824997627887,
+   "BVSE_E3D": 0.3906,
+   "defect_flag": false,
+   "polymorph_e_per_atom": {},
+   "n6_min": 28
+  },
+  {
+   "mid": "mp-38684",
+   "name": "Li2MgCl4",
+   "logsig": -6.204815410317576,
+   "fast": false,
+   "chem": "halide",
+   "ESB_3D": 0.16488042701119238,
+   "BVSE_E3D": 0.3711,
+   "defect_flag": false,
+   "polymorph_e_per_atom": {},
+   "n6_min": 28
+  },
+  {
+   "mid": "mp-1210804",
+   "name": "Li2ZnGeS4",
+   "logsig": -8.853871964321762,
+   "fast": false,
+   "chem": "sulfide",
+   "ESB_3D": 0.6129197084257871,
+   "BVSE_E3D": 1.5527,
+   "defect_flag": false,
+   "polymorph_e_per_atom": {},
+   "n6_min": 16
+  },
+  {
+   "mid": "mp-15254",
+   "name": "Li3AlF6",
+   "logsig": -6.301029995663981,
+   "fast": false,
+   "chem": "halide",
+   "ESB_3D": 0.06986050990276339,
+   "BVSE_E3D": 0.4199,
+   "defect_flag": false,
+   "polymorph_e_per_atom": {},
+   "n6_min": 60
+  },
+  {
+   "mid": "mp-756316",
+   "name": "Li3SbS4",
+   "logsig": -8.318758762624412,
+   "fast": false,
+   "chem": "sulfide",
+   "ESB_3D": 0.17591477813924938,
+   "BVSE_E3D": 0.5566,
+   "defect_flag": false,
+   "polymorph_e_per_atom": {},
+   "n6_min": 16
+  },
+  {
+   "mid": "mp-1194700",
+   "name": "Li4SnSe4",
+   "logsig": -4.698970004336019,
+   "fast": false,
+   "chem": "sulfide",
+   "ESB_3D": 0.026405415873066496,
+   "BVSE_E3D": 1.1035,
+   "defect_flag": false,
+   "polymorph_e_per_atom": {},
+   "n6_min": 36
+  },
+  {
+   "mid": "mp-1222565",
+   "name": "Li4B7ClO12",
+   "logsig": -5.159379381312206,
+   "fast": false,
+   "chem": "oxide",
+   "ESB_3D": 0.08639743517610032,
+   "BVSE_E3D": 0.4785,
+   "defect_flag": false,
+   "polymorph_e_per_atom": {},
+   "n6_min": 48
+  },
+  {
+   "mid": "mp-557756",
+   "name": "Li4Zn(PO4)2",
+   "logsig": -17.255707016877324,
+   "fast": false,
+   "chem": "oxide",
+   "ESB_3D": 0.07564078957031273,
+   "BVSE_E3D": 0.5957,
+   "defect_flag": false,
+   "polymorph_e_per_atom": {},
+   "n6_min": 60
+  },
+  {
+   "mid": "mp-4657",
+   "name": "Li5GaO4",
+   "logsig": -8.301029995663981,
+   "fast": false,
+   "chem": "oxide",
+   "ESB_3D": -0.01824154154272309,
+   "BVSE_E3D": 0.6592,
+   "defect_flag": false,
+   "polymorph_e_per_atom": {
+    "mp-4657": -5.451814651489258,
+    "mp-774753": -5.428886795043946
+   },
+   "n6_min": 80
+  },
+  {
+   "mid": "mp-6248",
+   "name": "LiGd(PO3)4",
+   "logsig": -24.39902710431325,
+   "fast": false,
+   "chem": "oxide",
+   "ESB_3D": 0.24762397158715144,
+   "BVSE_E3D": 1.5918,
+   "defect_flag": false,
+   "polymorph_e_per_atom": {},
+   "n6_min": 36
+  },
+  {
+   "mid": "mp-3524",
+   "name": "LiPN2",
+   "logsig": -7.730713133096572,
+   "fast": false,
+   "chem": "nitride",
+   "ESB_3D": 0.13894792146361556,
+   "BVSE_E3D": 1.1914,
+   "defect_flag": false,
+   "polymorph_e_per_atom": {},
+   "n6_min": 64
+  },
+  {
+   "mid": "mp-1198780",
+   "name": "LiSbO2",
+   "logsig": -13.247183568811728,
+   "fast": false,
+   "chem": "oxide",
+   "ESB_3D": 0.09439551580974967,
+   "BVSE_E3D": 1.8017500000000002,
+   "defect_flag": false,
+   "polymorph_e_per_atom": {
+    "mp-1198780": -5.944996356964111,
+    "mp-755703": -5.899356365203857
+   },
+   "n6_min": 64
+  }
+ ],
+ "pool": {
+  "fast": 8,
+  "slow_soft_eligible": 24,
+  "slow_other_eligible": 71
+ }
+}

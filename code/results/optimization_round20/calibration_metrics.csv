@@ -1,0 +1,7 @@
+family,candidate,split,paths,materials,MAE_eV
+C2,C2__ref-nearest_mean__rho-2p5__p-2__lam-0p1__path-independent,train,1203,599,0.2735392884566737
+C2,C2__ref-nearest_mean__rho-2p5__p-2__lam-0p1__path-independent,val,241,124,0.32318912878451966
+C2,C2__ref-nearest_mean__rho-2p5__p-2__lam-0p1__path-independent,test,216,133,0.3368304808262743
+Delta_d,D__cut-0p85__ref-nearest_mean__agg-max__path-connected,train,1203,599,0.3239587105473968
+Delta_d,D__cut-0p85__ref-nearest_mean__agg-max__path-connected,val,241,124,0.3398224119301831
+Delta_d,D__cut-0p85__ref-nearest_mean__agg-max__path-connected,test,216,133,0.3390146487072311

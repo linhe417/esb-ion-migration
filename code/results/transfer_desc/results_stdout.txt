@@ -1,0 +1,115 @@
+ion                K     Li     Mg     Na
+descriptor                               
+dd_TS          0.614  0.372  0.450  0.406
+dd_TS_anion    0.423  0.004  0.385  0.382
+dd_TS_cation   0.583  0.366  0.469  0.393
+dd_lin         0.686  0.665  0.360  0.533
+dd_lin_anion   0.636  0.268  0.168  0.529
+dd_lin_cation  0.646  0.733  0.364  0.540
+hop_A          0.701  0.650  0.575  0.534
+ndd_lin        0.686  0.665  0.360  0.533
+overlap_lin    0.649  0.362  0.213  0.529
+ion               K    Li    Mg    Na
+descriptor                           
+dd_TS          82.4  65.9  69.9  69.3
+dd_TS_anion    65.3  51.6  64.5  68.9
+dd_TS_cation   77.7  67.2  71.0  67.8
+dd_lin         83.1  78.6  64.5  74.1
+dd_lin_anion   78.9  63.2  57.2  72.4
+dd_lin_cation  79.5  79.7  62.8  74.1
+hop_A          85.6  79.2  75.6  72.6
+ndd_lin        83.1  78.6  64.5  74.1
+overlap_lin    78.6  66.4  58.4  73.3
+held_out           K     Li     Mg     Na
+descriptor                               
+dd_TS          0.420  0.549  0.713  0.521
+dd_TS_anion    0.503  0.568  0.674  0.564
+dd_TS_cation   0.422  0.545  0.699  0.525
+dd_lin         0.380  0.435  0.690  0.475
+dd_lin_anion   0.456  0.539  0.638  0.524
+dd_lin_cation  0.387  0.426  0.821  0.484
+hop_A          0.440  0.440  0.808  0.491
+ndd_lin        0.334  0.520  0.550  0.419
+overlap_lin    0.380  0.536  0.600  0.449
+held_out           K     Li     Mg     Na
+descriptor                               
+dd_TS          0.343  0.533  0.439  0.369
+dd_TS_anion    0.405  0.569  0.491  0.392
+dd_TS_cation   0.369  0.532  0.430  0.375
+dd_lin         0.317  0.418  0.461  0.339
+dd_lin_anion   0.335  0.549  0.489  0.333
+dd_lin_cation  0.318  0.379  0.444  0.349
+hop_A          0.303  0.427  0.373  0.346
+ndd_lin        0.317  0.418  0.461  0.339
+overlap_lin    0.331  0.528  0.486  0.320
+held_out        K     Li     Mg    Na
+descriptor                           
+dd_TS       0.415  0.554  0.493  0.39
+{
+ "paths_total": 3195,
+ "excluded": 16,
+ "excluded_by_reason": {
+  "error": 8,
+  "E_KRA>4": 0,
+  "hop>7": 0,
+  "min_dist<0.8": 8
+ },
+ "paths_used_by_ion": {
+  "Li": 1198,
+  "K": 808,
+  "Na": 622,
+  "Mg": 551
+ },
+ "structures_by_ion": {
+  "K": 102,
+  "Li": 175,
+  "Mg": 38,
+  "Na": 67
+ },
+ "V1": {
+  "K": {
+   "pairs": 256,
+   "pearson": 0.12498430751753906,
+   "MAE_A": 0.5215385504877473
+  },
+  "Li": {
+   "pairs": 326,
+   "pearson": 0.4823133842001375,
+   "MAE_A": 0.2793972354263682
+  },
+  "Mg": {
+   "pairs": 78,
+   "pearson": 0.2883185352337715,
+   "MAE_A": 0.43946564122647996
+  },
+  "Na": {
+   "pairs": 162,
+   "pearson": 0.15474475536751772,
+   "MAE_A": 0.49650120475036097
+  }
+ },
+ "Q1_rho_loss_dd_lin_minus_dd_TS": {
+  "Li": {
+   "diff": 0.29263776300765093,
+   "lo95": 0.21637210313463945,
+   "hi95": 0.36874013552888
+  },
+  "Na": {
+   "diff": 0.1270571833820841,
+   "lo95": -0.028656906087604978,
+   "hi95": 0.25303579213060023
+  },
+  "K": {
+   "diff": 0.07172685490256492,
+   "lo95": -0.0039887257839305735,
+   "hi95": 0.15584220252000514
+  },
+  "Mg": {
+   "diff": -0.09014554923495183,
+   "lo95": -0.19767864449634567,
+   "hi95": 0.0764970007969394
+  }
+ },
+ "Q1_NEB_free_retains_info(all ions loss<0.1)": true,
+ "Q3_normalisation_improves_transfer(>=3 ions)": true
+}

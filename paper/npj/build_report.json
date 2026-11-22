@@ -1,0 +1,300 @@
+{
+ "words": {
+  "title": 11,
+  "abstract": 147,
+  "introduction": 589,
+  "results (text only)": 3406,
+  "discussion": 658,
+  "methods": 3725,
+  "legends": {
+   "1": 220,
+   "2": 118,
+   "3": 137,
+   "4": 103,
+   "5": 99,
+   "6": 78
+  },
+  "main text (intro+results+discussion)": 4653
+ },
+ "references": 54,
+ "new_references_cited": [
+  "mp",
+  "sheppard",
+  "adams2009",
+  "brown",
+  "deiseroth",
+  "nosek",
+  "ong2011",
+  "canepa",
+  "alpen",
+  "murugan",
+  "m3gnet",
+  "ase",
+  "davison"
+ ],
+ "supplementary": {
+  "tables": 30,
+  "figures": 6,
+  "table_map": {
+   "Table 2": "Supplementary Table 1",
+   "Table 3": "Supplementary Table 2",
+   "Table 4": "Supplementary Table 3",
+   "Table 5": "Supplementary Table 4",
+   "Table 6": "Supplementary Table 5",
+   "Table 7": "Supplementary Table 6",
+   "Table 8": "Supplementary Table 9",
+   "Table 9": "Supplementary Table 10",
+   "Table 10": "Supplementary Table 11",
+   "Table 11": "Supplementary Table 12",
+   "Table 18": "Supplementary Table 13",
+   "Table 12": "Supplementary Table 14",
+   "Table 14": "Supplementary Table 15",
+   "Table 15": "Supplementary Table 16",
+   "Table 16": "Supplementary Table 17",
+   "Table 17": "Supplementary Table 18",
+   "Table 13": "Supplementary Table 19",
+   "Table 19": "Supplementary Table 20",
+   "Table 20": "Supplementary Table 21",
+   "Table 21": "Supplementary Table 22",
+   "Table B1": "Supplementary Table 23",
+   "Table B2": "Supplementary Table 24",
+   "Table B3": "Supplementary Table 25",
+   "Table C1": "Supplementary Table 26",
+   "Table C2": "Supplementary Table 27",
+   "Table D1": "Supplementary Table 28",
+   "Table E1": "Supplementary Table 29",
+   "Table E2": "Supplementary Table 30"
+  },
+  "figure_map": {
+   "Figure 1": "Fig. 1a–c (main text)",
+   "Figure 2": "Fig. 1e,f (main text)",
+   "Figure 7": "Fig. 3c,d (main text)",
+   "Figure 3": "Supplementary Fig. 1",
+   "Figure 4": "Supplementary Fig. 2",
+   "Figure 5": "Supplementary Fig. 3",
+   "Figure 6": "Supplementary Fig. 4",
+   "Figure B1": "Supplementary Fig. 5",
+   "Figure B2": "Supplementary Fig. 6"
+  }
+ },
+ "ST": {
+  "ST_files": "28",
+  "ST_sizes": "29"
+ },
+ "figure_values": {
+  "fig1": {
+   "esb": 0.10399297358840703,
+   "straight": 0.21487902573945783,
+   "r_ts": 0.5999999999999998
+  },
+  "fig2": {
+   "LiTraj BVSE-NEB barrier": [
+    0.6645492589111592,
+    0.6210007875714035,
+    0.7043829613715507
+   ],
+   "LiTraj Δd at DFT-NEB TS": [
+    0.4980513052332916,
+    0.4450325836529742,
+    0.5484382678430834
+   ],
+   "LiTraj hop length": [
+    0.5496695444344768,
+    0.5022803615755608,
+    0.5919884851221052
+   ],
+   "LiTraj ESB, steric part": [
+    0.5891878873453208,
+    0.5434745692755102,
+    0.6299778184464978
+   ],
+   "LiTraj ESB, electrostatic part": [
+    0.656506341189197,
+    0.6109520969383795,
+    0.6979089793602407
+   ],
+   "LiTraj ESB (ΔE$_{ES}$)": [
+    0.6172641560817164,
+    0.5731658121555461,
+    0.6578330764580301
+   ],
+   "Lit Li ESB": [
+    0.3720247564254969,
+    0.176352957552641,
+    0.5244284048335318
+   ],
+   "Lit Li dd_author": [
+    0.1399988864360978,
+    -0.1053514039529929,
+    0.3634594799981365
+   ],
+   "Lit Li bv": [
+    0.5266382870900856,
+    0.30411826980689377,
+    0.6804663073271402
+   ],
+   "Lit Na ESB": [
+    0.3416459446997216,
+    0.1083463999965775,
+    0.5618951491200826
+   ],
+   "Lit Na dd_author": [
+    0.3111298482434629,
+    0.0579482730603706,
+    0.5221777527416106
+   ],
+   "Lit Na bv": [
+    0.5650764196223608,
+    0.3507078775085243,
+    0.7209557972914007
+   ],
+   "Lit K ESB": [
+    0.278389823981838,
+    -0.0689308472481529,
+    0.5670423016548374
+   ],
+   "Lit K dd_author": [
+    0.3559194453572387,
+    0.0148819836467646,
+    0.6269770590962264
+   ],
+   "Lit K bv": [
+    0.1717822923127721,
+    -0.18311096758092624,
+    0.48007205572261363
+   ],
+   "Lit Mg ESB": [
+    0.6224513538588792,
+    0.4512362377130413,
+    0.7648630710824764
+   ],
+   "Lit Mg dd_author": [
+    0.0671357100110051,
+    -0.215885792274608,
+    0.3102068109364375
+   ],
+   "Lit Mg bv": [
+    0.11261782703608533,
+    -0.09071841635305326,
+    0.33160700876507304
+   ],
+   "Lit pooled ESB": [
+    0.4195338995646867,
+    0.3110389628219817,
+    0.5148124150769134
+   ],
+   "Lit pooled dd_author": [
+    0.1849240982598931,
+    0.0420514105231715,
+    0.3143553339385455
+   ],
+   "Lit pooled bv": [
+    0.40350146243625434,
+    0.27989684379203295,
+    0.5072588486736105
+   ],
+   "UMA-final Li ESB": [
+    0.7378298215315997,
+    0.6133885663971881,
+    0.8353715470623798
+   ],
+   "UMA-final Li dd_lin": [
+    0.6287352118791059,
+    0.4993974117735032,
+    0.7288040611911671
+   ],
+   "UMA-final Li bv": [
+    0.4575107875792297,
+    0.3501331517474853,
+    0.5570808815500394
+   ],
+   "UMA-final Na ESB": [
+    0.7907966231457887,
+    0.6113605171881645,
+    0.879019573405914
+   ],
+   "UMA-final Na dd_lin": [
+    0.454314619911539,
+    0.1895930878056223,
+    0.7899860358589291
+   ],
+   "UMA-final Na bv": [
+    0.6322029703287726,
+    0.48395033561030887,
+    0.7313292986192309
+   ],
+   "UMA-final K ESB": [
+    0.7321428397508633,
+    0.6208949966631546,
+    0.8088050326439793
+   ],
+   "UMA-final K dd_lin": [
+    0.5566591510063356,
+    0.41333145042224134,
+    0.704895419866411
+   ],
+   "UMA-final K bv": [
+    0.43900189433598413,
+    0.29293162520235283,
+    0.565481493843712
+   ],
+   "UMA-final Mg ESB": [
+    0.7803822132066407,
+    0.6526759991160754,
+    0.8893867486742495
+   ],
+   "UMA-final Mg dd_lin": [
+    0.5906581967650669,
+    0.4116170120023776,
+    0.7413650469561267
+   ],
+   "UMA-final Mg bv": [
+    0.475188170608018,
+    0.3325009024217521,
+    0.6449218884996272
+   ],
+   "UMA-final pooled ESB": [
+    0.7539891070171033,
+    0.6819268789627123,
+    0.802921067421566
+   ],
+   "UMA-final pooled dd_lin": [
+    0.5644585067972081,
+    0.44709247983394146,
+    0.6675270437293961
+   ],
+   "UMA-final pooled bv": [
+    0.4972494430956331,
+    0.4295098309371333,
+    0.5604232516795006
+   ]
+  },
+  "fig5": {
+   "top half found (mean of ions)": {
+    "C2": 84.33945786034755,
+    "dd_lin": 72.89769949113438,
+    "hop": 75.32168630808648
+   }
+  },
+  "fig6": {
+   "rho_all": 0.47864663605418784,
+   "rho_flag": 0.4444479152252437,
+   "rho_noclash": 0.1816018505333546,
+   "n": 163,
+   "n_esb": 155,
+   "n_clash": 60,
+   "n_nc": 95
+  }
+ },
+ "number_audit": [
+  "the barrier from a percolation analysis 17,18 or from an NEB on t",
+  " form used for barriers and descriptors 24,29 . Because the frame",
+  "ulsion with softness 0.30 Å, minimum at 2.0 Å; illustrative par",
+  ") USMNet Liu et al. 37 ; GitHub, Apache-2.0 measured σ(RT), E a",
+  "erogeneous DFT settings and chemistries 33,34 ; on the GGA-only s",
+  "ructure-level ESB against log σ for the 155 USMNet records with",
+  "every anion and a screened Coulomb term 14.4 q m q j ( n m n j )",
+  "entile intervals of a cluster bootstrap 53 that resamples whol",
+  "haoyoung/USMNet, commit 0ffadbc, Apache-2.0); and OBELiX (githu"
+ ]
+}

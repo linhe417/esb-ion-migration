@@ -1,0 +1,19 @@
+{
+ "errors_uma": 0,
+ "errors_litraj": 0,
+ "check_uma_full_k_all_vs_round19 (Spearman)": 1.0,
+ "check_uma_steric_k_all_vs_round19": 1.0,
+ "check_litraj_full_k_all_vs_round20": 0.9999999993684346,
+ "check_litraj_steric_k_all_vs_round20": 1.0,
+ "UMA final mean R2 (steric ladder)": 0.9281653355647391,
+ "UMA final per-ion R2": {
+  "K": 0.8324578747994436,
+  "Li": 2.6713109527591627,
+  "Mg": 0.5503731343283587,
+  "Na": NaN
+ },
+ "LiTraj R2 (steric ladder)": 1.1843345180543128,
+ "verdict H": "partially supported",
+ "UMA final mean R2 (full ladder, descriptive)": 0.9090974752653883,
+ "LiTraj R2 (full ladder, descriptive)": NaN
+}

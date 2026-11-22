@@ -1,0 +1,17 @@
+cff-version: 1.2.0
+message: "If you use ESB, please cite the paper below."
+title: "ESB: NEB-free electrostatic-steric barrier for ranking ion-migration hops"
+version: 1.0.0
+authors:
+  - family-names: Zheng
+    given-names: Linhe
+    affiliation: "UNSW Sydney"
+    # orcid: "https://orcid.org/XXXX-XXXX-XXXX-XXXX"   # to be added
+preferred-citation:
+  type: article
+  title: "Beyond maximum contraction: an NEB-free electrostatic-steric barrier for screening solid-state ion migration"
+  authors:
+    - family-names: Zheng
+      given-names: Linhe
+  year: 2026
+  # doi: to be added

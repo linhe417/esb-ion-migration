@@ -1,0 +1,39 @@
+{
+ "errors_uma": 0,
+ "errors_litraj": 0,
+ "check_uma_full_k_all_vs_round19 (Spearman)": 1.0,
+ "check_uma_steric_k_all_vs_round19": 1.0,
+ "check_litraj_full_k_all_vs_round20": 0.9999999993684346,
+ "check_litraj_steric_k_all_vs_round20": 1.0,
+ "UMA final mean R2 (steric ladder)": 0.9281653355647391,
+ "UMA final per-ion R2": {
+  "K": 0.8324578747994436,
+  "Li": 2.6713109527591627,
+  "Mg": 0.5503731343283587,
+  "Na": NaN
+ },
+ "LiTraj R2 (steric ladder)": 1.1843345180543128,
+ "verdict H": "partially supported",
+ "UMA final mean R2 (full ladder, descriptive)": 0.9090974752653883,
+ "LiTraj R2 (full ladder, descriptive)": NaN
+}
+                        set ion    n  rho_baseline  steric_k1  steric_k2  steric_k3  steric_k4  steric_k6  steric_kall  steric_2nd_only  steric_overall_k1  steric_overall_k2  steric_R2  steric_all_minus_k2_lo95  steric_all_minus_k2_hi95
+       UMA final (held-out)   K  291         0.557      0.659      0.720      0.732      0.735      0.732        0.732            0.277              0.542              0.624      0.832                    -0.021                     0.035
+       UMA final (held-out)  Li  472         0.629      0.683      0.738      0.725      0.712      0.705        0.704            0.066              0.697              0.712      2.671                    -0.071                     0.011
+       UMA final (held-out)  Mg  131         0.591      0.701      0.749      0.769      0.784      0.789        0.789            0.419              0.687              0.727      0.550                    -0.003                     0.107
+       UMA final (held-out)  Na  286         0.454      0.783      0.778      0.770      0.770      0.772        0.772            0.189              0.632              0.676        NaN                    -0.024                     0.010
+UMA discovery (authors KRA)   K  256         0.644      0.747      0.796      0.814      0.829      0.828        0.828            0.362              0.729              0.749      0.597                    -0.000                     0.071
+UMA discovery (authors KRA)  Li  326         0.703      0.637      0.662      0.673      0.673      0.673        0.673           -0.067              0.644              0.672      0.683                    -0.016                     0.042
+UMA discovery (authors KRA)  Mg   78         0.426      0.504      0.542      0.545      0.537      0.497        0.497            0.042              0.445              0.455        NaN                    -0.322                     0.147
+UMA discovery (authors KRA)  Na  162         0.606      0.571      0.610      0.599      0.565      0.558        0.558           -0.094              0.547              0.563        NaN                    -0.155                     0.045
+               LiTraj (DFT)  Li 1681         0.498      0.569      0.593      0.600      0.598      0.592        0.589            0.247              0.584              0.586      1.184                    -0.018                     0.011
+                        set ion  full_k1  full_k2  full_k3  full_k4  full_k6  full_kall  full_2nd_only  full_R2  full_all_minus_k2_lo95  full_all_minus_k2_hi95
+       UMA final (held-out)   K    0.666    0.720    0.731    0.733    0.732      0.732          0.648    0.810                  -0.021                   0.032
+       UMA final (held-out)  Li    0.762    0.765    0.756    0.746    0.739      0.738          0.668      NaN                  -0.060                   0.009
+       UMA final (held-out)  Mg    0.728    0.750    0.759    0.777    0.780      0.780          0.669    0.425                   0.007                   0.055
+       UMA final (held-out)  Na    0.807    0.799    0.786    0.788    0.791      0.791          0.685      NaN                  -0.024                   0.011
+UMA discovery (authors KRA)   K    0.763    0.803    0.823    0.836    0.835      0.835          0.726    0.567                   0.001                   0.066
+UMA discovery (authors KRA)  Li    0.760    0.747    0.749    0.744    0.744      0.744          0.662      NaN                  -0.021                   0.015
+UMA discovery (authors KRA)  Mg    0.537    0.556    0.567    0.541    0.499      0.499          0.567      NaN                  -0.266                   0.084
+UMA discovery (authors KRA)  Na    0.598    0.633    0.624    0.595    0.590      0.590          0.495      NaN                  -0.135                   0.042
+               LiTraj (DFT)  Li    0.611    0.621    0.627    0.626    0.620      0.617          0.623      NaN                  -0.016                   0.009

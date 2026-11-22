@@ -1,0 +1,7 @@
+{
+ "n paths": 3179,
+ "paths missing atoms with +-1 images": 536,
+ "min distance missing atom to any grid point (lower bound, A)": 2.8349079139428772,
+ "max |ESB_full - ESB_pm1|": 0.0074992270444624864,
+ "spearman(ESB_pm1, ESB_full)": 0.9999999129706728
+}

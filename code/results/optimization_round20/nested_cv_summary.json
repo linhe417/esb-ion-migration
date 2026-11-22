@@ -1,0 +1,50 @@
+{
+  "posthoc": true,
+  "folds": 5,
+  "paths": 1660,
+  "materials": 856,
+  "metrics": {
+    "C2": {
+      "spearman": 0.6419762918859084,
+      "macro_AP": 78.2719293543885,
+      "MAE_eV": 0.3315566940339566
+    },
+    "Delta_d": {
+      "spearman": 0.6205432892134676,
+      "macro_AP": 76.94039385948938,
+      "MAE_eV": 0.36381671155680667
+    }
+  },
+  "differences": {
+    "rho_C2_minus_D": 0.02143300267244086,
+    "rho_CI95": [
+      -0.007312137240062718,
+      0.05132395574140046
+    ],
+    "AP_C2_minus_D": 1.3315354948991285,
+    "AP_CI95": [
+      -0.8040411675518683,
+      3.416195776952462
+    ],
+    "MAE_C2_minus_D_eV": -0.03226001752285007,
+    "MAE_CI95": [
+      -0.047566252304651314,
+      -0.01658775391794819
+    ]
+  },
+  "selection_frequencies": {
+    "C2": {
+      "C2__ref-nearest_mean__rho-1__p-2__lam-0p03__path-straight": 1,
+      "C2__ref-pooled_mean__rho-2p5__p-2__lam-0p3__path-connected": 1,
+      "C2__ref-nearest_mean__rho-1p5__p-2__lam-0p3__path-straight": 1,
+      "C2__ref-nearest_mean__rho-1p5__p-2__lam-0p03__path-straight": 1,
+      "C2__ref-pooled_mean__rho-2p5__p-2__lam-0p1__path-connected": 1
+    },
+    "Delta_d": {
+      "D__cut-1__ref-nearest_mean__agg-max__path-straight": 2,
+      "D__cut-1p15__ref-nearest_mean__agg-max__path-connected": 1,
+      "D__cut-0p85__ref-nearest_mean__agg-top2_mean__path-connected": 1,
+      "D__cut-1__ref-nearest_mean__agg-top2_mean__path-straight": 1
+    }
+  }
+}

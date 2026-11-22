@@ -1,0 +1,204 @@
+[
+ {
+  "id": "d5_p",
+  "kind": "dope_parent",
+  "g": 5
+ },
+ {
+  "id": "d5_t1",
+  "kind": "dope_target",
+  "g": 5,
+  "parent": "d5_p",
+  "n_atoms": 171
+ },
+ {
+  "id": "d5_t2",
+  "kind": "dope_target",
+  "g": 5,
+  "parent": "d5_p",
+  "n_atoms": 174
+ },
+ {
+  "id": "d5_t3",
+  "kind": "dope_target",
+  "g": 5,
+  "parent": "d5_p",
+  "n_atoms": 180
+ },
+ {
+  "id": "d10_p",
+  "kind": "dope_parent",
+  "g": 10
+ },
+ {
+  "id": "d10_t1",
+  "kind": "dope_target",
+  "g": 10,
+  "parent": "d10_p",
+  "n_atoms": 144
+ },
+ {
+  "id": "d10_t2",
+  "kind": "dope_target",
+  "g": 10,
+  "parent": "d10_p",
+  "n_atoms": 144
+ },
+ {
+  "id": "d10_t3",
+  "kind": "dope_target",
+  "g": 10,
+  "parent": "d10_p",
+  "n_atoms": 144
+ },
+ {
+  "id": "d12_p",
+  "kind": "dope_parent",
+  "g": 12
+ },
+ {
+  "id": "d12_t1",
+  "kind": "dope_target",
+  "g": 12,
+  "parent": "d12_p",
+  "n_atoms": 112
+ },
+ {
+  "id": "d12_t2",
+  "kind": "dope_target",
+  "g": 12,
+  "parent": "d12_p",
+  "n_atoms": 112
+ },
+ {
+  "id": "d138_p",
+  "kind": "dope_parent",
+  "g": 138
+ },
+ {
+  "id": "d138_t1",
+  "kind": "dope_target",
+  "g": 138,
+  "parent": "d138_p",
+  "n_atoms": 180
+ },
+ {
+  "id": "d138_t2",
+  "kind": "dope_target",
+  "g": 138,
+  "parent": "d138_p",
+  "n_atoms": 180
+ },
+ {
+  "id": "xusm-27_0",
+  "kind": "disorder",
+  "mid": "usm-27",
+  "k": 0,
+  "n_atoms": 130
+ },
+ {
+  "id": "xusm-27_1",
+  "kind": "disorder",
+  "mid": "usm-27",
+  "k": 1,
+  "n_atoms": 130
+ },
+ {
+  "id": "xusm-27_2",
+  "kind": "disorder",
+  "mid": "usm-27",
+  "k": 2,
+  "n_atoms": 130
+ },
+ {
+  "id": "xusm-27_3",
+  "kind": "disorder",
+  "mid": "usm-27",
+  "k": 3,
+  "n_atoms": 130
+ },
+ {
+  "id": "xusm-71_0",
+  "kind": "disorder",
+  "mid": "usm-71",
+  "k": 0,
+  "n_atoms": 183
+ },
+ {
+  "id": "xusm-71_1",
+  "kind": "disorder",
+  "mid": "usm-71",
+  "k": 1,
+  "n_atoms": 183
+ },
+ {
+  "id": "xusm-71_2",
+  "kind": "disorder",
+  "mid": "usm-71",
+  "k": 2,
+  "n_atoms": 183
+ },
+ {
+  "id": "xusm-71_3",
+  "kind": "disorder",
+  "mid": "usm-71",
+  "k": 3,
+  "n_atoms": 183
+ },
+ {
+  "id": "xusm-16_0",
+  "kind": "disorder",
+  "mid": "usm-16",
+  "k": 0,
+  "n_atoms": 180
+ },
+ {
+  "id": "xusm-16_1",
+  "kind": "disorder",
+  "mid": "usm-16",
+  "k": 1,
+  "n_atoms": 180
+ },
+ {
+  "id": "xusm-16_2",
+  "kind": "disorder",
+  "mid": "usm-16",
+  "k": 2,
+  "n_atoms": 180
+ },
+ {
+  "id": "xusm-16_3",
+  "kind": "disorder",
+  "mid": "usm-16",
+  "k": 3,
+  "n_atoms": 180
+ },
+ {
+  "id": "xusm-81_0",
+  "kind": "disorder",
+  "mid": "usm-81",
+  "k": 0,
+  "n_atoms": 196
+ },
+ {
+  "id": "xusm-81_1",
+  "kind": "disorder",
+  "mid": "usm-81",
+  "k": 1,
+  "n_atoms": 196
+ },
+ {
+  "id": "xusm-81_2",
+  "kind": "disorder",
+  "mid": "usm-81",
+  "k": 2,
+  "n_atoms": 196
+ },
+ {
+  "id": "xusm-81_3",
+  "kind": "disorder",
+  "mid": "usm-81",
+  "k": 3,
+  "n_atoms": 196
+ }
+]

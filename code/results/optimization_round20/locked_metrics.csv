@@ -1,0 +1,17 @@
+split,method,column,paths,materials,spearman,macro_AP
+train,optimized_C2,C2__ref-nearest_mean__rho-2p5__p-2__lam-0p1__path-independent,1203,599,0.6648496833548656,78.36272813100632
+train,optimized_Delta_d,D__cut-0p85__ref-nearest_mean__agg-max__path-connected,1203,599,0.6618459117517068,80.21058587863432
+train,frozen_C2_round19,frozen_C2,1203,599,0.629494810135815,75.58653617421155
+train,frozen_Delta_d_grid_round19,frozen_D_grid,1203,599,0.5251986313286551,72.18582558862904
+val,optimized_C2,C2__ref-nearest_mean__rho-2p5__p-2__lam-0p1__path-independent,241,124,0.6863387743904531,80.14197527253927
+val,optimized_Delta_d,D__cut-0p85__ref-nearest_mean__agg-max__path-connected,241,124,0.6691360035664073,79.09728911625113
+val,frozen_C2_round19,frozen_C2,241,124,0.6730273310243134,79.34357991441678
+val,frozen_Delta_d_grid_round19,frozen_D_grid,241,124,0.5510656356092042,73.17470049288539
+test,optimized_C2,C2__ref-nearest_mean__rho-2p5__p-2__lam-0p1__path-independent,216,133,0.7356541516331462,83.88139448716807
+test,optimized_Delta_d,D__cut-0p85__ref-nearest_mean__agg-max__path-connected,216,133,0.6816775622477048,79.2327090346684
+test,frozen_C2_round19,frozen_C2,216,133,0.7126317293609116,77.75160739870401
+test,frozen_Delta_d_grid_round19,frozen_D_grid,216,133,0.7005941961680896,80.64808840518066
+all,optimized_C2,C2__ref-nearest_mean__rho-2p5__p-2__lam-0p1__path-independent,1660,856,0.6796090476329076,79.13718162361872
+all,optimized_Delta_d,D__cut-0p85__ref-nearest_mean__agg-max__path-connected,1660,856,0.6670931079612161,79.96413900408845
+all,frozen_C2_round19,frozen_C2,1660,856,0.6488667635672959,76.38463297951758
+all,frozen_Delta_d_grid_round19,frozen_D_grid,1660,856,0.5529648789500502,73.22075169915792

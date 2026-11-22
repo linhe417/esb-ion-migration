@@ -1,0 +1,3 @@
+column,paths,spearman_vs_Ea_KRA,macro_AUCPR_low_lt_0.5eV,chosen_as_author_path_dd
+"dd(TS_d),all",1216,0.7305424050249901,79.18963105304803,True
+distance_deviation-TS,1216,0.6868940144465955,76.68666873502966,False

@@ -1,0 +1,13 @@
+{
+ "jobs": [
+  {
+   "name": "235207",
+   "seed": 17,
+   "cif": "experiments/dd_round10/cif/235207_s17.cif",
+   "formula": "Li22Al2Sn3S20",
+   "n_atoms": 94,
+   "n_Li": 44
+  }
+ ],
+ "note": "timing probe: smallest seed-17 cell"
+}

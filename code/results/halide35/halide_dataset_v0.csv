@@ -1,0 +1,81 @@
+formula,sigma_S_cm,log10_sigma,temperature,synthesis,space_group,doi,verification,level,source,cif,mp_local
+Li3ScCl6,0.00302,-2.5199930570428495,RT,co-melting (annealed),C2/m,10.1021/jacs.0c00134,full text (JACS 2020 p.3),full,literature,,"mp-1111284,mp-686004"
+Li3HoCl6,0.00029,-3.537602002101044,RT,co-melting 650 C 24 h (annealed),P-3m1,10.1002/aenm.202103921,full text (AEM 2022),full,literature,,
+Li3YBr6,0.003,-2.5228787452803374,RT,not stated in review,C2/m,"10.1021/acs.accounts.0c00762 (review, cites Asano 2018)",full text review; Asano 2018 abstract-level value 1.7e-3 conflicts,review,literature,,mp-1147619
+Li3YCl6,0.00051,-3.2924298239020637,RT,ball-milled (Asano 2018; annealing lowers it),P-3m1,10.1002/adma.201803075,review full text + 2 search sources,review,literature,,
+Li3ErI6,0.00065,-3.1870866433571443,RT,not stated in review,C2/m,"10.1021/acs.accounts.0c00762 (review, ref 23)",full text review,review,literature,,
+Li3ErCl6,0.00033,-3.4814860601221125,RT,not stated in review,P-3m1,"10.1021/acs.accounts.0c00762 (review, ref 23)",full text review,review,literature,,mp-676361
+Li3AlF6,4.4e-08,-7.356547323513813,RT,bulk,C2/c,"10.1021/acs.accounts.0c00762 (review, ref 20)",full text review; conflicts with local DB,review,literature,,"mp-1111291,mp-15254,mp-556020"
+Li2ZrCl6,0.00081,-3.0915149811213505,RT,ball-milled (hcp alpha phase),P-3m1,10.1038/s41467-021-24697-2,abstract (2 search sources); route from Zhong/Ceder 2024 arXiv,abstract,literature,,
+Li2ZrCl6,5.7e-06,-5.2441251443275085,30 C,conventional heat treatment (ccp monoclinic),C2/m,10.1002/aenm.202003190,search summary of Kwak 2021 AEM; DOI to verify,search,literature,,
+Li3InCl6,0.00204,-2.6903698325741012,RT (DB),unknown,C2/m ,10.1002/anie.201909805,local DB obelix,db,unified_db,data/processed/unified/structures/de5.cif,"mp-676109,mp-1111288"
+Li3YBr6,0.0019200000000000003,-2.7166987712964503,RT (DB),unknown,C2/m ,10.1002/adma.201803075,local DB obelix,db,unified_db,data/processed/unified/structures/elz.cif,mp-1147619
+LiAlCl4,1e-06,-6.0,RT (DB),unknown,P21/c,10.1149/1.2133238,local DB obelix,db,unified_db,data/processed/unified/structures/p81.cif,mp-22983
+LiGaBr4,7.000000000000002e-06,-5.154901959985743,RT (DB),unknown,P21/c,10.1016/s0167-2738(00)00491-4,local DB obelix,db,unified_db,data/processed/unified/structures/be9.cif,mp-28326
+Li3AlF6,5e-07,-6.301029995663981,RT (DB),unknown,C2/c,10.1149/2.012206eel,local DB obelix,db,unified_db,data/processed/unified/structures/l9v.cif,"mp-1111291,mp-15254,mp-556020"
+Li3ErI6,0.0006500000000000002,-3.1870866433571443,RT (DB),unknown,C2/c,10.1021/acsaem.0c00147,local DB obelix,db,unified_db,data/processed/unified/structures/9wf.cif,
+Li2MgBr4,7.800000000000007e-10,-9.10790539730952,RT (DB),unknown,Cmmm ,10.1002/chin.198639014|10.1149/1.2108704,local DB obelix,db,unified_db,,"mp-29009,mp-1222739"
+Li3YCl6,0.0005390000000000001,-3.2684112348132612,RT (DB),unknown,P-3m1,10.1002/adma.201803075,local DB obelix,db,unified_db,data/processed/unified/structures/ei3.cif,
+Li2VCl4,6.949999999999997e-06,-5.158015195409886,RT (DB),unknown,F-43m,10.1016/0167-2738(83)90223-0,local DB obelix,db,unified_db,data/processed/unified/structures/yav.cif,
+Li2MnCl4,4.789999999999995e-06,-5.319664486585437,RT (DB),unknown,Fd-3m,10.1016/0167-2738(83)90223-0,local DB obelix,db,unified_db,data/processed/unified/structures/bjw.cif,
+Li2MgCl4,6.239999999999996e-07,-6.204815410317576,RT (DB),unknown,Fd-3m,10.1016/0167-2738(83)90223-0,local DB obelix,db,unified_db,data/processed/unified/structures/dvn.cif,mp-38684
+Li2CdCl4,5.799999999999995e-07,-6.236572006437063,RT (DB),unknown,Fd-3m,10.1016/0025-5408(81)90142-2,local DB obelix,db,unified_db,,mp-38008
+LiI,2.8000000000000012e-08,-7.552841968657781,RT (DB),unknown,,10.1016/0167-2738(81)90020-5,local DB liion,db,unified_db,,"mp-570935,mp-568273"
+Li6FeCl8,2.200000000000002e-06,-5.657577319177793,RT (DB),unknown,,10.1002/zaac.19875531020,local DB liion,db,unified_db,,
+Li6NiCl8,1.67e-06,-5.777283528852417,RT (DB),unknown,,10.1002/zaac.19875531020,local DB liion,db,unified_db,,
+Li6CoCl8,4.8899999999999955e-06,-5.31069114087638,RT (DB),unknown,,10.1002/zaac.19875531020,local DB liion,db,unified_db,,
+Li6CoCl8,3.3400000000000005e-05,-4.476253533188435,RT (DB),unknown,,10.1002/zaac.19875531020,local DB liion,db,unified_db,,
+Li6NiCl8,0.018899999999999997,-1.723538195826756,RT (DB),unknown,,10.1002/zaac.19875531020,local DB liion,db,unified_db,,
+Li6FeCl8,1.5500000000000013e-06,-5.809668301829708,RT (DB),unknown,,10.1002/zaac.19875531020,local DB liion,db,unified_db,,
+Li6FeCl8,0.005690000000000002,-2.2448877336049287,RT (DB),unknown,,10.1002/zaac.19875531020,local DB liion,db,unified_db,,
+LiF,7.750000000000005e-09,-8.11069829749369,RT (DB),unknown,,,local DB liion,db,unified_db,,mp-1185301
+LiF,2.6499999999999948e-09,-8.576754126063193,RT (DB),unknown,,,local DB liion,db,unified_db,,mp-1185301
+LiF,1.0700000000000002e-09,-8.97061622231479,RT (DB),unknown,,,local DB liion,db,unified_db,,mp-1185301
+LiF,1.8499999999999998e-10,-9.732828271596986,RT (DB),unknown,,10.1023/a:1006564921011,local DB liion,db,unified_db,,mp-1185301
+LiF,1.4100000000000021e-11,-10.85078088734462,RT (DB),unknown,,10.1023/a:1006564921011,local DB liion,db,unified_db,,mp-1185301
+LiF,5.700000000000001e-13,-12.244125144327509,RT (DB),unknown,,10.1023/a:1006564921011,local DB liion,db,unified_db,,mp-1185301
+Li6FeCl8,8.969999999999992e-08,-7.047207556955908,RT (DB),unknown,,10.1002/zaac.19875531020,local DB liion,db,unified_db,,
+Li6NiCl8,2.689999999999998e-10,-9.570247719997592,RT (DB),unknown,,10.1002/zaac.19875531020,local DB liion,db,unified_db,,
+Li6CoCl8,1.510000000000001e-06,-5.82102305270683,RT (DB),unknown,,10.1002/zaac.19875531020,local DB liion,db,unified_db,,
+LiF,1.1800000000000015e-14,-13.928117992693874,RT (DB),unknown,,,local DB liion,db,unified_db,,mp-1185301
+Li3InCl6,0.00204,-2.6903698325741012,RT (DB),unknown,,10.1002/anie.201909805,local DB mchaffie,db,unified_db,,"mp-676109,mp-1111288"
+Li3YBr6,0.004090000000000001,-2.388276691992658,RT (DB),unknown,,10.1021/acs.chemmater.0c04352,local DB mchaffie,db,unified_db,,mp-1147619
+Li3YBr6,0.0012799999999999999,-2.8927900303521317,RT (DB),unknown,,10.1021/acs.chemmater.0c04352,local DB mchaffie,db,unified_db,,mp-1147619
+Li3YCl6,4.7499999999999976e-05,-4.323306390375134,RT (DB),unknown,,10.1021/acs.chemmater.0c04352,local DB mchaffie,db,unified_db,,
+Li3YCl6,6.339999999999997e-05,-4.1979107421182675,RT (DB),unknown,,10.1021/acs.chemmater.0c04352,local DB mchaffie,db,unified_db,,
+LiAlCl4,1e-06,-6.0,RT (DB),unknown,,10.1149/1.2133238,local DB mchaffie,db,unified_db,,mp-22983
+Li3ErCl6,0.00033000000000000005,-3.4814860601221125,RT (DB),unknown,,10.1016/j.isci.2019.05.036,local DB mchaffie,db,unified_db,,mp-676361
+LiGaBr4,7.000000000000002e-06,-5.154901959985743,RT (DB),unknown,,10.1016/s0167-2738(00)00491-4,local DB mchaffie,db,unified_db,,mp-28326
+Li2MnCl4,4.789999999999995e-06,-5.319664486585437,RT (DB),unknown,,10.1016/0167-2738(83)90223-0,local DB mchaffie,db,unified_db,,
+Li6FeCl8,1.8100000000000003e-08,-7.7423214251308154,RT (DB),unknown,,10.1002/zaac.19875531020,local DB mchaffie,db,unified_db,,
+Li2MgBr4,7.800000000000007e-10,-9.10790539730952,RT (DB),unknown,,10.1149/1.2108704,local DB mchaffie,db,unified_db,,"mp-29009,mp-1222739"
+Li2MgCl4,6.239999999999996e-07,-6.204815410317576,RT (DB),unknown,,10.1016/0167-2738(83)90223-0,local DB mchaffie,db,unified_db,,mp-38684
+Li2CdCl4,8.799999999999992e-07,-6.055517327849832,RT (DB),unknown,,10.1016/0025-5408(81)90142-2,local DB mchaffie,db,unified_db,,mp-38008
+Li2VCl4,6.949999999999997e-06,-5.158015195409886,RT (DB),unknown,,10.1016/0167-2738(83)90223-0,local DB mchaffie,db,unified_db,,
+Li3AlF6,4.7000000000000054e-12,-11.327902142064282,RT (DB),unknown,,10.1149/2.012206eel,local DB mchaffie,db,unified_db,,"mp-1111291,mp-15254,mp-556020"
+Li3InCl6,0.00204,-2.6903698325741012,RT (DB),unknown,,10.1002/anie.201909805,local DB mchaffie,db,unified_db,,"mp-676109,mp-1111288"
+Li3InCl6,0.00047000000000000004,-3.3279021420642825,RT (DB),unknown,,10.1021/acs.chemmater.1c01348,local DB mchaffie,db,unified_db,,"mp-676109,mp-1111288"
+Li6CoCl8,4.600000000000002e-09,-8.337242168318426,RT (DB),unknown,,10.1002/zaac.19875531020,local DB mchaffie,db,unified_db,,
+Li2CrCl4,5.660000000000006e-13,-12.247183568811728,RT (DB),unknown,,10.1016/0022-4596(88)90301-5,local DB mchaffie,db,unified_db,,
+Li2ZnI4,4.000000000000001e-08,-7.3979400086720375,RT (DB),unknown,,10.1016/j.ssi.2007.10.018,local DB mchaffie,db,unified_db,,mp-23497
+LiI,1e-07,-7.0,RT (DB),unknown,,10.1149/1.2403248,local DB mchaffie,db,unified_db,,"mp-570935,mp-568273"
+Li3InCl6,0.00204,-2.6903698325741012,RT (DB),unknown,C2/m,10.1002/anie.201909805,local DB laskowski,db,unified_db,,"mp-676109,mp-1111288"
+Li3InBr6,0.0009039999999999999,-3.0438315695246367,RT (DB),unknown,C2/m,10.1016/s0167-2738(00)00491-4,local DB laskowski,db,unified_db,,"mp-1120720,mp-1147621"
+Li3YBr6,0.0019200000000000003,-2.7166987712964503,RT (DB),unknown,C2/m,10.1002/adma.201803075,local DB laskowski,db,unified_db,,mp-1147619
+LiGaBr4,7.000000000000002e-06,-5.154901959985743,RT (DB),unknown,P21/c,10.1016/s0167-2738(00)00491-4,local DB laskowski,db,unified_db,,mp-28326
+LiAlCl4,1e-06,-6.0,RT (DB),unknown,P21/c,10.1149/1.2133238,local DB laskowski,db,unified_db,,mp-22983
+Li3AlF6,5e-07,-6.301029995663981,RT (DB),unknown,C2/c,10.1149/2.012206eel,local DB laskowski,db,unified_db,,"mp-1111291,mp-15254,mp-556020"
+Li3ErI6,9.919999999999996e-05,-4.0034883278458215,RT (DB),unknown,C2/c,10.26434/chemrxiv.11627451,local DB laskowski,db,unified_db,,
+Li2ZnI4,4.000000000000001e-08,-7.3979400086720375,RT (DB),unknown,Pnma,10.1016/j.ssi.2007.10.018,local DB laskowski,db,unified_db,,mp-23497
+Li2MgBr4,7.800000000000007e-10,-9.10790539730952,RT (DB),unknown,Cmmm,10.1002/chin.198639014,local DB laskowski,db,unified_db,,"mp-29009,mp-1222739"
+Li3YCl6,0.0005390000000000001,-3.2684112348132612,RT (DB),unknown,P3̅m1,10.1002/adma.201803075,local DB laskowski,db,unified_db,,
+Li3ErCl6,0.00033000000000000005,-3.4814860601221125,RT (DB),unknown,P3̅m1,10.1016/j.isci.2019.05.036,local DB laskowski,db,unified_db,,mp-676361
+Li2VCl4,6.949999999999997e-06,-5.158015195409886,RT (DB),unknown,F4̅3m,10.1016/0167-2738(83)90223-0,local DB laskowski,db,unified_db,,
+LiI,1e-07,-7.0,RT (DB),unknown,Fm3̅m,10.1149/1.2403248,local DB laskowski,db,unified_db,,"mp-570935,mp-568273"
+Li2MnCl4,4.789999999999995e-06,-5.319664486585437,RT (DB),unknown,Fd3̅m,10.1016/0167-2738(83)90223-0,local DB laskowski,db,unified_db,,
+LiCdCl4,5.799999999999995e-07,-6.236572006437063,RT (DB),unknown,Fd3̅m,10.1016/0025-5408(81)90142-2,local DB laskowski,db,unified_db,,
+Li3InBr6,0.0001769999999999999,-3.7520267336381936,RT (DB),unknown,,10.1016/j.ssi.2008.02.012,local DB laskowski,db,unified_db,,"mp-1120720,mp-1147621"
+Li3In(Br2Cl)2,7.579999999999998e-06,-5.120330794367947,RT (DB),unknown,,10.1016/j.ssi.2008.02.012,local DB laskowski,db,unified_db,,
+Li3In(BrCl2)2,6.890000000000004e-08,-7.161780778092374,RT (DB),unknown,,10.1016/j.ssi.2008.02.012,local DB laskowski,db,unified_db,,
+LiI,3.069999999999997e-07,-6.512861624522814,RT (DB),unknown,,10.1149/1.2408351,local DB laskowski,db,unified_db,,"mp-570935,mp-568273"
+LiI,2.7399999999999997e-08,-7.562249437179612,RT (DB),unknown,,10.1016/0167-2738(83)90219-9,local DB laskowski,db,unified_db,,"mp-570935,mp-568273"

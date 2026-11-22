@@ -1,0 +1,20 @@
+{
+  "completed": true,
+  "paths": 1758,
+  "final_paths": 1180,
+  "matched_development_paths": 578,
+  "independent_external_validation": false,
+  "geometry_wall_seconds_sum": 260.2146488271028,
+  "seconds_per_path_median": 0.14341668700217264,
+  "framework_gap_median_A": 0.043074011530438244,
+  "framework_gap_max_A": 0.0911165120645858,
+  "straight_to_path_reduction_median_A": 0.21791905656478683,
+  "no_fitted_parameters": true,
+  "code_and_input_hashes": {
+    "~/Desktop/\u9ad8\u9891\u91cf\u5316\u7b56\u7565\u5b9e\u4e60\u751f\u7b14\u8bd5\u9898\u90d1\u6797\u548c/delta_path_optimization17/PROTOCOL.md": "d6314a8639a004f7b3a65f0312e35f53a91c5be2ca2fdf501e6984bce2e96c21",
+    "~/Desktop/\u9ad8\u9891\u91cf\u5316\u7b56\u7565\u5b9e\u4e60\u751f\u7b14\u8bd5\u9898\u90d1\u6797\u548c/delta_path_optimization17/compute.py": "480fa38d6f7af1ebac79cef1b71df0816cbb29aefb2694d4a6792b2452c96170",
+    "~/Desktop/\u9ad8\u9891\u91cf\u5316\u7b56\u7565\u5b9e\u4e60\u751f\u7b14\u8bd5\u9898\u90d1\u6797\u548c/delta_path_optimization17/evaluate.py": "81007d77c13b33e19c7476d03db92525cfc009623c091f1cf6b213399742d4c9",
+    "~/Desktop/\u9ad8\u9891\u91cf\u5316\u7b56\u7565\u5b9e\u4e60\u751f\u7b14\u8bd5\u9898\u90d1\u6797\u548c/delta_path_optimization17/checks.json": "163ce8e387713ad4e0e27cc84070384fdfbd0124ebbcd79888f5e776ea83043c",
+    "~/Desktop/\u9ad8\u9891\u91cf\u5316\u7b56\u7565\u5b9e\u4e60\u751f\u7b14\u8bd5\u9898\u90d1\u6797\u548c/delta_path_optimization17/features.csv": "ae0403ed4d27b55bd1733c0a569ae9ef6615a4e080830969c33a139121fb4c28"
+  }
+}

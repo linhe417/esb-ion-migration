@@ -1,0 +1,17 @@
+{
+ "level": 0.975,
+ "verdict": {
+  "P3 pinch energy": {
+   "w": 0.5,
+   "n_pos": 0,
+   "n_neg": 0,
+   "supported": false
+  },
+  "P1 barrier width": {
+   "w": -0.1,
+   "n_pos": 0,
+   "n_neg": 1,
+   "supported": false
+  }
+ }
+}

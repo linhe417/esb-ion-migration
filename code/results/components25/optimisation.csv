@@ -1,0 +1,4 @@
+set,v1.0,in-sample best,in-sample best params,fair estimate,fair estimate params,v1.0 on the same folds
+UMA-final,0.7539891070171032,0.7667737583039721,"ρ=1.5 Å, λ=0.03, straight path",0.7473382409832617,"tuned on UMA dev: ρ=1.0 Å, λ=0.01, optimised path",
+LiTraj,0.6172651095581339,0.6565069693412448,"ρ=1.5 Å, λ=0, optimised path",0.6408294934626028,"5-fold CV; chosen: ρ=1.0 Å, λ=0, optimised path; ρ=1.5 Å, λ=0, optimised path; ρ=1.5 Å, λ=0.01, optimised path",0.6149550820523785
+Lit,0.41949633742645465,0.48589068853988693,"ρ=1.0 Å, λ=0, optimised path",0.3940742800891693,"5-fold CV; chosen: ρ=1.0 Å, λ=0, optimised path",0.3591082781608523

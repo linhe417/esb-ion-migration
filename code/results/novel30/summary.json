@@ -1,0 +1,12 @@
+{
+ "level": 0.95,
+ "verdict": {
+  "I1": {
+   "w": NaN,
+   "n_pos": 2,
+   "n_neg": 0,
+   "supported": true,
+   "supported with all-22 Bonferroni": true
+  }
+ }
+}

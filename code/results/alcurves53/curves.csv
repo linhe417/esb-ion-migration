@@ -1,0 +1,2593 @@
+pool,strategy,n,found,seed
+P1 LiTraj,random order (mean of 200),20,0.012419354838709686,-1
+P1 LiTraj,random order (mean of 200),40,0.02442204301075275,-1
+P1 LiTraj,random order (mean of 200),60,0.03653225806451619,-1
+P1 LiTraj,random order (mean of 200),80,0.048548387096774254,-1
+P1 LiTraj,random order (mean of 200),100,0.060067204301075296,-1
+P1 LiTraj,random order (mean of 200),120,0.07224462365591403,-1
+P1 LiTraj,random order (mean of 200),140,0.0845161290322581,-1
+P1 LiTraj,random order (mean of 200),160,0.0964516129032258,-1
+P1 LiTraj,random order (mean of 200),180,0.10834677419354838,-1
+P1 LiTraj,random order (mean of 200),200,0.11978494623655911,-1
+P1 LiTraj,random order (mean of 200),220,0.13196236559139782,-1
+P1 LiTraj,random order (mean of 200),240,0.14443548387096772,-1
+P1 LiTraj,random order (mean of 200),260,0.15630376344086025,-1
+P1 LiTraj,random order (mean of 200),280,0.16815860215053763,-1
+P1 LiTraj,random order (mean of 200),300,0.17990591397849454,-1
+P1 LiTraj,random order (mean of 200),320,0.19209677419354826,-1
+P1 LiTraj,random order (mean of 200),340,0.20408602150537622,-1
+P1 LiTraj,random order (mean of 200),360,0.21552419354838714,-1
+P1 LiTraj,random order (mean of 200),380,0.22741935483870945,-1
+P1 LiTraj,random order (mean of 200),400,0.23889784946236564,-1
+P1 LiTraj,random order (mean of 200),420,0.25091397849462355,-1
+P1 LiTraj,random order (mean of 200),440,0.26313172043010735,-1
+P1 LiTraj,random order (mean of 200),460,0.2746908602150535,-1
+P1 LiTraj,random order (mean of 200),480,0.286505376344086,-1
+P1 LiTraj,random order (mean of 200),500,0.29818548387096777,-1
+P1 LiTraj,random order (mean of 200),520,0.3100672043010753,-1
+P1 LiTraj,random order (mean of 200),540,0.3223924731182794,-1
+P1 LiTraj,random order (mean of 200),560,0.3341935483870968,-1
+P1 LiTraj,random order (mean of 200),580,0.3456854838709676,-1
+P1 LiTraj,random order (mean of 200),600,0.35716397849462356,-1
+P1 LiTraj,random order (mean of 200),620,0.369045698924731,-1
+P1 LiTraj,random order (mean of 200),640,0.38169354838709685,-1
+P1 LiTraj,random order (mean of 200),660,0.3933198924731181,-1
+P1 LiTraj,random order (mean of 200),680,0.40567204301075255,-1
+P1 LiTraj,random order (mean of 200),700,0.4179301075268817,-1
+P1 LiTraj,random order (mean of 200),720,0.429690860215054,-1
+P1 LiTraj,random order (mean of 200),740,0.4423790322580643,-1
+P1 LiTraj,random order (mean of 200),760,0.45431451612903195,-1
+P1 LiTraj,random order (mean of 200),780,0.4660887096774192,-1
+P1 LiTraj,random order (mean of 200),800,0.4786693548387096,-1
+P1 LiTraj,random order (mean of 200),820,0.49112903225806465,-1
+P1 LiTraj,random order (mean of 200),840,0.5037365591397851,-1
+P1 LiTraj,random order (mean of 200),860,0.5158467741935483,-1
+P1 LiTraj,random order (mean of 200),880,0.5272580645161292,-1
+P1 LiTraj,random order (mean of 200),900,0.5388709677419355,-1
+P1 LiTraj,random order (mean of 200),920,0.5508602150537634,-1
+P1 LiTraj,random order (mean of 200),940,0.5626344086021507,-1
+P1 LiTraj,random order (mean of 200),960,0.5748790322580646,-1
+P1 LiTraj,random order (mean of 200),980,0.5864247311827959,-1
+P1 LiTraj,random order (mean of 200),1000,0.5983602150537637,-1
+P1 LiTraj,random order (mean of 200),1020,0.6096370967741942,-1
+P1 LiTraj,random order (mean of 200),1040,0.6219354838709678,-1
+P1 LiTraj,random order (mean of 200),1060,0.6340994623655909,-1
+P1 LiTraj,random order (mean of 200),1080,0.6453494623655917,-1
+P1 LiTraj,random order (mean of 200),1100,0.657123655913978,-1
+P1 LiTraj,random order (mean of 200),1120,0.6685887096774193,-1
+P1 LiTraj,random order (mean of 200),1140,0.6811962365591401,-1
+P1 LiTraj,random order (mean of 200),1160,0.6929301075268819,-1
+P1 LiTraj,random order (mean of 200),1180,0.7045698924731183,-1
+P1 LiTraj,random order (mean of 200),1200,0.7156720430107528,-1
+P1 LiTraj,random order (mean of 200),1220,0.7275672043010749,-1
+P1 LiTraj,random order (mean of 200),1240,0.7394892473118275,-1
+P1 LiTraj,random order (mean of 200),1260,0.7510483870967741,-1
+P1 LiTraj,random order (mean of 200),1280,0.7627956989247322,-1
+P1 LiTraj,random order (mean of 200),1300,0.7740860215053762,-1
+P1 LiTraj,random order (mean of 200),1320,0.7852688172043014,-1
+P1 LiTraj,random order (mean of 200),1340,0.7972446236559143,-1
+P1 LiTraj,random order (mean of 200),1360,0.8090188172043008,-1
+P1 LiTraj,random order (mean of 200),1380,0.8207930107526881,-1
+P1 LiTraj,random order (mean of 200),1400,0.8324865591397846,-1
+P1 LiTraj,random order (mean of 200),1420,0.8449193548387096,-1
+P1 LiTraj,random order (mean of 200),1440,0.8572983870967746,-1
+P1 LiTraj,random order (mean of 200),1460,0.8688709677419354,-1
+P1 LiTraj,random order (mean of 200),1480,0.881787634408602,-1
+P1 LiTraj,random order (mean of 200),1500,0.8932930107526882,-1
+P1 LiTraj,random order (mean of 200),1520,0.9053897849462368,-1
+P1 LiTraj,random order (mean of 200),1540,0.916908602150537,-1
+P1 LiTraj,random order (mean of 200),1560,0.9288709677419363,-1
+P1 LiTraj,random order (mean of 200),1580,0.9406182795698922,-1
+P1 LiTraj,random order (mean of 200),1600,0.9527822580645161,-1
+P1 LiTraj,random order (mean of 200),1620,0.9641666666666668,-1
+P1 LiTraj,random order (mean of 200),1640,0.975967741935482,-1
+P1 LiTraj,random order (mean of 200),1660,0.9880645161290339,-1
+P1 LiTraj,random order (mean of 200),1680,0.9994892473118284,-1
+P1 LiTraj,random order (mean of 200),1681,1.0,-1
+P1 LiTraj,hop length,20,0.03225806451612903,-1
+P1 LiTraj,hop length,40,0.06182795698924731,-1
+P1 LiTraj,hop length,60,0.08333333333333333,-1
+P1 LiTraj,hop length,80,0.11021505376344086,-1
+P1 LiTraj,hop length,100,0.13172043010752688,-1
+P1 LiTraj,hop length,120,0.1424731182795699,-1
+P1 LiTraj,hop length,140,0.16666666666666666,-1
+P1 LiTraj,hop length,160,0.18010752688172044,-1
+P1 LiTraj,hop length,180,0.1935483870967742,-1
+P1 LiTraj,hop length,200,0.20967741935483872,-1
+P1 LiTraj,hop length,220,0.22849462365591397,-1
+P1 LiTraj,hop length,240,0.24193548387096775,-1
+P1 LiTraj,hop length,260,0.25268817204301075,-1
+P1 LiTraj,hop length,280,0.26881720430107525,-1
+P1 LiTraj,hop length,300,0.27956989247311825,-1
+P1 LiTraj,hop length,320,0.3010752688172043,-1
+P1 LiTraj,hop length,340,0.3118279569892473,-1
+P1 LiTraj,hop length,360,0.3225806451612903,-1
+P1 LiTraj,hop length,380,0.33602150537634407,-1
+P1 LiTraj,hop length,400,0.34408602150537637,-1
+P1 LiTraj,hop length,420,0.34946236559139787,-1
+P1 LiTraj,hop length,440,0.3629032258064516,-1
+P1 LiTraj,hop length,460,0.3736559139784946,-1
+P1 LiTraj,hop length,480,0.3951612903225806,-1
+P1 LiTraj,hop length,500,0.4220430107526882,-1
+P1 LiTraj,hop length,520,0.4435483870967742,-1
+P1 LiTraj,hop length,540,0.4650537634408602,-1
+P1 LiTraj,hop length,560,0.49193548387096775,-1
+P1 LiTraj,hop length,580,0.5134408602150538,-1
+P1 LiTraj,hop length,600,0.5349462365591398,-1
+P1 LiTraj,hop length,620,0.5591397849462365,-1
+P1 LiTraj,hop length,640,0.5752688172043011,-1
+P1 LiTraj,hop length,660,0.5860215053763441,-1
+P1 LiTraj,hop length,680,0.6021505376344086,-1
+P1 LiTraj,hop length,700,0.6236559139784946,-1
+P1 LiTraj,hop length,720,0.6559139784946236,-1
+P1 LiTraj,hop length,740,0.6747311827956989,-1
+P1 LiTraj,hop length,760,0.7043010752688172,-1
+P1 LiTraj,hop length,780,0.7204301075268817,-1
+P1 LiTraj,hop length,800,0.7446236559139785,-1
+P1 LiTraj,hop length,820,0.7526881720430108,-1
+P1 LiTraj,hop length,840,0.7849462365591398,-1
+P1 LiTraj,hop length,860,0.7956989247311828,-1
+P1 LiTraj,hop length,880,0.8064516129032258,-1
+P1 LiTraj,hop length,900,0.8118279569892473,-1
+P1 LiTraj,hop length,920,0.8198924731182796,-1
+P1 LiTraj,hop length,940,0.8252688172043011,-1
+P1 LiTraj,hop length,960,0.8333333333333334,-1
+P1 LiTraj,hop length,980,0.8387096774193549,-1
+P1 LiTraj,hop length,1000,0.8494623655913979,-1
+P1 LiTraj,hop length,1020,0.8548387096774194,-1
+P1 LiTraj,hop length,1040,0.8602150537634409,-1
+P1 LiTraj,hop length,1060,0.8709677419354839,-1
+P1 LiTraj,hop length,1080,0.8817204301075269,-1
+P1 LiTraj,hop length,1100,0.8924731182795699,-1
+P1 LiTraj,hop length,1120,0.9112903225806451,-1
+P1 LiTraj,hop length,1140,0.9139784946236559,-1
+P1 LiTraj,hop length,1160,0.9301075268817204,-1
+P1 LiTraj,hop length,1180,0.9381720430107527,-1
+P1 LiTraj,hop length,1200,0.9435483870967742,-1
+P1 LiTraj,hop length,1220,0.9435483870967742,-1
+P1 LiTraj,hop length,1240,0.946236559139785,-1
+P1 LiTraj,hop length,1260,0.9489247311827957,-1
+P1 LiTraj,hop length,1280,0.9596774193548387,-1
+P1 LiTraj,hop length,1300,0.9731182795698925,-1
+P1 LiTraj,hop length,1320,0.978494623655914,-1
+P1 LiTraj,hop length,1340,0.9811827956989247,-1
+P1 LiTraj,hop length,1360,0.9811827956989247,-1
+P1 LiTraj,hop length,1380,0.989247311827957,-1
+P1 LiTraj,hop length,1400,0.9919354838709677,-1
+P1 LiTraj,hop length,1420,0.9946236559139785,-1
+P1 LiTraj,hop length,1440,0.9946236559139785,-1
+P1 LiTraj,hop length,1460,0.9946236559139785,-1
+P1 LiTraj,hop length,1480,0.9946236559139785,-1
+P1 LiTraj,hop length,1500,0.9973118279569892,-1
+P1 LiTraj,hop length,1520,0.9973118279569892,-1
+P1 LiTraj,hop length,1540,0.9973118279569892,-1
+P1 LiTraj,hop length,1560,0.9973118279569892,-1
+P1 LiTraj,hop length,1580,0.9973118279569892,-1
+P1 LiTraj,hop length,1600,0.9973118279569892,-1
+P1 LiTraj,hop length,1620,0.9973118279569892,-1
+P1 LiTraj,hop length,1640,0.9973118279569892,-1
+P1 LiTraj,hop length,1660,0.9973118279569892,-1
+P1 LiTraj,hop length,1680,1.0,-1
+P1 LiTraj,hop length,1681,1.0,-1
+P1 LiTraj,ESB order,20,0.04032258064516129,-1
+P1 LiTraj,ESB order,40,0.06720430107526881,-1
+P1 LiTraj,ESB order,60,0.09408602150537634,-1
+P1 LiTraj,ESB order,80,0.12365591397849462,-1
+P1 LiTraj,ESB order,100,0.1478494623655914,-1
+P1 LiTraj,ESB order,120,0.18010752688172044,-1
+P1 LiTraj,ESB order,140,0.1935483870967742,-1
+P1 LiTraj,ESB order,160,0.21236559139784947,-1
+P1 LiTraj,ESB order,180,0.22580645161290322,-1
+P1 LiTraj,ESB order,200,0.25,-1
+P1 LiTraj,ESB order,220,0.27956989247311825,-1
+P1 LiTraj,ESB order,240,0.30913978494623656,-1
+P1 LiTraj,ESB order,260,0.31989247311827956,-1
+P1 LiTraj,ESB order,280,0.3279569892473118,-1
+P1 LiTraj,ESB order,300,0.34139784946236557,-1
+P1 LiTraj,ESB order,320,0.3655913978494624,-1
+P1 LiTraj,ESB order,340,0.3844086021505376,-1
+P1 LiTraj,ESB order,360,0.40591397849462363,-1
+P1 LiTraj,ESB order,380,0.41935483870967744,-1
+P1 LiTraj,ESB order,400,0.44086021505376344,-1
+P1 LiTraj,ESB order,420,0.45698924731182794,-1
+P1 LiTraj,ESB order,440,0.47580645161290325,-1
+P1 LiTraj,ESB order,460,0.5,-1
+P1 LiTraj,ESB order,480,0.5295698924731183,-1
+P1 LiTraj,ESB order,500,0.5510752688172043,-1
+P1 LiTraj,ESB order,520,0.5752688172043011,-1
+P1 LiTraj,ESB order,540,0.5913978494623656,-1
+P1 LiTraj,ESB order,560,0.5967741935483871,-1
+P1 LiTraj,ESB order,580,0.6155913978494624,-1
+P1 LiTraj,ESB order,600,0.6344086021505376,-1
+P1 LiTraj,ESB order,620,0.6424731182795699,-1
+P1 LiTraj,ESB order,640,0.6612903225806451,-1
+P1 LiTraj,ESB order,660,0.6774193548387096,-1
+P1 LiTraj,ESB order,680,0.6935483870967742,-1
+P1 LiTraj,ESB order,700,0.706989247311828,-1
+P1 LiTraj,ESB order,720,0.7204301075268817,-1
+P1 LiTraj,ESB order,740,0.7365591397849462,-1
+P1 LiTraj,ESB order,760,0.7446236559139785,-1
+P1 LiTraj,ESB order,780,0.7553763440860215,-1
+P1 LiTraj,ESB order,800,0.7661290322580645,-1
+P1 LiTraj,ESB order,820,0.782258064516129,-1
+P1 LiTraj,ESB order,840,0.7876344086021505,-1
+P1 LiTraj,ESB order,860,0.7903225806451613,-1
+P1 LiTraj,ESB order,880,0.7956989247311828,-1
+P1 LiTraj,ESB order,900,0.7956989247311828,-1
+P1 LiTraj,ESB order,920,0.803763440860215,-1
+P1 LiTraj,ESB order,940,0.8225806451612904,-1
+P1 LiTraj,ESB order,960,0.8306451612903226,-1
+P1 LiTraj,ESB order,980,0.8360215053763441,-1
+P1 LiTraj,ESB order,1000,0.8521505376344086,-1
+P1 LiTraj,ESB order,1020,0.8655913978494624,-1
+P1 LiTraj,ESB order,1040,0.8817204301075269,-1
+P1 LiTraj,ESB order,1060,0.8951612903225806,-1
+P1 LiTraj,ESB order,1080,0.9086021505376344,-1
+P1 LiTraj,ESB order,1100,0.9220430107526881,-1
+P1 LiTraj,ESB order,1120,0.9381720430107527,-1
+P1 LiTraj,ESB order,1140,0.9408602150537635,-1
+P1 LiTraj,ESB order,1160,0.956989247311828,-1
+P1 LiTraj,ESB order,1180,0.967741935483871,-1
+P1 LiTraj,ESB order,1200,0.9731182795698925,-1
+P1 LiTraj,ESB order,1220,0.9811827956989247,-1
+P1 LiTraj,ESB order,1240,0.9838709677419355,-1
+P1 LiTraj,ESB order,1260,0.9919354838709677,-1
+P1 LiTraj,ESB order,1280,0.9946236559139785,-1
+P1 LiTraj,ESB order,1300,0.9973118279569892,-1
+P1 LiTraj,ESB order,1320,0.9973118279569892,-1
+P1 LiTraj,ESB order,1340,0.9973118279569892,-1
+P1 LiTraj,ESB order,1360,1.0,-1
+P1 LiTraj,ESB order,1380,1.0,-1
+P1 LiTraj,ESB order,1400,1.0,-1
+P1 LiTraj,ESB order,1420,1.0,-1
+P1 LiTraj,ESB order,1440,1.0,-1
+P1 LiTraj,ESB order,1460,1.0,-1
+P1 LiTraj,ESB order,1480,1.0,-1
+P1 LiTraj,ESB order,1500,1.0,-1
+P1 LiTraj,ESB order,1520,1.0,-1
+P1 LiTraj,ESB order,1540,1.0,-1
+P1 LiTraj,ESB order,1560,1.0,-1
+P1 LiTraj,ESB order,1580,1.0,-1
+P1 LiTraj,ESB order,1600,1.0,-1
+P1 LiTraj,ESB order,1620,1.0,-1
+P1 LiTraj,ESB order,1640,1.0,-1
+P1 LiTraj,ESB order,1660,1.0,-1
+P1 LiTraj,ESB order,1680,1.0,-1
+P1 LiTraj,ESB order,1681,1.0,-1
+P1 LiTraj,BVSE-NEB order,20,0.03225806451612903,-1
+P1 LiTraj,BVSE-NEB order,40,0.06989247311827956,-1
+P1 LiTraj,BVSE-NEB order,60,0.09946236559139784,-1
+P1 LiTraj,BVSE-NEB order,80,0.12903225806451613,-1
+P1 LiTraj,BVSE-NEB order,100,0.16129032258064516,-1
+P1 LiTraj,BVSE-NEB order,120,0.19086021505376344,-1
+P1 LiTraj,BVSE-NEB order,140,0.21505376344086022,-1
+P1 LiTraj,BVSE-NEB order,160,0.24193548387096775,-1
+P1 LiTraj,BVSE-NEB order,180,0.271505376344086,-1
+P1 LiTraj,BVSE-NEB order,200,0.30376344086021506,-1
+P1 LiTraj,BVSE-NEB order,220,0.33064516129032256,-1
+P1 LiTraj,BVSE-NEB order,240,0.3602150537634409,-1
+P1 LiTraj,BVSE-NEB order,260,0.3817204301075269,-1
+P1 LiTraj,BVSE-NEB order,280,0.40591397849462363,-1
+P1 LiTraj,BVSE-NEB order,300,0.4327956989247312,-1
+P1 LiTraj,BVSE-NEB order,320,0.45698924731182794,-1
+P1 LiTraj,BVSE-NEB order,340,0.478494623655914,-1
+P1 LiTraj,BVSE-NEB order,360,0.5026881720430108,-1
+P1 LiTraj,BVSE-NEB order,380,0.5188172043010753,-1
+P1 LiTraj,BVSE-NEB order,400,0.5295698924731183,-1
+P1 LiTraj,BVSE-NEB order,420,0.543010752688172,-1
+P1 LiTraj,BVSE-NEB order,440,0.5698924731182796,-1
+P1 LiTraj,BVSE-NEB order,460,0.5806451612903226,-1
+P1 LiTraj,BVSE-NEB order,480,0.5994623655913979,-1
+P1 LiTraj,BVSE-NEB order,500,0.6209677419354839,-1
+P1 LiTraj,BVSE-NEB order,520,0.6370967741935484,-1
+P1 LiTraj,BVSE-NEB order,540,0.6505376344086021,-1
+P1 LiTraj,BVSE-NEB order,560,0.6639784946236559,-1
+P1 LiTraj,BVSE-NEB order,580,0.6774193548387096,-1
+P1 LiTraj,BVSE-NEB order,600,0.6935483870967742,-1
+P1 LiTraj,BVSE-NEB order,620,0.7123655913978495,-1
+P1 LiTraj,BVSE-NEB order,640,0.7231182795698925,-1
+P1 LiTraj,BVSE-NEB order,660,0.7365591397849462,-1
+P1 LiTraj,BVSE-NEB order,680,0.7473118279569892,-1
+P1 LiTraj,BVSE-NEB order,700,0.7661290322580645,-1
+P1 LiTraj,BVSE-NEB order,720,0.7741935483870968,-1
+P1 LiTraj,BVSE-NEB order,740,0.7876344086021505,-1
+P1 LiTraj,BVSE-NEB order,760,0.7983870967741935,-1
+P1 LiTraj,BVSE-NEB order,780,0.7983870967741935,-1
+P1 LiTraj,BVSE-NEB order,800,0.8064516129032258,-1
+P1 LiTraj,BVSE-NEB order,820,0.8225806451612904,-1
+P1 LiTraj,BVSE-NEB order,840,0.8333333333333334,-1
+P1 LiTraj,BVSE-NEB order,860,0.8440860215053764,-1
+P1 LiTraj,BVSE-NEB order,880,0.8521505376344086,-1
+P1 LiTraj,BVSE-NEB order,900,0.8575268817204301,-1
+P1 LiTraj,BVSE-NEB order,920,0.8629032258064516,-1
+P1 LiTraj,BVSE-NEB order,940,0.8682795698924731,-1
+P1 LiTraj,BVSE-NEB order,960,0.8817204301075269,-1
+P1 LiTraj,BVSE-NEB order,980,0.8924731182795699,-1
+P1 LiTraj,BVSE-NEB order,1000,0.9032258064516129,-1
+P1 LiTraj,BVSE-NEB order,1020,0.9032258064516129,-1
+P1 LiTraj,BVSE-NEB order,1040,0.9112903225806451,-1
+P1 LiTraj,BVSE-NEB order,1060,0.9112903225806451,-1
+P1 LiTraj,BVSE-NEB order,1080,0.9166666666666666,-1
+P1 LiTraj,BVSE-NEB order,1100,0.9220430107526881,-1
+P1 LiTraj,BVSE-NEB order,1120,0.9274193548387096,-1
+P1 LiTraj,BVSE-NEB order,1140,0.9354838709677419,-1
+P1 LiTraj,BVSE-NEB order,1160,0.9408602150537635,-1
+P1 LiTraj,BVSE-NEB order,1180,0.9489247311827957,-1
+P1 LiTraj,BVSE-NEB order,1200,0.9543010752688172,-1
+P1 LiTraj,BVSE-NEB order,1220,0.9596774193548387,-1
+P1 LiTraj,BVSE-NEB order,1240,0.967741935483871,-1
+P1 LiTraj,BVSE-NEB order,1260,0.967741935483871,-1
+P1 LiTraj,BVSE-NEB order,1280,0.967741935483871,-1
+P1 LiTraj,BVSE-NEB order,1300,0.9731182795698925,-1
+P1 LiTraj,BVSE-NEB order,1320,0.9731182795698925,-1
+P1 LiTraj,BVSE-NEB order,1340,0.9758064516129032,-1
+P1 LiTraj,BVSE-NEB order,1360,0.9758064516129032,-1
+P1 LiTraj,BVSE-NEB order,1380,0.9838709677419355,-1
+P1 LiTraj,BVSE-NEB order,1400,0.9865591397849462,-1
+P1 LiTraj,BVSE-NEB order,1420,0.9865591397849462,-1
+P1 LiTraj,BVSE-NEB order,1440,0.9919354838709677,-1
+P1 LiTraj,BVSE-NEB order,1460,0.9919354838709677,-1
+P1 LiTraj,BVSE-NEB order,1480,0.9973118279569892,-1
+P1 LiTraj,BVSE-NEB order,1500,1.0,-1
+P1 LiTraj,BVSE-NEB order,1520,1.0,-1
+P1 LiTraj,BVSE-NEB order,1540,1.0,-1
+P1 LiTraj,BVSE-NEB order,1560,1.0,-1
+P1 LiTraj,BVSE-NEB order,1580,1.0,-1
+P1 LiTraj,BVSE-NEB order,1600,1.0,-1
+P1 LiTraj,BVSE-NEB order,1620,1.0,-1
+P1 LiTraj,BVSE-NEB order,1640,1.0,-1
+P1 LiTraj,BVSE-NEB order,1660,1.0,-1
+P1 LiTraj,BVSE-NEB order,1680,1.0,-1
+P1 LiTraj,BVSE-NEB order,1681,1.0,-1
+P1 LiTraj,active learning with ESB prior,20,0.04032258064516129,65501
+P1 LiTraj,active learning with ESB prior,40,0.07258064516129033,65501
+P1 LiTraj,active learning with ESB prior,60,0.10483870967741936,65501
+P1 LiTraj,active learning with ESB prior,80,0.1424731182795699,65501
+P1 LiTraj,active learning with ESB prior,100,0.16666666666666666,65501
+P1 LiTraj,active learning with ESB prior,120,0.1774193548387097,65501
+P1 LiTraj,active learning with ESB prior,140,0.1881720430107527,65501
+P1 LiTraj,active learning with ESB prior,160,0.22311827956989247,65501
+P1 LiTraj,active learning with ESB prior,180,0.25,65501
+P1 LiTraj,active learning with ESB prior,200,0.28225806451612906,65501
+P1 LiTraj,active learning with ESB prior,220,0.31989247311827956,65501
+P1 LiTraj,active learning with ESB prior,240,0.3709677419354839,65501
+P1 LiTraj,active learning with ESB prior,260,0.4032258064516129,65501
+P1 LiTraj,active learning with ESB prior,280,0.4274193548387097,65501
+P1 LiTraj,active learning with ESB prior,300,0.4489247311827957,65501
+P1 LiTraj,active learning with ESB prior,320,0.4838709677419355,65501
+P1 LiTraj,active learning with ESB prior,340,0.49731182795698925,65501
+P1 LiTraj,active learning with ESB prior,360,0.5295698924731183,65501
+P1 LiTraj,active learning with ESB prior,380,0.5591397849462365,65501
+P1 LiTraj,active learning with ESB prior,400,0.5725806451612904,65501
+P1 LiTraj,active learning with ESB prior,420,0.5913978494623656,65501
+P1 LiTraj,active learning with ESB prior,440,0.5940860215053764,65501
+P1 LiTraj,active learning with ESB prior,460,0.6155913978494624,65501
+P1 LiTraj,active learning with ESB prior,480,0.6263440860215054,65501
+P1 LiTraj,active learning with ESB prior,500,0.6451612903225806,65501
+P1 LiTraj,active learning with ESB prior,520,0.6639784946236559,65501
+P1 LiTraj,active learning with ESB prior,540,0.6693548387096774,65501
+P1 LiTraj,active learning with ESB prior,560,0.6881720430107527,65501
+P1 LiTraj,active learning with ESB prior,580,0.7096774193548387,65501
+P1 LiTraj,active learning with ESB prior,600,0.7231182795698925,65501
+P1 LiTraj,active learning with ESB prior,620,0.7338709677419355,65501
+P1 LiTraj,active learning with ESB prior,640,0.7446236559139785,65501
+P1 LiTraj,active learning with ESB prior,660,0.7661290322580645,65501
+P1 LiTraj,active learning with ESB prior,680,0.7795698924731183,65501
+P1 LiTraj,active learning with ESB prior,700,0.8010752688172043,65501
+P1 LiTraj,active learning with ESB prior,720,0.8198924731182796,65501
+P1 LiTraj,active learning with ESB prior,740,0.8252688172043011,65501
+P1 LiTraj,active learning with ESB prior,760,0.8306451612903226,65501
+P1 LiTraj,active learning with ESB prior,780,0.8413978494623656,65501
+P1 LiTraj,active learning with ESB prior,800,0.8521505376344086,65501
+P1 LiTraj,active learning with ESB prior,820,0.8602150537634409,65501
+P1 LiTraj,active learning with ESB prior,840,0.8736559139784946,65501
+P1 LiTraj,active learning with ESB prior,860,0.8790322580645161,65501
+P1 LiTraj,active learning with ESB prior,880,0.8817204301075269,65501
+P1 LiTraj,active learning with ESB prior,900,0.8924731182795699,65501
+P1 LiTraj,active learning with ESB prior,920,0.9032258064516129,65501
+P1 LiTraj,active learning with ESB prior,940,0.9086021505376344,65501
+P1 LiTraj,active learning with ESB prior,960,0.9166666666666666,65501
+P1 LiTraj,active learning with ESB prior,980,0.9301075268817204,65501
+P1 LiTraj,active learning with ESB prior,1000,0.9516129032258065,65501
+P1 LiTraj,active learning with ESB prior,1020,0.9543010752688172,65501
+P1 LiTraj,active learning with ESB prior,1040,0.956989247311828,65501
+P1 LiTraj,active learning with ESB prior,1060,0.967741935483871,65501
+P1 LiTraj,active learning with ESB prior,1080,0.9758064516129032,65501
+P1 LiTraj,active learning with ESB prior,1100,0.978494623655914,65501
+P1 LiTraj,active learning with ESB prior,1120,0.9811827956989247,65501
+P1 LiTraj,active learning with ESB prior,1140,0.9811827956989247,65501
+P1 LiTraj,active learning with ESB prior,1160,0.9865591397849462,65501
+P1 LiTraj,active learning with ESB prior,1180,0.989247311827957,65501
+P1 LiTraj,active learning with ESB prior,1200,0.989247311827957,65501
+P1 LiTraj,active learning with ESB prior,1220,0.9946236559139785,65501
+P1 LiTraj,active learning with ESB prior,1240,0.9973118279569892,65501
+P1 LiTraj,active learning with ESB prior,1260,0.9973118279569892,65501
+P1 LiTraj,active learning with ESB prior,1280,0.9973118279569892,65501
+P1 LiTraj,active learning with ESB prior,1300,1.0,65501
+P1 LiTraj,active learning with ESB prior,1320,1.0,65501
+P1 LiTraj,active learning with ESB prior,1340,1.0,65501
+P1 LiTraj,active learning with ESB prior,1360,1.0,65501
+P1 LiTraj,active learning with ESB prior,1380,1.0,65501
+P1 LiTraj,active learning with ESB prior,1400,1.0,65501
+P1 LiTraj,active learning with ESB prior,1420,1.0,65501
+P1 LiTraj,active learning with ESB prior,1440,1.0,65501
+P1 LiTraj,active learning with ESB prior,1460,1.0,65501
+P1 LiTraj,active learning with ESB prior,1480,1.0,65501
+P1 LiTraj,active learning with ESB prior,1500,1.0,65501
+P1 LiTraj,active learning with ESB prior,1520,1.0,65501
+P1 LiTraj,active learning with ESB prior,1540,1.0,65501
+P1 LiTraj,active learning with ESB prior,1560,1.0,65501
+P1 LiTraj,active learning with ESB prior,1580,1.0,65501
+P1 LiTraj,active learning with ESB prior,1600,1.0,65501
+P1 LiTraj,active learning with ESB prior,1620,1.0,65501
+P1 LiTraj,active learning with ESB prior,1640,1.0,65501
+P1 LiTraj,active learning with ESB prior,1660,1.0,65501
+P1 LiTraj,active learning with ESB prior,1680,1.0,65501
+P1 LiTraj,active learning with ESB prior,1681,1.0,65501
+P1 LiTraj,active learning with ESB prior,20,0.04032258064516129,65502
+P1 LiTraj,active learning with ESB prior,40,0.06451612903225806,65502
+P1 LiTraj,active learning with ESB prior,60,0.09408602150537634,65502
+P1 LiTraj,active learning with ESB prior,80,0.11290322580645161,65502
+P1 LiTraj,active learning with ESB prior,100,0.15053763440860216,65502
+P1 LiTraj,active learning with ESB prior,120,0.17473118279569894,65502
+P1 LiTraj,active learning with ESB prior,140,0.21236559139784947,65502
+P1 LiTraj,active learning with ESB prior,160,0.24193548387096775,65502
+P1 LiTraj,active learning with ESB prior,180,0.2661290322580645,65502
+P1 LiTraj,active learning with ESB prior,200,0.3010752688172043,65502
+P1 LiTraj,active learning with ESB prior,220,0.32526881720430106,65502
+P1 LiTraj,active learning with ESB prior,240,0.3736559139784946,65502
+P1 LiTraj,active learning with ESB prior,260,0.4112903225806452,65502
+P1 LiTraj,active learning with ESB prior,280,0.4327956989247312,65502
+P1 LiTraj,active learning with ESB prior,300,0.4489247311827957,65502
+P1 LiTraj,active learning with ESB prior,320,0.47043010752688175,65502
+P1 LiTraj,active learning with ESB prior,340,0.4838709677419355,65502
+P1 LiTraj,active learning with ESB prior,360,0.5,65502
+P1 LiTraj,active learning with ESB prior,380,0.5161290322580645,65502
+P1 LiTraj,active learning with ESB prior,400,0.5403225806451613,65502
+P1 LiTraj,active learning with ESB prior,420,0.5591397849462365,65502
+P1 LiTraj,active learning with ESB prior,440,0.5725806451612904,65502
+P1 LiTraj,active learning with ESB prior,460,0.5940860215053764,65502
+P1 LiTraj,active learning with ESB prior,480,0.6236559139784946,65502
+P1 LiTraj,active learning with ESB prior,500,0.6451612903225806,65502
+P1 LiTraj,active learning with ESB prior,520,0.6801075268817204,65502
+P1 LiTraj,active learning with ESB prior,540,0.6908602150537635,65502
+P1 LiTraj,active learning with ESB prior,560,0.706989247311828,65502
+P1 LiTraj,active learning with ESB prior,580,0.7150537634408602,65502
+P1 LiTraj,active learning with ESB prior,600,0.7311827956989247,65502
+P1 LiTraj,active learning with ESB prior,620,0.7446236559139785,65502
+P1 LiTraj,active learning with ESB prior,640,0.7553763440860215,65502
+P1 LiTraj,active learning with ESB prior,660,0.7661290322580645,65502
+P1 LiTraj,active learning with ESB prior,680,0.7849462365591398,65502
+P1 LiTraj,active learning with ESB prior,700,0.8064516129032258,65502
+P1 LiTraj,active learning with ESB prior,720,0.8118279569892473,65502
+P1 LiTraj,active learning with ESB prior,740,0.8225806451612904,65502
+P1 LiTraj,active learning with ESB prior,760,0.8279569892473119,65502
+P1 LiTraj,active learning with ESB prior,780,0.8440860215053764,65502
+P1 LiTraj,active learning with ESB prior,800,0.8575268817204301,65502
+P1 LiTraj,active learning with ESB prior,820,0.8682795698924731,65502
+P1 LiTraj,active learning with ESB prior,840,0.8709677419354839,65502
+P1 LiTraj,active learning with ESB prior,860,0.8844086021505376,65502
+P1 LiTraj,active learning with ESB prior,880,0.8870967741935484,65502
+P1 LiTraj,active learning with ESB prior,900,0.8951612903225806,65502
+P1 LiTraj,active learning with ESB prior,920,0.9086021505376344,65502
+P1 LiTraj,active learning with ESB prior,940,0.9139784946236559,65502
+P1 LiTraj,active learning with ESB prior,960,0.9193548387096774,65502
+P1 LiTraj,active learning with ESB prior,980,0.9247311827956989,65502
+P1 LiTraj,active learning with ESB prior,1000,0.9247311827956989,65502
+P1 LiTraj,active learning with ESB prior,1020,0.9274193548387096,65502
+P1 LiTraj,active learning with ESB prior,1040,0.9354838709677419,65502
+P1 LiTraj,active learning with ESB prior,1060,0.9489247311827957,65502
+P1 LiTraj,active learning with ESB prior,1080,0.956989247311828,65502
+P1 LiTraj,active learning with ESB prior,1100,0.956989247311828,65502
+P1 LiTraj,active learning with ESB prior,1120,0.978494623655914,65502
+P1 LiTraj,active learning with ESB prior,1140,0.9865591397849462,65502
+P1 LiTraj,active learning with ESB prior,1160,0.9919354838709677,65502
+P1 LiTraj,active learning with ESB prior,1180,0.9973118279569892,65502
+P1 LiTraj,active learning with ESB prior,1200,0.9973118279569892,65502
+P1 LiTraj,active learning with ESB prior,1220,0.9973118279569892,65502
+P1 LiTraj,active learning with ESB prior,1240,1.0,65502
+P1 LiTraj,active learning with ESB prior,1260,1.0,65502
+P1 LiTraj,active learning with ESB prior,1280,1.0,65502
+P1 LiTraj,active learning with ESB prior,1300,1.0,65502
+P1 LiTraj,active learning with ESB prior,1320,1.0,65502
+P1 LiTraj,active learning with ESB prior,1340,1.0,65502
+P1 LiTraj,active learning with ESB prior,1360,1.0,65502
+P1 LiTraj,active learning with ESB prior,1380,1.0,65502
+P1 LiTraj,active learning with ESB prior,1400,1.0,65502
+P1 LiTraj,active learning with ESB prior,1420,1.0,65502
+P1 LiTraj,active learning with ESB prior,1440,1.0,65502
+P1 LiTraj,active learning with ESB prior,1460,1.0,65502
+P1 LiTraj,active learning with ESB prior,1480,1.0,65502
+P1 LiTraj,active learning with ESB prior,1500,1.0,65502
+P1 LiTraj,active learning with ESB prior,1520,1.0,65502
+P1 LiTraj,active learning with ESB prior,1540,1.0,65502
+P1 LiTraj,active learning with ESB prior,1560,1.0,65502
+P1 LiTraj,active learning with ESB prior,1580,1.0,65502
+P1 LiTraj,active learning with ESB prior,1600,1.0,65502
+P1 LiTraj,active learning with ESB prior,1620,1.0,65502
+P1 LiTraj,active learning with ESB prior,1640,1.0,65502
+P1 LiTraj,active learning with ESB prior,1660,1.0,65502
+P1 LiTraj,active learning with ESB prior,1680,1.0,65502
+P1 LiTraj,active learning with ESB prior,1681,1.0,65502
+P1 LiTraj,active learning with ESB prior,20,0.04032258064516129,65503
+P1 LiTraj,active learning with ESB prior,40,0.06451612903225806,65503
+P1 LiTraj,active learning with ESB prior,60,0.0913978494623656,65503
+P1 LiTraj,active learning with ESB prior,80,0.10752688172043011,65503
+P1 LiTraj,active learning with ESB prior,100,0.13978494623655913,65503
+P1 LiTraj,active learning with ESB prior,120,0.17204301075268819,65503
+P1 LiTraj,active learning with ESB prior,140,0.19623655913978494,65503
+P1 LiTraj,active learning with ESB prior,160,0.21505376344086022,65503
+P1 LiTraj,active learning with ESB prior,180,0.23655913978494625,65503
+P1 LiTraj,active learning with ESB prior,200,0.271505376344086,65503
+P1 LiTraj,active learning with ESB prior,220,0.2956989247311828,65503
+P1 LiTraj,active learning with ESB prior,240,0.32526881720430106,65503
+P1 LiTraj,active learning with ESB prior,260,0.34946236559139787,65503
+P1 LiTraj,active learning with ESB prior,280,0.3682795698924731,65503
+P1 LiTraj,active learning with ESB prior,300,0.4112903225806452,65503
+P1 LiTraj,active learning with ESB prior,320,0.4596774193548387,65503
+P1 LiTraj,active learning with ESB prior,340,0.478494623655914,65503
+P1 LiTraj,active learning with ESB prior,360,0.49731182795698925,65503
+P1 LiTraj,active learning with ESB prior,380,0.5241935483870968,65503
+P1 LiTraj,active learning with ESB prior,400,0.543010752688172,65503
+P1 LiTraj,active learning with ESB prior,420,0.5591397849462365,65503
+P1 LiTraj,active learning with ESB prior,440,0.5779569892473119,65503
+P1 LiTraj,active learning with ESB prior,460,0.6021505376344086,65503
+P1 LiTraj,active learning with ESB prior,480,0.6236559139784946,65503
+P1 LiTraj,active learning with ESB prior,500,0.6505376344086021,65503
+P1 LiTraj,active learning with ESB prior,520,0.6854838709677419,65503
+P1 LiTraj,active learning with ESB prior,540,0.696236559139785,65503
+P1 LiTraj,active learning with ESB prior,560,0.7096774193548387,65503
+P1 LiTraj,active learning with ESB prior,580,0.728494623655914,65503
+P1 LiTraj,active learning with ESB prior,600,0.7365591397849462,65503
+P1 LiTraj,active learning with ESB prior,620,0.75,65503
+P1 LiTraj,active learning with ESB prior,640,0.7688172043010753,65503
+P1 LiTraj,active learning with ESB prior,660,0.7903225806451613,65503
+P1 LiTraj,active learning with ESB prior,680,0.803763440860215,65503
+P1 LiTraj,active learning with ESB prior,700,0.8118279569892473,65503
+P1 LiTraj,active learning with ESB prior,720,0.8333333333333334,65503
+P1 LiTraj,active learning with ESB prior,740,0.8548387096774194,65503
+P1 LiTraj,active learning with ESB prior,760,0.8682795698924731,65503
+P1 LiTraj,active learning with ESB prior,780,0.8790322580645161,65503
+P1 LiTraj,active learning with ESB prior,800,0.8844086021505376,65503
+P1 LiTraj,active learning with ESB prior,820,0.8897849462365591,65503
+P1 LiTraj,active learning with ESB prior,840,0.8978494623655914,65503
+P1 LiTraj,active learning with ESB prior,860,0.9005376344086021,65503
+P1 LiTraj,active learning with ESB prior,880,0.9086021505376344,65503
+P1 LiTraj,active learning with ESB prior,900,0.9112903225806451,65503
+P1 LiTraj,active learning with ESB prior,920,0.9166666666666666,65503
+P1 LiTraj,active learning with ESB prior,940,0.9247311827956989,65503
+P1 LiTraj,active learning with ESB prior,960,0.9301075268817204,65503
+P1 LiTraj,active learning with ESB prior,980,0.9327956989247311,65503
+P1 LiTraj,active learning with ESB prior,1000,0.9408602150537635,65503
+P1 LiTraj,active learning with ESB prior,1020,0.9516129032258065,65503
+P1 LiTraj,active learning with ESB prior,1040,0.956989247311828,65503
+P1 LiTraj,active learning with ESB prior,1060,0.9623655913978495,65503
+P1 LiTraj,active learning with ESB prior,1080,0.9704301075268817,65503
+P1 LiTraj,active learning with ESB prior,1100,0.978494623655914,65503
+P1 LiTraj,active learning with ESB prior,1120,0.9811827956989247,65503
+P1 LiTraj,active learning with ESB prior,1140,0.9838709677419355,65503
+P1 LiTraj,active learning with ESB prior,1160,0.9838709677419355,65503
+P1 LiTraj,active learning with ESB prior,1180,0.9865591397849462,65503
+P1 LiTraj,active learning with ESB prior,1200,0.989247311827957,65503
+P1 LiTraj,active learning with ESB prior,1220,0.9919354838709677,65503
+P1 LiTraj,active learning with ESB prior,1240,0.9919354838709677,65503
+P1 LiTraj,active learning with ESB prior,1260,0.9919354838709677,65503
+P1 LiTraj,active learning with ESB prior,1280,0.9946236559139785,65503
+P1 LiTraj,active learning with ESB prior,1300,1.0,65503
+P1 LiTraj,active learning with ESB prior,1320,1.0,65503
+P1 LiTraj,active learning with ESB prior,1340,1.0,65503
+P1 LiTraj,active learning with ESB prior,1360,1.0,65503
+P1 LiTraj,active learning with ESB prior,1380,1.0,65503
+P1 LiTraj,active learning with ESB prior,1400,1.0,65503
+P1 LiTraj,active learning with ESB prior,1420,1.0,65503
+P1 LiTraj,active learning with ESB prior,1440,1.0,65503
+P1 LiTraj,active learning with ESB prior,1460,1.0,65503
+P1 LiTraj,active learning with ESB prior,1480,1.0,65503
+P1 LiTraj,active learning with ESB prior,1500,1.0,65503
+P1 LiTraj,active learning with ESB prior,1520,1.0,65503
+P1 LiTraj,active learning with ESB prior,1540,1.0,65503
+P1 LiTraj,active learning with ESB prior,1560,1.0,65503
+P1 LiTraj,active learning with ESB prior,1580,1.0,65503
+P1 LiTraj,active learning with ESB prior,1600,1.0,65503
+P1 LiTraj,active learning with ESB prior,1620,1.0,65503
+P1 LiTraj,active learning with ESB prior,1640,1.0,65503
+P1 LiTraj,active learning with ESB prior,1660,1.0,65503
+P1 LiTraj,active learning with ESB prior,1680,1.0,65503
+P1 LiTraj,active learning with ESB prior,1681,1.0,65503
+P1 LiTraj,active learning with ESB prior,20,0.04032258064516129,65504
+P1 LiTraj,active learning with ESB prior,40,0.07258064516129033,65504
+P1 LiTraj,active learning with ESB prior,60,0.0913978494623656,65504
+P1 LiTraj,active learning with ESB prior,80,0.11021505376344086,65504
+P1 LiTraj,active learning with ESB prior,100,0.1424731182795699,65504
+P1 LiTraj,active learning with ESB prior,120,0.17473118279569894,65504
+P1 LiTraj,active learning with ESB prior,140,0.19623655913978494,65504
+P1 LiTraj,active learning with ESB prior,160,0.21236559139784947,65504
+P1 LiTraj,active learning with ESB prior,180,0.23655913978494625,65504
+P1 LiTraj,active learning with ESB prior,200,0.271505376344086,65504
+P1 LiTraj,active learning with ESB prior,220,0.28763440860215056,65504
+P1 LiTraj,active learning with ESB prior,240,0.3064516129032258,65504
+P1 LiTraj,active learning with ESB prior,260,0.34139784946236557,65504
+P1 LiTraj,active learning with ESB prior,280,0.3736559139784946,65504
+P1 LiTraj,active learning with ESB prior,300,0.40591397849462363,65504
+P1 LiTraj,active learning with ESB prior,320,0.4489247311827957,65504
+P1 LiTraj,active learning with ESB prior,340,0.47580645161290325,65504
+P1 LiTraj,active learning with ESB prior,360,0.49731182795698925,65504
+P1 LiTraj,active learning with ESB prior,380,0.5241935483870968,65504
+P1 LiTraj,active learning with ESB prior,400,0.5510752688172043,65504
+P1 LiTraj,active learning with ESB prior,420,0.5779569892473119,65504
+P1 LiTraj,active learning with ESB prior,440,0.5940860215053764,65504
+P1 LiTraj,active learning with ESB prior,460,0.6236559139784946,65504
+P1 LiTraj,active learning with ESB prior,480,0.6478494623655914,65504
+P1 LiTraj,active learning with ESB prior,500,0.6639784946236559,65504
+P1 LiTraj,active learning with ESB prior,520,0.6908602150537635,65504
+P1 LiTraj,active learning with ESB prior,540,0.7123655913978495,65504
+P1 LiTraj,active learning with ESB prior,560,0.7231182795698925,65504
+P1 LiTraj,active learning with ESB prior,580,0.7473118279569892,65504
+P1 LiTraj,active learning with ESB prior,600,0.7688172043010753,65504
+P1 LiTraj,active learning with ESB prior,620,0.782258064516129,65504
+P1 LiTraj,active learning with ESB prior,640,0.793010752688172,65504
+P1 LiTraj,active learning with ESB prior,660,0.8091397849462365,65504
+P1 LiTraj,active learning with ESB prior,680,0.8279569892473119,65504
+P1 LiTraj,active learning with ESB prior,700,0.8440860215053764,65504
+P1 LiTraj,active learning with ESB prior,720,0.8494623655913979,65504
+P1 LiTraj,active learning with ESB prior,740,0.8629032258064516,65504
+P1 LiTraj,active learning with ESB prior,760,0.8682795698924731,65504
+P1 LiTraj,active learning with ESB prior,780,0.8763440860215054,65504
+P1 LiTraj,active learning with ESB prior,800,0.8844086021505376,65504
+P1 LiTraj,active learning with ESB prior,820,0.8897849462365591,65504
+P1 LiTraj,active learning with ESB prior,840,0.8978494623655914,65504
+P1 LiTraj,active learning with ESB prior,860,0.9032258064516129,65504
+P1 LiTraj,active learning with ESB prior,880,0.9193548387096774,65504
+P1 LiTraj,active learning with ESB prior,900,0.9274193548387096,65504
+P1 LiTraj,active learning with ESB prior,920,0.9327956989247311,65504
+P1 LiTraj,active learning with ESB prior,940,0.9354838709677419,65504
+P1 LiTraj,active learning with ESB prior,960,0.9435483870967742,65504
+P1 LiTraj,active learning with ESB prior,980,0.9489247311827957,65504
+P1 LiTraj,active learning with ESB prior,1000,0.9516129032258065,65504
+P1 LiTraj,active learning with ESB prior,1020,0.9543010752688172,65504
+P1 LiTraj,active learning with ESB prior,1040,0.9623655913978495,65504
+P1 LiTraj,active learning with ESB prior,1060,0.9650537634408602,65504
+P1 LiTraj,active learning with ESB prior,1080,0.978494623655914,65504
+P1 LiTraj,active learning with ESB prior,1100,0.9865591397849462,65504
+P1 LiTraj,active learning with ESB prior,1120,0.989247311827957,65504
+P1 LiTraj,active learning with ESB prior,1140,0.9919354838709677,65504
+P1 LiTraj,active learning with ESB prior,1160,0.9919354838709677,65504
+P1 LiTraj,active learning with ESB prior,1180,0.9919354838709677,65504
+P1 LiTraj,active learning with ESB prior,1200,0.9946236559139785,65504
+P1 LiTraj,active learning with ESB prior,1220,0.9973118279569892,65504
+P1 LiTraj,active learning with ESB prior,1240,0.9973118279569892,65504
+P1 LiTraj,active learning with ESB prior,1260,0.9973118279569892,65504
+P1 LiTraj,active learning with ESB prior,1280,0.9973118279569892,65504
+P1 LiTraj,active learning with ESB prior,1300,1.0,65504
+P1 LiTraj,active learning with ESB prior,1320,1.0,65504
+P1 LiTraj,active learning with ESB prior,1340,1.0,65504
+P1 LiTraj,active learning with ESB prior,1360,1.0,65504
+P1 LiTraj,active learning with ESB prior,1380,1.0,65504
+P1 LiTraj,active learning with ESB prior,1400,1.0,65504
+P1 LiTraj,active learning with ESB prior,1420,1.0,65504
+P1 LiTraj,active learning with ESB prior,1440,1.0,65504
+P1 LiTraj,active learning with ESB prior,1460,1.0,65504
+P1 LiTraj,active learning with ESB prior,1480,1.0,65504
+P1 LiTraj,active learning with ESB prior,1500,1.0,65504
+P1 LiTraj,active learning with ESB prior,1520,1.0,65504
+P1 LiTraj,active learning with ESB prior,1540,1.0,65504
+P1 LiTraj,active learning with ESB prior,1560,1.0,65504
+P1 LiTraj,active learning with ESB prior,1580,1.0,65504
+P1 LiTraj,active learning with ESB prior,1600,1.0,65504
+P1 LiTraj,active learning with ESB prior,1620,1.0,65504
+P1 LiTraj,active learning with ESB prior,1640,1.0,65504
+P1 LiTraj,active learning with ESB prior,1660,1.0,65504
+P1 LiTraj,active learning with ESB prior,1680,1.0,65504
+P1 LiTraj,active learning with ESB prior,1681,1.0,65504
+P1 LiTraj,active learning with ESB prior,20,0.04032258064516129,65505
+P1 LiTraj,active learning with ESB prior,40,0.06451612903225806,65505
+P1 LiTraj,active learning with ESB prior,60,0.08870967741935484,65505
+P1 LiTraj,active learning with ESB prior,80,0.11290322580645161,65505
+P1 LiTraj,active learning with ESB prior,100,0.1478494623655914,65505
+P1 LiTraj,active learning with ESB prior,120,0.1827956989247312,65505
+P1 LiTraj,active learning with ESB prior,140,0.20698924731182797,65505
+P1 LiTraj,active learning with ESB prior,160,0.23118279569892472,65505
+P1 LiTraj,active learning with ESB prior,180,0.260752688172043,65505
+P1 LiTraj,active learning with ESB prior,200,0.28225806451612906,65505
+P1 LiTraj,active learning with ESB prior,220,0.3064516129032258,65505
+P1 LiTraj,active learning with ESB prior,240,0.3333333333333333,65505
+P1 LiTraj,active learning with ESB prior,260,0.3548387096774194,65505
+P1 LiTraj,active learning with ESB prior,280,0.3817204301075269,65505
+P1 LiTraj,active learning with ESB prior,300,0.40860215053763443,65505
+P1 LiTraj,active learning with ESB prior,320,0.44623655913978494,65505
+P1 LiTraj,active learning with ESB prior,340,0.49193548387096775,65505
+P1 LiTraj,active learning with ESB prior,360,0.5134408602150538,65505
+P1 LiTraj,active learning with ESB prior,380,0.5456989247311828,65505
+P1 LiTraj,active learning with ESB prior,400,0.5591397849462365,65505
+P1 LiTraj,active learning with ESB prior,420,0.5887096774193549,65505
+P1 LiTraj,active learning with ESB prior,440,0.6236559139784946,65505
+P1 LiTraj,active learning with ESB prior,460,0.6451612903225806,65505
+P1 LiTraj,active learning with ESB prior,480,0.6720430107526881,65505
+P1 LiTraj,active learning with ESB prior,500,0.6908602150537635,65505
+P1 LiTraj,active learning with ESB prior,520,0.696236559139785,65505
+P1 LiTraj,active learning with ESB prior,540,0.706989247311828,65505
+P1 LiTraj,active learning with ESB prior,560,0.7123655913978495,65505
+P1 LiTraj,active learning with ESB prior,580,0.728494623655914,65505
+P1 LiTraj,active learning with ESB prior,600,0.7419354838709677,65505
+P1 LiTraj,active learning with ESB prior,620,0.7580645161290323,65505
+P1 LiTraj,active learning with ESB prior,640,0.7688172043010753,65505
+P1 LiTraj,active learning with ESB prior,660,0.7768817204301075,65505
+P1 LiTraj,active learning with ESB prior,680,0.7903225806451613,65505
+P1 LiTraj,active learning with ESB prior,700,0.8091397849462365,65505
+P1 LiTraj,active learning with ESB prior,720,0.8198924731182796,65505
+P1 LiTraj,active learning with ESB prior,740,0.8360215053763441,65505
+P1 LiTraj,active learning with ESB prior,760,0.8413978494623656,65505
+P1 LiTraj,active learning with ESB prior,780,0.8494623655913979,65505
+P1 LiTraj,active learning with ESB prior,800,0.8629032258064516,65505
+P1 LiTraj,active learning with ESB prior,820,0.8682795698924731,65505
+P1 LiTraj,active learning with ESB prior,840,0.8682795698924731,65505
+P1 LiTraj,active learning with ESB prior,860,0.8790322580645161,65505
+P1 LiTraj,active learning with ESB prior,880,0.8924731182795699,65505
+P1 LiTraj,active learning with ESB prior,900,0.9005376344086021,65505
+P1 LiTraj,active learning with ESB prior,920,0.9086021505376344,65505
+P1 LiTraj,active learning with ESB prior,940,0.9086021505376344,65505
+P1 LiTraj,active learning with ESB prior,960,0.9166666666666666,65505
+P1 LiTraj,active learning with ESB prior,980,0.9247311827956989,65505
+P1 LiTraj,active learning with ESB prior,1000,0.9354838709677419,65505
+P1 LiTraj,active learning with ESB prior,1020,0.9435483870967742,65505
+P1 LiTraj,active learning with ESB prior,1040,0.9489247311827957,65505
+P1 LiTraj,active learning with ESB prior,1060,0.967741935483871,65505
+P1 LiTraj,active learning with ESB prior,1080,0.967741935483871,65505
+P1 LiTraj,active learning with ESB prior,1100,0.967741935483871,65505
+P1 LiTraj,active learning with ESB prior,1120,0.9731182795698925,65505
+P1 LiTraj,active learning with ESB prior,1140,0.9758064516129032,65505
+P1 LiTraj,active learning with ESB prior,1160,0.978494623655914,65505
+P1 LiTraj,active learning with ESB prior,1180,0.9838709677419355,65505
+P1 LiTraj,active learning with ESB prior,1200,0.9919354838709677,65505
+P1 LiTraj,active learning with ESB prior,1220,0.9946236559139785,65505
+P1 LiTraj,active learning with ESB prior,1240,0.9946236559139785,65505
+P1 LiTraj,active learning with ESB prior,1260,0.9946236559139785,65505
+P1 LiTraj,active learning with ESB prior,1280,1.0,65505
+P1 LiTraj,active learning with ESB prior,1300,1.0,65505
+P1 LiTraj,active learning with ESB prior,1320,1.0,65505
+P1 LiTraj,active learning with ESB prior,1340,1.0,65505
+P1 LiTraj,active learning with ESB prior,1360,1.0,65505
+P1 LiTraj,active learning with ESB prior,1380,1.0,65505
+P1 LiTraj,active learning with ESB prior,1400,1.0,65505
+P1 LiTraj,active learning with ESB prior,1420,1.0,65505
+P1 LiTraj,active learning with ESB prior,1440,1.0,65505
+P1 LiTraj,active learning with ESB prior,1460,1.0,65505
+P1 LiTraj,active learning with ESB prior,1480,1.0,65505
+P1 LiTraj,active learning with ESB prior,1500,1.0,65505
+P1 LiTraj,active learning with ESB prior,1520,1.0,65505
+P1 LiTraj,active learning with ESB prior,1540,1.0,65505
+P1 LiTraj,active learning with ESB prior,1560,1.0,65505
+P1 LiTraj,active learning with ESB prior,1580,1.0,65505
+P1 LiTraj,active learning with ESB prior,1600,1.0,65505
+P1 LiTraj,active learning with ESB prior,1620,1.0,65505
+P1 LiTraj,active learning with ESB prior,1640,1.0,65505
+P1 LiTraj,active learning with ESB prior,1660,1.0,65505
+P1 LiTraj,active learning with ESB prior,1680,1.0,65505
+P1 LiTraj,active learning with ESB prior,1681,1.0,65505
+P1 LiTraj,active learning with ESB prior,20,0.04032258064516129,65506
+P1 LiTraj,active learning with ESB prior,40,0.06720430107526881,65506
+P1 LiTraj,active learning with ESB prior,60,0.10215053763440861,65506
+P1 LiTraj,active learning with ESB prior,80,0.12634408602150538,65506
+P1 LiTraj,active learning with ESB prior,100,0.15053763440860216,65506
+P1 LiTraj,active learning with ESB prior,120,0.18010752688172044,65506
+P1 LiTraj,active learning with ESB prior,140,0.22043010752688172,65506
+P1 LiTraj,active learning with ESB prior,160,0.24193548387096775,65506
+P1 LiTraj,active learning with ESB prior,180,0.29301075268817206,65506
+P1 LiTraj,active learning with ESB prior,200,0.32526881720430106,65506
+P1 LiTraj,active learning with ESB prior,220,0.3467741935483871,65506
+P1 LiTraj,active learning with ESB prior,240,0.3629032258064516,65506
+P1 LiTraj,active learning with ESB prior,260,0.3924731182795699,65506
+P1 LiTraj,active learning with ESB prior,280,0.4220430107526882,65506
+P1 LiTraj,active learning with ESB prior,300,0.45698924731182794,65506
+P1 LiTraj,active learning with ESB prior,320,0.48118279569892475,65506
+P1 LiTraj,active learning with ESB prior,340,0.489247311827957,65506
+P1 LiTraj,active learning with ESB prior,360,0.5188172043010753,65506
+P1 LiTraj,active learning with ESB prior,380,0.5349462365591398,65506
+P1 LiTraj,active learning with ESB prior,400,0.5564516129032258,65506
+P1 LiTraj,active learning with ESB prior,420,0.5698924731182796,65506
+P1 LiTraj,active learning with ESB prior,440,0.5940860215053764,65506
+P1 LiTraj,active learning with ESB prior,460,0.6155913978494624,65506
+P1 LiTraj,active learning with ESB prior,480,0.6263440860215054,65506
+P1 LiTraj,active learning with ESB prior,500,0.6586021505376344,65506
+P1 LiTraj,active learning with ESB prior,520,0.6720430107526881,65506
+P1 LiTraj,active learning with ESB prior,540,0.6881720430107527,65506
+P1 LiTraj,active learning with ESB prior,560,0.7043010752688172,65506
+P1 LiTraj,active learning with ESB prior,580,0.7365591397849462,65506
+P1 LiTraj,active learning with ESB prior,600,0.7634408602150538,65506
+P1 LiTraj,active learning with ESB prior,620,0.7795698924731183,65506
+P1 LiTraj,active learning with ESB prior,640,0.7876344086021505,65506
+P1 LiTraj,active learning with ESB prior,660,0.7956989247311828,65506
+P1 LiTraj,active learning with ESB prior,680,0.803763440860215,65506
+P1 LiTraj,active learning with ESB prior,700,0.8198924731182796,65506
+P1 LiTraj,active learning with ESB prior,720,0.8333333333333334,65506
+P1 LiTraj,active learning with ESB prior,740,0.8548387096774194,65506
+P1 LiTraj,active learning with ESB prior,760,0.8602150537634409,65506
+P1 LiTraj,active learning with ESB prior,780,0.8629032258064516,65506
+P1 LiTraj,active learning with ESB prior,800,0.8682795698924731,65506
+P1 LiTraj,active learning with ESB prior,820,0.8870967741935484,65506
+P1 LiTraj,active learning with ESB prior,840,0.8951612903225806,65506
+P1 LiTraj,active learning with ESB prior,860,0.9112903225806451,65506
+P1 LiTraj,active learning with ESB prior,880,0.9193548387096774,65506
+P1 LiTraj,active learning with ESB prior,900,0.9247311827956989,65506
+P1 LiTraj,active learning with ESB prior,920,0.9301075268817204,65506
+P1 LiTraj,active learning with ESB prior,940,0.9408602150537635,65506
+P1 LiTraj,active learning with ESB prior,960,0.9489247311827957,65506
+P1 LiTraj,active learning with ESB prior,980,0.956989247311828,65506
+P1 LiTraj,active learning with ESB prior,1000,0.956989247311828,65506
+P1 LiTraj,active learning with ESB prior,1020,0.956989247311828,65506
+P1 LiTraj,active learning with ESB prior,1040,0.9623655913978495,65506
+P1 LiTraj,active learning with ESB prior,1060,0.9704301075268817,65506
+P1 LiTraj,active learning with ESB prior,1080,0.978494623655914,65506
+P1 LiTraj,active learning with ESB prior,1100,0.9811827956989247,65506
+P1 LiTraj,active learning with ESB prior,1120,0.9811827956989247,65506
+P1 LiTraj,active learning with ESB prior,1140,0.9838709677419355,65506
+P1 LiTraj,active learning with ESB prior,1160,0.9838709677419355,65506
+P1 LiTraj,active learning with ESB prior,1180,0.9865591397849462,65506
+P1 LiTraj,active learning with ESB prior,1200,0.9919354838709677,65506
+P1 LiTraj,active learning with ESB prior,1220,0.9919354838709677,65506
+P1 LiTraj,active learning with ESB prior,1240,0.9946236559139785,65506
+P1 LiTraj,active learning with ESB prior,1260,0.9946236559139785,65506
+P1 LiTraj,active learning with ESB prior,1280,0.9946236559139785,65506
+P1 LiTraj,active learning with ESB prior,1300,1.0,65506
+P1 LiTraj,active learning with ESB prior,1320,1.0,65506
+P1 LiTraj,active learning with ESB prior,1340,1.0,65506
+P1 LiTraj,active learning with ESB prior,1360,1.0,65506
+P1 LiTraj,active learning with ESB prior,1380,1.0,65506
+P1 LiTraj,active learning with ESB prior,1400,1.0,65506
+P1 LiTraj,active learning with ESB prior,1420,1.0,65506
+P1 LiTraj,active learning with ESB prior,1440,1.0,65506
+P1 LiTraj,active learning with ESB prior,1460,1.0,65506
+P1 LiTraj,active learning with ESB prior,1480,1.0,65506
+P1 LiTraj,active learning with ESB prior,1500,1.0,65506
+P1 LiTraj,active learning with ESB prior,1520,1.0,65506
+P1 LiTraj,active learning with ESB prior,1540,1.0,65506
+P1 LiTraj,active learning with ESB prior,1560,1.0,65506
+P1 LiTraj,active learning with ESB prior,1580,1.0,65506
+P1 LiTraj,active learning with ESB prior,1600,1.0,65506
+P1 LiTraj,active learning with ESB prior,1620,1.0,65506
+P1 LiTraj,active learning with ESB prior,1640,1.0,65506
+P1 LiTraj,active learning with ESB prior,1660,1.0,65506
+P1 LiTraj,active learning with ESB prior,1680,1.0,65506
+P1 LiTraj,active learning with ESB prior,1681,1.0,65506
+P1 LiTraj,active learning with ESB prior,20,0.04032258064516129,65507
+P1 LiTraj,active learning with ESB prior,40,0.07526881720430108,65507
+P1 LiTraj,active learning with ESB prior,60,0.10215053763440861,65507
+P1 LiTraj,active learning with ESB prior,80,0.12634408602150538,65507
+P1 LiTraj,active learning with ESB prior,100,0.15053763440860216,65507
+P1 LiTraj,active learning with ESB prior,120,0.1774193548387097,65507
+P1 LiTraj,active learning with ESB prior,140,0.20698924731182797,65507
+P1 LiTraj,active learning with ESB prior,160,0.22849462365591397,65507
+P1 LiTraj,active learning with ESB prior,180,0.2553763440860215,65507
+P1 LiTraj,active learning with ESB prior,200,0.27956989247311825,65507
+P1 LiTraj,active learning with ESB prior,220,0.30376344086021506,65507
+P1 LiTraj,active learning with ESB prior,240,0.3333333333333333,65507
+P1 LiTraj,active learning with ESB prior,260,0.3790322580645161,65507
+P1 LiTraj,active learning with ESB prior,280,0.4032258064516129,65507
+P1 LiTraj,active learning with ESB prior,300,0.41935483870967744,65507
+P1 LiTraj,active learning with ESB prior,320,0.4543010752688172,65507
+P1 LiTraj,active learning with ESB prior,340,0.48655913978494625,65507
+P1 LiTraj,active learning with ESB prior,360,0.49731182795698925,65507
+P1 LiTraj,active learning with ESB prior,380,0.5161290322580645,65507
+P1 LiTraj,active learning with ESB prior,400,0.5403225806451613,65507
+P1 LiTraj,active learning with ESB prior,420,0.5564516129032258,65507
+P1 LiTraj,active learning with ESB prior,440,0.5779569892473119,65507
+P1 LiTraj,active learning with ESB prior,460,0.6129032258064516,65507
+P1 LiTraj,active learning with ESB prior,480,0.6397849462365591,65507
+P1 LiTraj,active learning with ESB prior,500,0.6505376344086021,65507
+P1 LiTraj,active learning with ESB prior,520,0.6801075268817204,65507
+P1 LiTraj,active learning with ESB prior,540,0.706989247311828,65507
+P1 LiTraj,active learning with ESB prior,560,0.7231182795698925,65507
+P1 LiTraj,active learning with ESB prior,580,0.7473118279569892,65507
+P1 LiTraj,active learning with ESB prior,600,0.7553763440860215,65507
+P1 LiTraj,active learning with ESB prior,620,0.7661290322580645,65507
+P1 LiTraj,active learning with ESB prior,640,0.771505376344086,65507
+P1 LiTraj,active learning with ESB prior,660,0.7795698924731183,65507
+P1 LiTraj,active learning with ESB prior,680,0.7956989247311828,65507
+P1 LiTraj,active learning with ESB prior,700,0.8172043010752689,65507
+P1 LiTraj,active learning with ESB prior,720,0.8252688172043011,65507
+P1 LiTraj,active learning with ESB prior,740,0.8333333333333334,65507
+P1 LiTraj,active learning with ESB prior,760,0.8494623655913979,65507
+P1 LiTraj,active learning with ESB prior,780,0.8494623655913979,65507
+P1 LiTraj,active learning with ESB prior,800,0.8548387096774194,65507
+P1 LiTraj,active learning with ESB prior,820,0.8655913978494624,65507
+P1 LiTraj,active learning with ESB prior,840,0.8709677419354839,65507
+P1 LiTraj,active learning with ESB prior,860,0.8844086021505376,65507
+P1 LiTraj,active learning with ESB prior,880,0.8951612903225806,65507
+P1 LiTraj,active learning with ESB prior,900,0.8978494623655914,65507
+P1 LiTraj,active learning with ESB prior,920,0.9059139784946236,65507
+P1 LiTraj,active learning with ESB prior,940,0.9086021505376344,65507
+P1 LiTraj,active learning with ESB prior,960,0.9247311827956989,65507
+P1 LiTraj,active learning with ESB prior,980,0.9274193548387096,65507
+P1 LiTraj,active learning with ESB prior,1000,0.9354838709677419,65507
+P1 LiTraj,active learning with ESB prior,1020,0.9489247311827957,65507
+P1 LiTraj,active learning with ESB prior,1040,0.9489247311827957,65507
+P1 LiTraj,active learning with ESB prior,1060,0.9623655913978495,65507
+P1 LiTraj,active learning with ESB prior,1080,0.978494623655914,65507
+P1 LiTraj,active learning with ESB prior,1100,0.9811827956989247,65507
+P1 LiTraj,active learning with ESB prior,1120,0.989247311827957,65507
+P1 LiTraj,active learning with ESB prior,1140,0.989247311827957,65507
+P1 LiTraj,active learning with ESB prior,1160,0.989247311827957,65507
+P1 LiTraj,active learning with ESB prior,1180,0.9919354838709677,65507
+P1 LiTraj,active learning with ESB prior,1200,0.9919354838709677,65507
+P1 LiTraj,active learning with ESB prior,1220,0.9973118279569892,65507
+P1 LiTraj,active learning with ESB prior,1240,0.9973118279569892,65507
+P1 LiTraj,active learning with ESB prior,1260,1.0,65507
+P1 LiTraj,active learning with ESB prior,1280,1.0,65507
+P1 LiTraj,active learning with ESB prior,1300,1.0,65507
+P1 LiTraj,active learning with ESB prior,1320,1.0,65507
+P1 LiTraj,active learning with ESB prior,1340,1.0,65507
+P1 LiTraj,active learning with ESB prior,1360,1.0,65507
+P1 LiTraj,active learning with ESB prior,1380,1.0,65507
+P1 LiTraj,active learning with ESB prior,1400,1.0,65507
+P1 LiTraj,active learning with ESB prior,1420,1.0,65507
+P1 LiTraj,active learning with ESB prior,1440,1.0,65507
+P1 LiTraj,active learning with ESB prior,1460,1.0,65507
+P1 LiTraj,active learning with ESB prior,1480,1.0,65507
+P1 LiTraj,active learning with ESB prior,1500,1.0,65507
+P1 LiTraj,active learning with ESB prior,1520,1.0,65507
+P1 LiTraj,active learning with ESB prior,1540,1.0,65507
+P1 LiTraj,active learning with ESB prior,1560,1.0,65507
+P1 LiTraj,active learning with ESB prior,1580,1.0,65507
+P1 LiTraj,active learning with ESB prior,1600,1.0,65507
+P1 LiTraj,active learning with ESB prior,1620,1.0,65507
+P1 LiTraj,active learning with ESB prior,1640,1.0,65507
+P1 LiTraj,active learning with ESB prior,1660,1.0,65507
+P1 LiTraj,active learning with ESB prior,1680,1.0,65507
+P1 LiTraj,active learning with ESB prior,1681,1.0,65507
+P1 LiTraj,active learning with ESB prior,20,0.04032258064516129,65508
+P1 LiTraj,active learning with ESB prior,40,0.08064516129032258,65508
+P1 LiTraj,active learning with ESB prior,60,0.09946236559139784,65508
+P1 LiTraj,active learning with ESB prior,80,0.12634408602150538,65508
+P1 LiTraj,active learning with ESB prior,100,0.14516129032258066,65508
+P1 LiTraj,active learning with ESB prior,120,0.16666666666666666,65508
+P1 LiTraj,active learning with ESB prior,140,0.1935483870967742,65508
+P1 LiTraj,active learning with ESB prior,160,0.21505376344086022,65508
+P1 LiTraj,active learning with ESB prior,180,0.25268817204301075,65508
+P1 LiTraj,active learning with ESB prior,200,0.2849462365591398,65508
+P1 LiTraj,active learning with ESB prior,220,0.3010752688172043,65508
+P1 LiTraj,active learning with ESB prior,240,0.3225806451612903,65508
+P1 LiTraj,active learning with ESB prior,260,0.3655913978494624,65508
+P1 LiTraj,active learning with ESB prior,280,0.3978494623655914,65508
+P1 LiTraj,active learning with ESB prior,300,0.4327956989247312,65508
+P1 LiTraj,active learning with ESB prior,320,0.45698924731182794,65508
+P1 LiTraj,active learning with ESB prior,340,0.4838709677419355,65508
+P1 LiTraj,active learning with ESB prior,360,0.4946236559139785,65508
+P1 LiTraj,active learning with ESB prior,380,0.510752688172043,65508
+P1 LiTraj,active learning with ESB prior,400,0.543010752688172,65508
+P1 LiTraj,active learning with ESB prior,420,0.553763440860215,65508
+P1 LiTraj,active learning with ESB prior,440,0.5833333333333334,65508
+P1 LiTraj,active learning with ESB prior,460,0.6021505376344086,65508
+P1 LiTraj,active learning with ESB prior,480,0.6344086021505376,65508
+P1 LiTraj,active learning with ESB prior,500,0.6532258064516129,65508
+P1 LiTraj,active learning with ESB prior,520,0.6720430107526881,65508
+P1 LiTraj,active learning with ESB prior,540,0.6935483870967742,65508
+P1 LiTraj,active learning with ESB prior,560,0.7123655913978495,65508
+P1 LiTraj,active learning with ESB prior,580,0.7258064516129032,65508
+P1 LiTraj,active learning with ESB prior,600,0.7419354838709677,65508
+P1 LiTraj,active learning with ESB prior,620,0.7634408602150538,65508
+P1 LiTraj,active learning with ESB prior,640,0.7741935483870968,65508
+P1 LiTraj,active learning with ESB prior,660,0.7849462365591398,65508
+P1 LiTraj,active learning with ESB prior,680,0.7956989247311828,65508
+P1 LiTraj,active learning with ESB prior,700,0.8010752688172043,65508
+P1 LiTraj,active learning with ESB prior,720,0.8306451612903226,65508
+P1 LiTraj,active learning with ESB prior,740,0.8333333333333334,65508
+P1 LiTraj,active learning with ESB prior,760,0.8440860215053764,65508
+P1 LiTraj,active learning with ESB prior,780,0.8548387096774194,65508
+P1 LiTraj,active learning with ESB prior,800,0.8575268817204301,65508
+P1 LiTraj,active learning with ESB prior,820,0.8629032258064516,65508
+P1 LiTraj,active learning with ESB prior,840,0.8709677419354839,65508
+P1 LiTraj,active learning with ESB prior,860,0.8790322580645161,65508
+P1 LiTraj,active learning with ESB prior,880,0.8844086021505376,65508
+P1 LiTraj,active learning with ESB prior,900,0.8951612903225806,65508
+P1 LiTraj,active learning with ESB prior,920,0.9086021505376344,65508
+P1 LiTraj,active learning with ESB prior,940,0.9166666666666666,65508
+P1 LiTraj,active learning with ESB prior,960,0.9220430107526881,65508
+P1 LiTraj,active learning with ESB prior,980,0.9247311827956989,65508
+P1 LiTraj,active learning with ESB prior,1000,0.9354838709677419,65508
+P1 LiTraj,active learning with ESB prior,1020,0.9408602150537635,65508
+P1 LiTraj,active learning with ESB prior,1040,0.9435483870967742,65508
+P1 LiTraj,active learning with ESB prior,1060,0.9489247311827957,65508
+P1 LiTraj,active learning with ESB prior,1080,0.9650537634408602,65508
+P1 LiTraj,active learning with ESB prior,1100,0.9704301075268817,65508
+P1 LiTraj,active learning with ESB prior,1120,0.9731182795698925,65508
+P1 LiTraj,active learning with ESB prior,1140,0.978494623655914,65508
+P1 LiTraj,active learning with ESB prior,1160,0.9811827956989247,65508
+P1 LiTraj,active learning with ESB prior,1180,0.9865591397849462,65508
+P1 LiTraj,active learning with ESB prior,1200,0.989247311827957,65508
+P1 LiTraj,active learning with ESB prior,1220,0.9919354838709677,65508
+P1 LiTraj,active learning with ESB prior,1240,0.9919354838709677,65508
+P1 LiTraj,active learning with ESB prior,1260,0.9919354838709677,65508
+P1 LiTraj,active learning with ESB prior,1280,0.9946236559139785,65508
+P1 LiTraj,active learning with ESB prior,1300,1.0,65508
+P1 LiTraj,active learning with ESB prior,1320,1.0,65508
+P1 LiTraj,active learning with ESB prior,1340,1.0,65508
+P1 LiTraj,active learning with ESB prior,1360,1.0,65508
+P1 LiTraj,active learning with ESB prior,1380,1.0,65508
+P1 LiTraj,active learning with ESB prior,1400,1.0,65508
+P1 LiTraj,active learning with ESB prior,1420,1.0,65508
+P1 LiTraj,active learning with ESB prior,1440,1.0,65508
+P1 LiTraj,active learning with ESB prior,1460,1.0,65508
+P1 LiTraj,active learning with ESB prior,1480,1.0,65508
+P1 LiTraj,active learning with ESB prior,1500,1.0,65508
+P1 LiTraj,active learning with ESB prior,1520,1.0,65508
+P1 LiTraj,active learning with ESB prior,1540,1.0,65508
+P1 LiTraj,active learning with ESB prior,1560,1.0,65508
+P1 LiTraj,active learning with ESB prior,1580,1.0,65508
+P1 LiTraj,active learning with ESB prior,1600,1.0,65508
+P1 LiTraj,active learning with ESB prior,1620,1.0,65508
+P1 LiTraj,active learning with ESB prior,1640,1.0,65508
+P1 LiTraj,active learning with ESB prior,1660,1.0,65508
+P1 LiTraj,active learning with ESB prior,1680,1.0,65508
+P1 LiTraj,active learning with ESB prior,1681,1.0,65508
+P1 LiTraj,active learning with ESB prior,20,0.04032258064516129,65509
+P1 LiTraj,active learning with ESB prior,40,0.08333333333333333,65509
+P1 LiTraj,active learning with ESB prior,60,0.09946236559139784,65509
+P1 LiTraj,active learning with ESB prior,80,0.12903225806451613,65509
+P1 LiTraj,active learning with ESB prior,100,0.15053763440860216,65509
+P1 LiTraj,active learning with ESB prior,120,0.18548387096774194,65509
+P1 LiTraj,active learning with ESB prior,140,0.21505376344086022,65509
+P1 LiTraj,active learning with ESB prior,160,0.2446236559139785,65509
+P1 LiTraj,active learning with ESB prior,180,0.28225806451612906,65509
+P1 LiTraj,active learning with ESB prior,200,0.30913978494623656,65509
+P1 LiTraj,active learning with ESB prior,220,0.3279569892473118,65509
+P1 LiTraj,active learning with ESB prior,240,0.3575268817204301,65509
+P1 LiTraj,active learning with ESB prior,260,0.3924731182795699,65509
+P1 LiTraj,active learning with ESB prior,280,0.4166666666666667,65509
+P1 LiTraj,active learning with ESB prior,300,0.4274193548387097,65509
+P1 LiTraj,active learning with ESB prior,320,0.4543010752688172,65509
+P1 LiTraj,active learning with ESB prior,340,0.4946236559139785,65509
+P1 LiTraj,active learning with ESB prior,360,0.521505376344086,65509
+P1 LiTraj,active learning with ESB prior,380,0.5591397849462365,65509
+P1 LiTraj,active learning with ESB prior,400,0.5833333333333334,65509
+P1 LiTraj,active learning with ESB prior,420,0.5940860215053764,65509
+P1 LiTraj,active learning with ESB prior,440,0.6182795698924731,65509
+P1 LiTraj,active learning with ESB prior,460,0.6532258064516129,65509
+P1 LiTraj,active learning with ESB prior,480,0.6693548387096774,65509
+P1 LiTraj,active learning with ESB prior,500,0.6801075268817204,65509
+P1 LiTraj,active learning with ESB prior,520,0.6881720430107527,65509
+P1 LiTraj,active learning with ESB prior,540,0.6989247311827957,65509
+P1 LiTraj,active learning with ESB prior,560,0.7204301075268817,65509
+P1 LiTraj,active learning with ESB prior,580,0.7365591397849462,65509
+P1 LiTraj,active learning with ESB prior,600,0.7580645161290323,65509
+P1 LiTraj,active learning with ESB prior,620,0.7768817204301075,65509
+P1 LiTraj,active learning with ESB prior,640,0.793010752688172,65509
+P1 LiTraj,active learning with ESB prior,660,0.803763440860215,65509
+P1 LiTraj,active learning with ESB prior,680,0.8198924731182796,65509
+P1 LiTraj,active learning with ESB prior,700,0.8252688172043011,65509
+P1 LiTraj,active learning with ESB prior,720,0.8360215053763441,65509
+P1 LiTraj,active learning with ESB prior,740,0.8467741935483871,65509
+P1 LiTraj,active learning with ESB prior,760,0.8575268817204301,65509
+P1 LiTraj,active learning with ESB prior,780,0.8682795698924731,65509
+P1 LiTraj,active learning with ESB prior,800,0.8736559139784946,65509
+P1 LiTraj,active learning with ESB prior,820,0.8844086021505376,65509
+P1 LiTraj,active learning with ESB prior,840,0.8897849462365591,65509
+P1 LiTraj,active learning with ESB prior,860,0.8897849462365591,65509
+P1 LiTraj,active learning with ESB prior,880,0.8978494623655914,65509
+P1 LiTraj,active learning with ESB prior,900,0.9032258064516129,65509
+P1 LiTraj,active learning with ESB prior,920,0.9112903225806451,65509
+P1 LiTraj,active learning with ESB prior,940,0.9112903225806451,65509
+P1 LiTraj,active learning with ESB prior,960,0.9247311827956989,65509
+P1 LiTraj,active learning with ESB prior,980,0.9301075268817204,65509
+P1 LiTraj,active learning with ESB prior,1000,0.9381720430107527,65509
+P1 LiTraj,active learning with ESB prior,1020,0.9516129032258065,65509
+P1 LiTraj,active learning with ESB prior,1040,0.956989247311828,65509
+P1 LiTraj,active learning with ESB prior,1060,0.9650537634408602,65509
+P1 LiTraj,active learning with ESB prior,1080,0.9731182795698925,65509
+P1 LiTraj,active learning with ESB prior,1100,0.9758064516129032,65509
+P1 LiTraj,active learning with ESB prior,1120,0.9811827956989247,65509
+P1 LiTraj,active learning with ESB prior,1140,0.9838709677419355,65509
+P1 LiTraj,active learning with ESB prior,1160,0.989247311827957,65509
+P1 LiTraj,active learning with ESB prior,1180,0.9919354838709677,65509
+P1 LiTraj,active learning with ESB prior,1200,0.9919354838709677,65509
+P1 LiTraj,active learning with ESB prior,1220,0.9919354838709677,65509
+P1 LiTraj,active learning with ESB prior,1240,0.9919354838709677,65509
+P1 LiTraj,active learning with ESB prior,1260,0.9973118279569892,65509
+P1 LiTraj,active learning with ESB prior,1280,1.0,65509
+P1 LiTraj,active learning with ESB prior,1300,1.0,65509
+P1 LiTraj,active learning with ESB prior,1320,1.0,65509
+P1 LiTraj,active learning with ESB prior,1340,1.0,65509
+P1 LiTraj,active learning with ESB prior,1360,1.0,65509
+P1 LiTraj,active learning with ESB prior,1380,1.0,65509
+P1 LiTraj,active learning with ESB prior,1400,1.0,65509
+P1 LiTraj,active learning with ESB prior,1420,1.0,65509
+P1 LiTraj,active learning with ESB prior,1440,1.0,65509
+P1 LiTraj,active learning with ESB prior,1460,1.0,65509
+P1 LiTraj,active learning with ESB prior,1480,1.0,65509
+P1 LiTraj,active learning with ESB prior,1500,1.0,65509
+P1 LiTraj,active learning with ESB prior,1520,1.0,65509
+P1 LiTraj,active learning with ESB prior,1540,1.0,65509
+P1 LiTraj,active learning with ESB prior,1560,1.0,65509
+P1 LiTraj,active learning with ESB prior,1580,1.0,65509
+P1 LiTraj,active learning with ESB prior,1600,1.0,65509
+P1 LiTraj,active learning with ESB prior,1620,1.0,65509
+P1 LiTraj,active learning with ESB prior,1640,1.0,65509
+P1 LiTraj,active learning with ESB prior,1660,1.0,65509
+P1 LiTraj,active learning with ESB prior,1680,1.0,65509
+P1 LiTraj,active learning with ESB prior,1681,1.0,65509
+P1 LiTraj,active learning with ESB prior,20,0.04032258064516129,65510
+P1 LiTraj,active learning with ESB prior,40,0.07526881720430108,65510
+P1 LiTraj,active learning with ESB prior,60,0.09408602150537634,65510
+P1 LiTraj,active learning with ESB prior,80,0.11827956989247312,65510
+P1 LiTraj,active learning with ESB prior,100,0.15053763440860216,65510
+P1 LiTraj,active learning with ESB prior,120,0.1774193548387097,65510
+P1 LiTraj,active learning with ESB prior,140,0.20967741935483872,65510
+P1 LiTraj,active learning with ESB prior,160,0.22849462365591397,65510
+P1 LiTraj,active learning with ESB prior,180,0.25806451612903225,65510
+P1 LiTraj,active learning with ESB prior,200,0.28763440860215056,65510
+P1 LiTraj,active learning with ESB prior,220,0.30913978494623656,65510
+P1 LiTraj,active learning with ESB prior,240,0.3172043010752688,65510
+P1 LiTraj,active learning with ESB prior,260,0.34139784946236557,65510
+P1 LiTraj,active learning with ESB prior,280,0.3629032258064516,65510
+P1 LiTraj,active learning with ESB prior,300,0.3790322580645161,65510
+P1 LiTraj,active learning with ESB prior,320,0.40591397849462363,65510
+P1 LiTraj,active learning with ESB prior,340,0.45161290322580644,65510
+P1 LiTraj,active learning with ESB prior,360,0.489247311827957,65510
+P1 LiTraj,active learning with ESB prior,380,0.521505376344086,65510
+P1 LiTraj,active learning with ESB prior,400,0.5403225806451613,65510
+P1 LiTraj,active learning with ESB prior,420,0.5672043010752689,65510
+P1 LiTraj,active learning with ESB prior,440,0.5833333333333334,65510
+P1 LiTraj,active learning with ESB prior,460,0.6075268817204301,65510
+P1 LiTraj,active learning with ESB prior,480,0.6370967741935484,65510
+P1 LiTraj,active learning with ESB prior,500,0.6693548387096774,65510
+P1 LiTraj,active learning with ESB prior,520,0.696236559139785,65510
+P1 LiTraj,active learning with ESB prior,540,0.7043010752688172,65510
+P1 LiTraj,active learning with ESB prior,560,0.717741935483871,65510
+P1 LiTraj,active learning with ESB prior,580,0.7338709677419355,65510
+P1 LiTraj,active learning with ESB prior,600,0.7526881720430108,65510
+P1 LiTraj,active learning with ESB prior,620,0.760752688172043,65510
+P1 LiTraj,active learning with ESB prior,640,0.771505376344086,65510
+P1 LiTraj,active learning with ESB prior,660,0.782258064516129,65510
+P1 LiTraj,active learning with ESB prior,680,0.7956989247311828,65510
+P1 LiTraj,active learning with ESB prior,700,0.8118279569892473,65510
+P1 LiTraj,active learning with ESB prior,720,0.8198924731182796,65510
+P1 LiTraj,active learning with ESB prior,740,0.8440860215053764,65510
+P1 LiTraj,active learning with ESB prior,760,0.8575268817204301,65510
+P1 LiTraj,active learning with ESB prior,780,0.8655913978494624,65510
+P1 LiTraj,active learning with ESB prior,800,0.8682795698924731,65510
+P1 LiTraj,active learning with ESB prior,820,0.8709677419354839,65510
+P1 LiTraj,active learning with ESB prior,840,0.8790322580645161,65510
+P1 LiTraj,active learning with ESB prior,860,0.8870967741935484,65510
+P1 LiTraj,active learning with ESB prior,880,0.8951612903225806,65510
+P1 LiTraj,active learning with ESB prior,900,0.8978494623655914,65510
+P1 LiTraj,active learning with ESB prior,920,0.9005376344086021,65510
+P1 LiTraj,active learning with ESB prior,940,0.9005376344086021,65510
+P1 LiTraj,active learning with ESB prior,960,0.9086021505376344,65510
+P1 LiTraj,active learning with ESB prior,980,0.9301075268817204,65510
+P1 LiTraj,active learning with ESB prior,1000,0.9354838709677419,65510
+P1 LiTraj,active learning with ESB prior,1020,0.9516129032258065,65510
+P1 LiTraj,active learning with ESB prior,1040,0.9596774193548387,65510
+P1 LiTraj,active learning with ESB prior,1060,0.9596774193548387,65510
+P1 LiTraj,active learning with ESB prior,1080,0.9650537634408602,65510
+P1 LiTraj,active learning with ESB prior,1100,0.967741935483871,65510
+P1 LiTraj,active learning with ESB prior,1120,0.9758064516129032,65510
+P1 LiTraj,active learning with ESB prior,1140,0.9811827956989247,65510
+P1 LiTraj,active learning with ESB prior,1160,0.9838709677419355,65510
+P1 LiTraj,active learning with ESB prior,1180,0.989247311827957,65510
+P1 LiTraj,active learning with ESB prior,1200,0.989247311827957,65510
+P1 LiTraj,active learning with ESB prior,1220,0.9919354838709677,65510
+P1 LiTraj,active learning with ESB prior,1240,0.9973118279569892,65510
+P1 LiTraj,active learning with ESB prior,1260,1.0,65510
+P1 LiTraj,active learning with ESB prior,1280,1.0,65510
+P1 LiTraj,active learning with ESB prior,1300,1.0,65510
+P1 LiTraj,active learning with ESB prior,1320,1.0,65510
+P1 LiTraj,active learning with ESB prior,1340,1.0,65510
+P1 LiTraj,active learning with ESB prior,1360,1.0,65510
+P1 LiTraj,active learning with ESB prior,1380,1.0,65510
+P1 LiTraj,active learning with ESB prior,1400,1.0,65510
+P1 LiTraj,active learning with ESB prior,1420,1.0,65510
+P1 LiTraj,active learning with ESB prior,1440,1.0,65510
+P1 LiTraj,active learning with ESB prior,1460,1.0,65510
+P1 LiTraj,active learning with ESB prior,1480,1.0,65510
+P1 LiTraj,active learning with ESB prior,1500,1.0,65510
+P1 LiTraj,active learning with ESB prior,1520,1.0,65510
+P1 LiTraj,active learning with ESB prior,1540,1.0,65510
+P1 LiTraj,active learning with ESB prior,1560,1.0,65510
+P1 LiTraj,active learning with ESB prior,1580,1.0,65510
+P1 LiTraj,active learning with ESB prior,1600,1.0,65510
+P1 LiTraj,active learning with ESB prior,1620,1.0,65510
+P1 LiTraj,active learning with ESB prior,1640,1.0,65510
+P1 LiTraj,active learning with ESB prior,1660,1.0,65510
+P1 LiTraj,active learning with ESB prior,1680,1.0,65510
+P1 LiTraj,active learning with ESB prior,1681,1.0,65510
+P1 LiTraj,active learning without ESB,20,0.010752688172043012,65501
+P1 LiTraj,active learning without ESB,40,0.024193548387096774,65501
+P1 LiTraj,active learning without ESB,60,0.043010752688172046,65501
+P1 LiTraj,active learning without ESB,80,0.0913978494623656,65501
+P1 LiTraj,active learning without ESB,100,0.11290322580645161,65501
+P1 LiTraj,active learning without ESB,120,0.1586021505376344,65501
+P1 LiTraj,active learning without ESB,140,0.1989247311827957,65501
+P1 LiTraj,active learning without ESB,160,0.22849462365591397,65501
+P1 LiTraj,active learning without ESB,180,0.25268817204301075,65501
+P1 LiTraj,active learning without ESB,200,0.29301075268817206,65501
+P1 LiTraj,active learning without ESB,220,0.32526881720430106,65501
+P1 LiTraj,active learning without ESB,240,0.3575268817204301,65501
+P1 LiTraj,active learning without ESB,260,0.3924731182795699,65501
+P1 LiTraj,active learning without ESB,280,0.40591397849462363,65501
+P1 LiTraj,active learning without ESB,300,0.4274193548387097,65501
+P1 LiTraj,active learning without ESB,320,0.45698924731182794,65501
+P1 LiTraj,active learning without ESB,340,0.4838709677419355,65501
+P1 LiTraj,active learning without ESB,360,0.5053763440860215,65501
+P1 LiTraj,active learning without ESB,380,0.5188172043010753,65501
+P1 LiTraj,active learning without ESB,400,0.532258064516129,65501
+P1 LiTraj,active learning without ESB,420,0.5403225806451613,65501
+P1 LiTraj,active learning without ESB,440,0.5645161290322581,65501
+P1 LiTraj,active learning without ESB,460,0.5887096774193549,65501
+P1 LiTraj,active learning without ESB,480,0.5967741935483871,65501
+P1 LiTraj,active learning without ESB,500,0.6290322580645161,65501
+P1 LiTraj,active learning without ESB,520,0.6424731182795699,65501
+P1 LiTraj,active learning without ESB,540,0.6586021505376344,65501
+P1 LiTraj,active learning without ESB,560,0.6639784946236559,65501
+P1 LiTraj,active learning without ESB,580,0.6693548387096774,65501
+P1 LiTraj,active learning without ESB,600,0.6827956989247311,65501
+P1 LiTraj,active learning without ESB,620,0.6881720430107527,65501
+P1 LiTraj,active learning without ESB,640,0.6908602150537635,65501
+P1 LiTraj,active learning without ESB,660,0.706989247311828,65501
+P1 LiTraj,active learning without ESB,680,0.7204301075268817,65501
+P1 LiTraj,active learning without ESB,700,0.728494623655914,65501
+P1 LiTraj,active learning without ESB,720,0.7338709677419355,65501
+P1 LiTraj,active learning without ESB,740,0.7419354838709677,65501
+P1 LiTraj,active learning without ESB,760,0.760752688172043,65501
+P1 LiTraj,active learning without ESB,780,0.771505376344086,65501
+P1 LiTraj,active learning without ESB,800,0.782258064516129,65501
+P1 LiTraj,active learning without ESB,820,0.7903225806451613,65501
+P1 LiTraj,active learning without ESB,840,0.8064516129032258,65501
+P1 LiTraj,active learning without ESB,860,0.8118279569892473,65501
+P1 LiTraj,active learning without ESB,880,0.8333333333333334,65501
+P1 LiTraj,active learning without ESB,900,0.8413978494623656,65501
+P1 LiTraj,active learning without ESB,920,0.8440860215053764,65501
+P1 LiTraj,active learning without ESB,940,0.8629032258064516,65501
+P1 LiTraj,active learning without ESB,960,0.8736559139784946,65501
+P1 LiTraj,active learning without ESB,980,0.8790322580645161,65501
+P1 LiTraj,active learning without ESB,1000,0.8817204301075269,65501
+P1 LiTraj,active learning without ESB,1020,0.8844086021505376,65501
+P1 LiTraj,active learning without ESB,1040,0.8978494623655914,65501
+P1 LiTraj,active learning without ESB,1060,0.9059139784946236,65501
+P1 LiTraj,active learning without ESB,1080,0.9112903225806451,65501
+P1 LiTraj,active learning without ESB,1100,0.9166666666666666,65501
+P1 LiTraj,active learning without ESB,1120,0.9220430107526881,65501
+P1 LiTraj,active learning without ESB,1140,0.9327956989247311,65501
+P1 LiTraj,active learning without ESB,1160,0.9354838709677419,65501
+P1 LiTraj,active learning without ESB,1180,0.9516129032258065,65501
+P1 LiTraj,active learning without ESB,1200,0.9650537634408602,65501
+P1 LiTraj,active learning without ESB,1220,0.9650537634408602,65501
+P1 LiTraj,active learning without ESB,1240,0.9650537634408602,65501
+P1 LiTraj,active learning without ESB,1260,0.967741935483871,65501
+P1 LiTraj,active learning without ESB,1280,0.967741935483871,65501
+P1 LiTraj,active learning without ESB,1300,0.9704301075268817,65501
+P1 LiTraj,active learning without ESB,1320,0.9811827956989247,65501
+P1 LiTraj,active learning without ESB,1340,0.989247311827957,65501
+P1 LiTraj,active learning without ESB,1360,0.989247311827957,65501
+P1 LiTraj,active learning without ESB,1380,0.989247311827957,65501
+P1 LiTraj,active learning without ESB,1400,0.989247311827957,65501
+P1 LiTraj,active learning without ESB,1420,0.9919354838709677,65501
+P1 LiTraj,active learning without ESB,1440,0.9919354838709677,65501
+P1 LiTraj,active learning without ESB,1460,0.9919354838709677,65501
+P1 LiTraj,active learning without ESB,1480,0.9919354838709677,65501
+P1 LiTraj,active learning without ESB,1500,0.9919354838709677,65501
+P1 LiTraj,active learning without ESB,1520,0.9946236559139785,65501
+P1 LiTraj,active learning without ESB,1540,0.9946236559139785,65501
+P1 LiTraj,active learning without ESB,1560,0.9946236559139785,65501
+P1 LiTraj,active learning without ESB,1580,0.9946236559139785,65501
+P1 LiTraj,active learning without ESB,1600,0.9946236559139785,65501
+P1 LiTraj,active learning without ESB,1620,0.9973118279569892,65501
+P1 LiTraj,active learning without ESB,1640,1.0,65501
+P1 LiTraj,active learning without ESB,1660,1.0,65501
+P1 LiTraj,active learning without ESB,1680,1.0,65501
+P1 LiTraj,active learning without ESB,1681,1.0,65501
+P1 LiTraj,active learning without ESB,20,0.008064516129032258,65502
+P1 LiTraj,active learning without ESB,40,0.03225806451612903,65502
+P1 LiTraj,active learning without ESB,60,0.08333333333333333,65502
+P1 LiTraj,active learning without ESB,80,0.10752688172043011,65502
+P1 LiTraj,active learning without ESB,100,0.13440860215053763,65502
+P1 LiTraj,active learning without ESB,120,0.1693548387096774,65502
+P1 LiTraj,active learning without ESB,140,0.19086021505376344,65502
+P1 LiTraj,active learning without ESB,160,0.22311827956989247,65502
+P1 LiTraj,active learning without ESB,180,0.2446236559139785,65502
+P1 LiTraj,active learning without ESB,200,0.26881720430107525,65502
+P1 LiTraj,active learning without ESB,220,0.27956989247311825,65502
+P1 LiTraj,active learning without ESB,240,0.30376344086021506,65502
+P1 LiTraj,active learning without ESB,260,0.31989247311827956,65502
+P1 LiTraj,active learning without ESB,280,0.3548387096774194,65502
+P1 LiTraj,active learning without ESB,300,0.3897849462365591,65502
+P1 LiTraj,active learning without ESB,320,0.4112903225806452,65502
+P1 LiTraj,active learning without ESB,340,0.4274193548387097,65502
+P1 LiTraj,active learning without ESB,360,0.44623655913978494,65502
+P1 LiTraj,active learning without ESB,380,0.47043010752688175,65502
+P1 LiTraj,active learning without ESB,400,0.49731182795698925,65502
+P1 LiTraj,active learning without ESB,420,0.5349462365591398,65502
+P1 LiTraj,active learning without ESB,440,0.5672043010752689,65502
+P1 LiTraj,active learning without ESB,460,0.5698924731182796,65502
+P1 LiTraj,active learning without ESB,480,0.5967741935483871,65502
+P1 LiTraj,active learning without ESB,500,0.6102150537634409,65502
+P1 LiTraj,active learning without ESB,520,0.6317204301075269,65502
+P1 LiTraj,active learning without ESB,540,0.6559139784946236,65502
+P1 LiTraj,active learning without ESB,560,0.6666666666666666,65502
+P1 LiTraj,active learning without ESB,580,0.6854838709677419,65502
+P1 LiTraj,active learning without ESB,600,0.7043010752688172,65502
+P1 LiTraj,active learning without ESB,620,0.7204301075268817,65502
+P1 LiTraj,active learning without ESB,640,0.7338709677419355,65502
+P1 LiTraj,active learning without ESB,660,0.7419354838709677,65502
+P1 LiTraj,active learning without ESB,680,0.7526881720430108,65502
+P1 LiTraj,active learning without ESB,700,0.760752688172043,65502
+P1 LiTraj,active learning without ESB,720,0.7768817204301075,65502
+P1 LiTraj,active learning without ESB,740,0.7849462365591398,65502
+P1 LiTraj,active learning without ESB,760,0.7903225806451613,65502
+P1 LiTraj,active learning without ESB,780,0.7983870967741935,65502
+P1 LiTraj,active learning without ESB,800,0.8064516129032258,65502
+P1 LiTraj,active learning without ESB,820,0.8118279569892473,65502
+P1 LiTraj,active learning without ESB,840,0.8198924731182796,65502
+P1 LiTraj,active learning without ESB,860,0.8225806451612904,65502
+P1 LiTraj,active learning without ESB,880,0.8306451612903226,65502
+P1 LiTraj,active learning without ESB,900,0.8360215053763441,65502
+P1 LiTraj,active learning without ESB,920,0.8467741935483871,65502
+P1 LiTraj,active learning without ESB,940,0.8602150537634409,65502
+P1 LiTraj,active learning without ESB,960,0.8655913978494624,65502
+P1 LiTraj,active learning without ESB,980,0.8817204301075269,65502
+P1 LiTraj,active learning without ESB,1000,0.8870967741935484,65502
+P1 LiTraj,active learning without ESB,1020,0.8951612903225806,65502
+P1 LiTraj,active learning without ESB,1040,0.9005376344086021,65502
+P1 LiTraj,active learning without ESB,1060,0.9086021505376344,65502
+P1 LiTraj,active learning without ESB,1080,0.9139784946236559,65502
+P1 LiTraj,active learning without ESB,1100,0.9193548387096774,65502
+P1 LiTraj,active learning without ESB,1120,0.9381720430107527,65502
+P1 LiTraj,active learning without ESB,1140,0.9408602150537635,65502
+P1 LiTraj,active learning without ESB,1160,0.9408602150537635,65502
+P1 LiTraj,active learning without ESB,1180,0.946236559139785,65502
+P1 LiTraj,active learning without ESB,1200,0.9489247311827957,65502
+P1 LiTraj,active learning without ESB,1220,0.9623655913978495,65502
+P1 LiTraj,active learning without ESB,1240,0.9731182795698925,65502
+P1 LiTraj,active learning without ESB,1260,0.9758064516129032,65502
+P1 LiTraj,active learning without ESB,1280,0.9811827956989247,65502
+P1 LiTraj,active learning without ESB,1300,0.9838709677419355,65502
+P1 LiTraj,active learning without ESB,1320,0.989247311827957,65502
+P1 LiTraj,active learning without ESB,1340,0.989247311827957,65502
+P1 LiTraj,active learning without ESB,1360,0.9919354838709677,65502
+P1 LiTraj,active learning without ESB,1380,0.9919354838709677,65502
+P1 LiTraj,active learning without ESB,1400,0.9919354838709677,65502
+P1 LiTraj,active learning without ESB,1420,0.9919354838709677,65502
+P1 LiTraj,active learning without ESB,1440,0.9919354838709677,65502
+P1 LiTraj,active learning without ESB,1460,0.9919354838709677,65502
+P1 LiTraj,active learning without ESB,1480,0.9946236559139785,65502
+P1 LiTraj,active learning without ESB,1500,0.9946236559139785,65502
+P1 LiTraj,active learning without ESB,1520,0.9946236559139785,65502
+P1 LiTraj,active learning without ESB,1540,0.9946236559139785,65502
+P1 LiTraj,active learning without ESB,1560,0.9973118279569892,65502
+P1 LiTraj,active learning without ESB,1580,1.0,65502
+P1 LiTraj,active learning without ESB,1600,1.0,65502
+P1 LiTraj,active learning without ESB,1620,1.0,65502
+P1 LiTraj,active learning without ESB,1640,1.0,65502
+P1 LiTraj,active learning without ESB,1660,1.0,65502
+P1 LiTraj,active learning without ESB,1680,1.0,65502
+P1 LiTraj,active learning without ESB,1681,1.0,65502
+P1 LiTraj,active learning without ESB,20,0.013440860215053764,65503
+P1 LiTraj,active learning without ESB,40,0.0456989247311828,65503
+P1 LiTraj,active learning without ESB,60,0.08064516129032258,65503
+P1 LiTraj,active learning without ESB,80,0.10215053763440861,65503
+P1 LiTraj,active learning without ESB,100,0.12365591397849462,65503
+P1 LiTraj,active learning without ESB,120,0.1478494623655914,65503
+P1 LiTraj,active learning without ESB,140,0.1693548387096774,65503
+P1 LiTraj,active learning without ESB,160,0.1989247311827957,65503
+P1 LiTraj,active learning without ESB,180,0.21774193548387097,65503
+P1 LiTraj,active learning without ESB,200,0.23655913978494625,65503
+P1 LiTraj,active learning without ESB,220,0.24193548387096775,65503
+P1 LiTraj,active learning without ESB,240,0.24731182795698925,65503
+P1 LiTraj,active learning without ESB,260,0.260752688172043,65503
+P1 LiTraj,active learning without ESB,280,0.30376344086021506,65503
+P1 LiTraj,active learning without ESB,300,0.33064516129032256,65503
+P1 LiTraj,active learning without ESB,320,0.3736559139784946,65503
+P1 LiTraj,active learning without ESB,340,0.3924731182795699,65503
+P1 LiTraj,active learning without ESB,360,0.4166666666666667,65503
+P1 LiTraj,active learning without ESB,380,0.4220430107526882,65503
+P1 LiTraj,active learning without ESB,400,0.44623655913978494,65503
+P1 LiTraj,active learning without ESB,420,0.478494623655914,65503
+P1 LiTraj,active learning without ESB,440,0.5053763440860215,65503
+P1 LiTraj,active learning without ESB,460,0.5456989247311828,65503
+P1 LiTraj,active learning without ESB,480,0.5833333333333334,65503
+P1 LiTraj,active learning without ESB,500,0.6129032258064516,65503
+P1 LiTraj,active learning without ESB,520,0.6344086021505376,65503
+P1 LiTraj,active learning without ESB,540,0.6693548387096774,65503
+P1 LiTraj,active learning without ESB,560,0.6827956989247311,65503
+P1 LiTraj,active learning without ESB,580,0.7043010752688172,65503
+P1 LiTraj,active learning without ESB,600,0.7096774193548387,65503
+P1 LiTraj,active learning without ESB,620,0.7123655913978495,65503
+P1 LiTraj,active learning without ESB,640,0.7231182795698925,65503
+P1 LiTraj,active learning without ESB,660,0.728494623655914,65503
+P1 LiTraj,active learning without ESB,680,0.7419354838709677,65503
+P1 LiTraj,active learning without ESB,700,0.7526881720430108,65503
+P1 LiTraj,active learning without ESB,720,0.7580645161290323,65503
+P1 LiTraj,active learning without ESB,740,0.7661290322580645,65503
+P1 LiTraj,active learning without ESB,760,0.771505376344086,65503
+P1 LiTraj,active learning without ESB,780,0.7768817204301075,65503
+P1 LiTraj,active learning without ESB,800,0.7903225806451613,65503
+P1 LiTraj,active learning without ESB,820,0.7983870967741935,65503
+P1 LiTraj,active learning without ESB,840,0.8172043010752689,65503
+P1 LiTraj,active learning without ESB,860,0.8333333333333334,65503
+P1 LiTraj,active learning without ESB,880,0.8548387096774194,65503
+P1 LiTraj,active learning without ESB,900,0.8682795698924731,65503
+P1 LiTraj,active learning without ESB,920,0.8817204301075269,65503
+P1 LiTraj,active learning without ESB,940,0.8897849462365591,65503
+P1 LiTraj,active learning without ESB,960,0.8951612903225806,65503
+P1 LiTraj,active learning without ESB,980,0.9005376344086021,65503
+P1 LiTraj,active learning without ESB,1000,0.9112903225806451,65503
+P1 LiTraj,active learning without ESB,1020,0.9166666666666666,65503
+P1 LiTraj,active learning without ESB,1040,0.9220430107526881,65503
+P1 LiTraj,active learning without ESB,1060,0.9247311827956989,65503
+P1 LiTraj,active learning without ESB,1080,0.9301075268817204,65503
+P1 LiTraj,active learning without ESB,1100,0.9327956989247311,65503
+P1 LiTraj,active learning without ESB,1120,0.9327956989247311,65503
+P1 LiTraj,active learning without ESB,1140,0.9354838709677419,65503
+P1 LiTraj,active learning without ESB,1160,0.9489247311827957,65503
+P1 LiTraj,active learning without ESB,1180,0.9596774193548387,65503
+P1 LiTraj,active learning without ESB,1200,0.9596774193548387,65503
+P1 LiTraj,active learning without ESB,1220,0.9596774193548387,65503
+P1 LiTraj,active learning without ESB,1240,0.9650537634408602,65503
+P1 LiTraj,active learning without ESB,1260,0.9704301075268817,65503
+P1 LiTraj,active learning without ESB,1280,0.9704301075268817,65503
+P1 LiTraj,active learning without ESB,1300,0.9758064516129032,65503
+P1 LiTraj,active learning without ESB,1320,0.9811827956989247,65503
+P1 LiTraj,active learning without ESB,1340,0.9838709677419355,65503
+P1 LiTraj,active learning without ESB,1360,0.9838709677419355,65503
+P1 LiTraj,active learning without ESB,1380,0.9838709677419355,65503
+P1 LiTraj,active learning without ESB,1400,0.9838709677419355,65503
+P1 LiTraj,active learning without ESB,1420,0.9838709677419355,65503
+P1 LiTraj,active learning without ESB,1440,0.9838709677419355,65503
+P1 LiTraj,active learning without ESB,1460,0.9838709677419355,65503
+P1 LiTraj,active learning without ESB,1480,0.9946236559139785,65503
+P1 LiTraj,active learning without ESB,1500,0.9946236559139785,65503
+P1 LiTraj,active learning without ESB,1520,0.9946236559139785,65503
+P1 LiTraj,active learning without ESB,1540,0.9946236559139785,65503
+P1 LiTraj,active learning without ESB,1560,0.9946236559139785,65503
+P1 LiTraj,active learning without ESB,1580,0.9973118279569892,65503
+P1 LiTraj,active learning without ESB,1600,0.9973118279569892,65503
+P1 LiTraj,active learning without ESB,1620,0.9973118279569892,65503
+P1 LiTraj,active learning without ESB,1640,0.9973118279569892,65503
+P1 LiTraj,active learning without ESB,1660,1.0,65503
+P1 LiTraj,active learning without ESB,1680,1.0,65503
+P1 LiTraj,active learning without ESB,1681,1.0,65503
+P1 LiTraj,active learning without ESB,20,0.013440860215053764,65504
+P1 LiTraj,active learning without ESB,40,0.04032258064516129,65504
+P1 LiTraj,active learning without ESB,60,0.04032258064516129,65504
+P1 LiTraj,active learning without ESB,80,0.06720430107526881,65504
+P1 LiTraj,active learning without ESB,100,0.0967741935483871,65504
+P1 LiTraj,active learning without ESB,120,0.13172043010752688,65504
+P1 LiTraj,active learning without ESB,140,0.1532258064516129,65504
+P1 LiTraj,active learning without ESB,160,0.1881720430107527,65504
+P1 LiTraj,active learning without ESB,180,0.21505376344086022,65504
+P1 LiTraj,active learning without ESB,200,0.24731182795698925,65504
+P1 LiTraj,active learning without ESB,220,0.2903225806451613,65504
+P1 LiTraj,active learning without ESB,240,0.31989247311827956,65504
+P1 LiTraj,active learning without ESB,260,0.34946236559139787,65504
+P1 LiTraj,active learning without ESB,280,0.3682795698924731,65504
+P1 LiTraj,active learning without ESB,300,0.3951612903225806,65504
+P1 LiTraj,active learning without ESB,320,0.42473118279569894,65504
+P1 LiTraj,active learning without ESB,340,0.4327956989247312,65504
+P1 LiTraj,active learning without ESB,360,0.4543010752688172,65504
+P1 LiTraj,active learning without ESB,380,0.47580645161290325,65504
+P1 LiTraj,active learning without ESB,400,0.48655913978494625,65504
+P1 LiTraj,active learning without ESB,420,0.510752688172043,65504
+P1 LiTraj,active learning without ESB,440,0.5403225806451613,65504
+P1 LiTraj,active learning without ESB,460,0.5591397849462365,65504
+P1 LiTraj,active learning without ESB,480,0.5779569892473119,65504
+P1 LiTraj,active learning without ESB,500,0.5940860215053764,65504
+P1 LiTraj,active learning without ESB,520,0.6236559139784946,65504
+P1 LiTraj,active learning without ESB,540,0.6559139784946236,65504
+P1 LiTraj,active learning without ESB,560,0.6693548387096774,65504
+P1 LiTraj,active learning without ESB,580,0.6801075268817204,65504
+P1 LiTraj,active learning without ESB,600,0.6908602150537635,65504
+P1 LiTraj,active learning without ESB,620,0.696236559139785,65504
+P1 LiTraj,active learning without ESB,640,0.6989247311827957,65504
+P1 LiTraj,active learning without ESB,660,0.7043010752688172,65504
+P1 LiTraj,active learning without ESB,680,0.706989247311828,65504
+P1 LiTraj,active learning without ESB,700,0.7150537634408602,65504
+P1 LiTraj,active learning without ESB,720,0.7338709677419355,65504
+P1 LiTraj,active learning without ESB,740,0.7526881720430108,65504
+P1 LiTraj,active learning without ESB,760,0.760752688172043,65504
+P1 LiTraj,active learning without ESB,780,0.7661290322580645,65504
+P1 LiTraj,active learning without ESB,800,0.7741935483870968,65504
+P1 LiTraj,active learning without ESB,820,0.7876344086021505,65504
+P1 LiTraj,active learning without ESB,840,0.7956989247311828,65504
+P1 LiTraj,active learning without ESB,860,0.8064516129032258,65504
+P1 LiTraj,active learning without ESB,880,0.8145161290322581,65504
+P1 LiTraj,active learning without ESB,900,0.8252688172043011,65504
+P1 LiTraj,active learning without ESB,920,0.8413978494623656,65504
+P1 LiTraj,active learning without ESB,940,0.8494623655913979,65504
+P1 LiTraj,active learning without ESB,960,0.8602150537634409,65504
+P1 LiTraj,active learning without ESB,980,0.8709677419354839,65504
+P1 LiTraj,active learning without ESB,1000,0.8790322580645161,65504
+P1 LiTraj,active learning without ESB,1020,0.8844086021505376,65504
+P1 LiTraj,active learning without ESB,1040,0.8924731182795699,65504
+P1 LiTraj,active learning without ESB,1060,0.9032258064516129,65504
+P1 LiTraj,active learning without ESB,1080,0.9059139784946236,65504
+P1 LiTraj,active learning without ESB,1100,0.9166666666666666,65504
+P1 LiTraj,active learning without ESB,1120,0.9166666666666666,65504
+P1 LiTraj,active learning without ESB,1140,0.9220430107526881,65504
+P1 LiTraj,active learning without ESB,1160,0.9489247311827957,65504
+P1 LiTraj,active learning without ESB,1180,0.9623655913978495,65504
+P1 LiTraj,active learning without ESB,1200,0.9623655913978495,65504
+P1 LiTraj,active learning without ESB,1220,0.9623655913978495,65504
+P1 LiTraj,active learning without ESB,1240,0.9704301075268817,65504
+P1 LiTraj,active learning without ESB,1260,0.9731182795698925,65504
+P1 LiTraj,active learning without ESB,1280,0.978494623655914,65504
+P1 LiTraj,active learning without ESB,1300,0.9838709677419355,65504
+P1 LiTraj,active learning without ESB,1320,0.9865591397849462,65504
+P1 LiTraj,active learning without ESB,1340,0.989247311827957,65504
+P1 LiTraj,active learning without ESB,1360,0.989247311827957,65504
+P1 LiTraj,active learning without ESB,1380,0.989247311827957,65504
+P1 LiTraj,active learning without ESB,1400,0.989247311827957,65504
+P1 LiTraj,active learning without ESB,1420,0.989247311827957,65504
+P1 LiTraj,active learning without ESB,1440,0.989247311827957,65504
+P1 LiTraj,active learning without ESB,1460,0.989247311827957,65504
+P1 LiTraj,active learning without ESB,1480,0.989247311827957,65504
+P1 LiTraj,active learning without ESB,1500,0.989247311827957,65504
+P1 LiTraj,active learning without ESB,1520,0.9919354838709677,65504
+P1 LiTraj,active learning without ESB,1540,0.9919354838709677,65504
+P1 LiTraj,active learning without ESB,1560,0.9946236559139785,65504
+P1 LiTraj,active learning without ESB,1580,0.9946236559139785,65504
+P1 LiTraj,active learning without ESB,1600,0.9946236559139785,65504
+P1 LiTraj,active learning without ESB,1620,0.9973118279569892,65504
+P1 LiTraj,active learning without ESB,1640,0.9973118279569892,65504
+P1 LiTraj,active learning without ESB,1660,1.0,65504
+P1 LiTraj,active learning without ESB,1680,1.0,65504
+P1 LiTraj,active learning without ESB,1681,1.0,65504
+P1 LiTraj,active learning without ESB,20,0.010752688172043012,65505
+P1 LiTraj,active learning without ESB,40,0.016129032258064516,65505
+P1 LiTraj,active learning without ESB,60,0.04032258064516129,65505
+P1 LiTraj,active learning without ESB,80,0.07526881720430108,65505
+P1 LiTraj,active learning without ESB,100,0.11559139784946236,65505
+P1 LiTraj,active learning without ESB,120,0.14516129032258066,65505
+P1 LiTraj,active learning without ESB,140,0.1639784946236559,65505
+P1 LiTraj,active learning without ESB,160,0.17473118279569894,65505
+P1 LiTraj,active learning without ESB,180,0.1989247311827957,65505
+P1 LiTraj,active learning without ESB,200,0.21774193548387097,65505
+P1 LiTraj,active learning without ESB,220,0.24193548387096775,65505
+P1 LiTraj,active learning without ESB,240,0.25806451612903225,65505
+P1 LiTraj,active learning without ESB,260,0.2768817204301075,65505
+P1 LiTraj,active learning without ESB,280,0.3118279569892473,65505
+P1 LiTraj,active learning without ESB,300,0.33602150537634407,65505
+P1 LiTraj,active learning without ESB,320,0.3575268817204301,65505
+P1 LiTraj,active learning without ESB,340,0.3951612903225806,65505
+P1 LiTraj,active learning without ESB,360,0.42473118279569894,65505
+P1 LiTraj,active learning without ESB,380,0.4489247311827957,65505
+P1 LiTraj,active learning without ESB,400,0.4838709677419355,65505
+P1 LiTraj,active learning without ESB,420,0.521505376344086,65505
+P1 LiTraj,active learning without ESB,440,0.5483870967741935,65505
+P1 LiTraj,active learning without ESB,460,0.5779569892473119,65505
+P1 LiTraj,active learning without ESB,480,0.5887096774193549,65505
+P1 LiTraj,active learning without ESB,500,0.6129032258064516,65505
+P1 LiTraj,active learning without ESB,520,0.6317204301075269,65505
+P1 LiTraj,active learning without ESB,540,0.6397849462365591,65505
+P1 LiTraj,active learning without ESB,560,0.6505376344086021,65505
+P1 LiTraj,active learning without ESB,580,0.6586021505376344,65505
+P1 LiTraj,active learning without ESB,600,0.6747311827956989,65505
+P1 LiTraj,active learning without ESB,620,0.6827956989247311,65505
+P1 LiTraj,active learning without ESB,640,0.7096774193548387,65505
+P1 LiTraj,active learning without ESB,660,0.7258064516129032,65505
+P1 LiTraj,active learning without ESB,680,0.7338709677419355,65505
+P1 LiTraj,active learning without ESB,700,0.7419354838709677,65505
+P1 LiTraj,active learning without ESB,720,0.7473118279569892,65505
+P1 LiTraj,active learning without ESB,740,0.75,65505
+P1 LiTraj,active learning without ESB,760,0.7553763440860215,65505
+P1 LiTraj,active learning without ESB,780,0.7688172043010753,65505
+P1 LiTraj,active learning without ESB,800,0.7849462365591398,65505
+P1 LiTraj,active learning without ESB,820,0.7876344086021505,65505
+P1 LiTraj,active learning without ESB,840,0.8010752688172043,65505
+P1 LiTraj,active learning without ESB,860,0.8118279569892473,65505
+P1 LiTraj,active learning without ESB,880,0.8333333333333334,65505
+P1 LiTraj,active learning without ESB,900,0.8360215053763441,65505
+P1 LiTraj,active learning without ESB,920,0.8440860215053764,65505
+P1 LiTraj,active learning without ESB,940,0.8494623655913979,65505
+P1 LiTraj,active learning without ESB,960,0.8575268817204301,65505
+P1 LiTraj,active learning without ESB,980,0.8629032258064516,65505
+P1 LiTraj,active learning without ESB,1000,0.8709677419354839,65505
+P1 LiTraj,active learning without ESB,1020,0.8817204301075269,65505
+P1 LiTraj,active learning without ESB,1040,0.8817204301075269,65505
+P1 LiTraj,active learning without ESB,1060,0.8870967741935484,65505
+P1 LiTraj,active learning without ESB,1080,0.8951612903225806,65505
+P1 LiTraj,active learning without ESB,1100,0.9086021505376344,65505
+P1 LiTraj,active learning without ESB,1120,0.9247311827956989,65505
+P1 LiTraj,active learning without ESB,1140,0.9274193548387096,65505
+P1 LiTraj,active learning without ESB,1160,0.9301075268817204,65505
+P1 LiTraj,active learning without ESB,1180,0.9301075268817204,65505
+P1 LiTraj,active learning without ESB,1200,0.9327956989247311,65505
+P1 LiTraj,active learning without ESB,1220,0.9381720430107527,65505
+P1 LiTraj,active learning without ESB,1240,0.946236559139785,65505
+P1 LiTraj,active learning without ESB,1260,0.9489247311827957,65505
+P1 LiTraj,active learning without ESB,1280,0.9489247311827957,65505
+P1 LiTraj,active learning without ESB,1300,0.9516129032258065,65505
+P1 LiTraj,active learning without ESB,1320,0.956989247311828,65505
+P1 LiTraj,active learning without ESB,1340,0.9811827956989247,65505
+P1 LiTraj,active learning without ESB,1360,0.9811827956989247,65505
+P1 LiTraj,active learning without ESB,1380,0.9811827956989247,65505
+P1 LiTraj,active learning without ESB,1400,0.9811827956989247,65505
+P1 LiTraj,active learning without ESB,1420,0.9838709677419355,65505
+P1 LiTraj,active learning without ESB,1440,0.9865591397849462,65505
+P1 LiTraj,active learning without ESB,1460,0.9919354838709677,65505
+P1 LiTraj,active learning without ESB,1480,0.9946236559139785,65505
+P1 LiTraj,active learning without ESB,1500,0.9946236559139785,65505
+P1 LiTraj,active learning without ESB,1520,0.9946236559139785,65505
+P1 LiTraj,active learning without ESB,1540,0.9946236559139785,65505
+P1 LiTraj,active learning without ESB,1560,0.9946236559139785,65505
+P1 LiTraj,active learning without ESB,1580,0.9973118279569892,65505
+P1 LiTraj,active learning without ESB,1600,0.9973118279569892,65505
+P1 LiTraj,active learning without ESB,1620,1.0,65505
+P1 LiTraj,active learning without ESB,1640,1.0,65505
+P1 LiTraj,active learning without ESB,1660,1.0,65505
+P1 LiTraj,active learning without ESB,1680,1.0,65505
+P1 LiTraj,active learning without ESB,1681,1.0,65505
+P1 LiTraj,active learning without ESB,20,0.005376344086021506,65506
+P1 LiTraj,active learning without ESB,40,0.021505376344086023,65506
+P1 LiTraj,active learning without ESB,60,0.06182795698924731,65506
+P1 LiTraj,active learning without ESB,80,0.10483870967741936,65506
+P1 LiTraj,active learning without ESB,100,0.13440860215053763,65506
+P1 LiTraj,active learning without ESB,120,0.16129032258064516,65506
+P1 LiTraj,active learning without ESB,140,0.1827956989247312,65506
+P1 LiTraj,active learning without ESB,160,0.22043010752688172,65506
+P1 LiTraj,active learning without ESB,180,0.239247311827957,65506
+P1 LiTraj,active learning without ESB,200,0.26344086021505375,65506
+P1 LiTraj,active learning without ESB,220,0.29301075268817206,65506
+P1 LiTraj,active learning without ESB,240,0.3172043010752688,65506
+P1 LiTraj,active learning without ESB,260,0.34139784946236557,65506
+P1 LiTraj,active learning without ESB,280,0.3790322580645161,65506
+P1 LiTraj,active learning without ESB,300,0.41397849462365593,65506
+P1 LiTraj,active learning without ESB,320,0.42473118279569894,65506
+P1 LiTraj,active learning without ESB,340,0.4381720430107527,65506
+P1 LiTraj,active learning without ESB,360,0.4596774193548387,65506
+P1 LiTraj,active learning without ESB,380,0.47580645161290325,65506
+P1 LiTraj,active learning without ESB,400,0.48655913978494625,65506
+P1 LiTraj,active learning without ESB,420,0.5134408602150538,65506
+P1 LiTraj,active learning without ESB,440,0.5295698924731183,65506
+P1 LiTraj,active learning without ESB,460,0.543010752688172,65506
+P1 LiTraj,active learning without ESB,480,0.5591397849462365,65506
+P1 LiTraj,active learning without ESB,500,0.5833333333333334,65506
+P1 LiTraj,active learning without ESB,520,0.6021505376344086,65506
+P1 LiTraj,active learning without ESB,540,0.6155913978494624,65506
+P1 LiTraj,active learning without ESB,560,0.6290322580645161,65506
+P1 LiTraj,active learning without ESB,580,0.6505376344086021,65506
+P1 LiTraj,active learning without ESB,600,0.6720430107526881,65506
+P1 LiTraj,active learning without ESB,620,0.6881720430107527,65506
+P1 LiTraj,active learning without ESB,640,0.696236559139785,65506
+P1 LiTraj,active learning without ESB,660,0.706989247311828,65506
+P1 LiTraj,active learning without ESB,680,0.7123655913978495,65506
+P1 LiTraj,active learning without ESB,700,0.728494623655914,65506
+P1 LiTraj,active learning without ESB,720,0.7338709677419355,65506
+P1 LiTraj,active learning without ESB,740,0.739247311827957,65506
+P1 LiTraj,active learning without ESB,760,0.75,65506
+P1 LiTraj,active learning without ESB,780,0.7526881720430108,65506
+P1 LiTraj,active learning without ESB,800,0.7634408602150538,65506
+P1 LiTraj,active learning without ESB,820,0.7983870967741935,65506
+P1 LiTraj,active learning without ESB,840,0.8172043010752689,65506
+P1 LiTraj,active learning without ESB,860,0.8198924731182796,65506
+P1 LiTraj,active learning without ESB,880,0.8333333333333334,65506
+P1 LiTraj,active learning without ESB,900,0.8387096774193549,65506
+P1 LiTraj,active learning without ESB,920,0.8440860215053764,65506
+P1 LiTraj,active learning without ESB,940,0.8440860215053764,65506
+P1 LiTraj,active learning without ESB,960,0.8467741935483871,65506
+P1 LiTraj,active learning without ESB,980,0.8494623655913979,65506
+P1 LiTraj,active learning without ESB,1000,0.8521505376344086,65506
+P1 LiTraj,active learning without ESB,1020,0.8602150537634409,65506
+P1 LiTraj,active learning without ESB,1040,0.8682795698924731,65506
+P1 LiTraj,active learning without ESB,1060,0.8709677419354839,65506
+P1 LiTraj,active learning without ESB,1080,0.8817204301075269,65506
+P1 LiTraj,active learning without ESB,1100,0.8897849462365591,65506
+P1 LiTraj,active learning without ESB,1120,0.8924731182795699,65506
+P1 LiTraj,active learning without ESB,1140,0.8951612903225806,65506
+P1 LiTraj,active learning without ESB,1160,0.9220430107526881,65506
+P1 LiTraj,active learning without ESB,1180,0.9408602150537635,65506
+P1 LiTraj,active learning without ESB,1200,0.946236559139785,65506
+P1 LiTraj,active learning without ESB,1220,0.9543010752688172,65506
+P1 LiTraj,active learning without ESB,1240,0.9543010752688172,65506
+P1 LiTraj,active learning without ESB,1260,0.9623655913978495,65506
+P1 LiTraj,active learning without ESB,1280,0.967741935483871,65506
+P1 LiTraj,active learning without ESB,1300,0.9704301075268817,65506
+P1 LiTraj,active learning without ESB,1320,0.9758064516129032,65506
+P1 LiTraj,active learning without ESB,1340,0.978494623655914,65506
+P1 LiTraj,active learning without ESB,1360,0.9811827956989247,65506
+P1 LiTraj,active learning without ESB,1380,0.9811827956989247,65506
+P1 LiTraj,active learning without ESB,1400,0.9865591397849462,65506
+P1 LiTraj,active learning without ESB,1420,0.989247311827957,65506
+P1 LiTraj,active learning without ESB,1440,0.989247311827957,65506
+P1 LiTraj,active learning without ESB,1460,0.989247311827957,65506
+P1 LiTraj,active learning without ESB,1480,0.989247311827957,65506
+P1 LiTraj,active learning without ESB,1500,0.989247311827957,65506
+P1 LiTraj,active learning without ESB,1520,0.9919354838709677,65506
+P1 LiTraj,active learning without ESB,1540,0.9919354838709677,65506
+P1 LiTraj,active learning without ESB,1560,0.9946236559139785,65506
+P1 LiTraj,active learning without ESB,1580,0.9946236559139785,65506
+P1 LiTraj,active learning without ESB,1600,1.0,65506
+P1 LiTraj,active learning without ESB,1620,1.0,65506
+P1 LiTraj,active learning without ESB,1640,1.0,65506
+P1 LiTraj,active learning without ESB,1660,1.0,65506
+P1 LiTraj,active learning without ESB,1680,1.0,65506
+P1 LiTraj,active learning without ESB,1681,1.0,65506
+P1 LiTraj,active learning without ESB,20,0.008064516129032258,65507
+P1 LiTraj,active learning without ESB,40,0.03763440860215054,65507
+P1 LiTraj,active learning without ESB,60,0.06720430107526881,65507
+P1 LiTraj,active learning without ESB,80,0.10215053763440861,65507
+P1 LiTraj,active learning without ESB,100,0.12903225806451613,65507
+P1 LiTraj,active learning without ESB,120,0.15591397849462366,65507
+P1 LiTraj,active learning without ESB,140,0.1881720430107527,65507
+P1 LiTraj,active learning without ESB,160,0.20430107526881722,65507
+P1 LiTraj,active learning without ESB,180,0.24731182795698925,65507
+P1 LiTraj,active learning without ESB,200,0.2768817204301075,65507
+P1 LiTraj,active learning without ESB,220,0.3010752688172043,65507
+P1 LiTraj,active learning without ESB,240,0.32526881720430106,65507
+P1 LiTraj,active learning without ESB,260,0.3521505376344086,65507
+P1 LiTraj,active learning without ESB,280,0.3817204301075269,65507
+P1 LiTraj,active learning without ESB,300,0.3951612903225806,65507
+P1 LiTraj,active learning without ESB,320,0.4112903225806452,65507
+P1 LiTraj,active learning without ESB,340,0.4327956989247312,65507
+P1 LiTraj,active learning without ESB,360,0.45698924731182794,65507
+P1 LiTraj,active learning without ESB,380,0.4650537634408602,65507
+P1 LiTraj,active learning without ESB,400,0.48118279569892475,65507
+P1 LiTraj,active learning without ESB,420,0.49731182795698925,65507
+P1 LiTraj,active learning without ESB,440,0.5188172043010753,65507
+P1 LiTraj,active learning without ESB,460,0.5268817204301075,65507
+P1 LiTraj,active learning without ESB,480,0.532258064516129,65507
+P1 LiTraj,active learning without ESB,500,0.5483870967741935,65507
+P1 LiTraj,active learning without ESB,520,0.5645161290322581,65507
+P1 LiTraj,active learning without ESB,540,0.6021505376344086,65507
+P1 LiTraj,active learning without ESB,560,0.6370967741935484,65507
+P1 LiTraj,active learning without ESB,580,0.6532258064516129,65507
+P1 LiTraj,active learning without ESB,600,0.6693548387096774,65507
+P1 LiTraj,active learning without ESB,620,0.6854838709677419,65507
+P1 LiTraj,active learning without ESB,640,0.7096774193548387,65507
+P1 LiTraj,active learning without ESB,660,0.728494623655914,65507
+P1 LiTraj,active learning without ESB,680,0.7473118279569892,65507
+P1 LiTraj,active learning without ESB,700,0.760752688172043,65507
+P1 LiTraj,active learning without ESB,720,0.771505376344086,65507
+P1 LiTraj,active learning without ESB,740,0.7768817204301075,65507
+P1 LiTraj,active learning without ESB,760,0.7956989247311828,65507
+P1 LiTraj,active learning without ESB,780,0.7983870967741935,65507
+P1 LiTraj,active learning without ESB,800,0.8118279569892473,65507
+P1 LiTraj,active learning without ESB,820,0.8252688172043011,65507
+P1 LiTraj,active learning without ESB,840,0.8413978494623656,65507
+P1 LiTraj,active learning without ESB,860,0.8521505376344086,65507
+P1 LiTraj,active learning without ESB,880,0.8682795698924731,65507
+P1 LiTraj,active learning without ESB,900,0.8709677419354839,65507
+P1 LiTraj,active learning without ESB,920,0.8709677419354839,65507
+P1 LiTraj,active learning without ESB,940,0.8709677419354839,65507
+P1 LiTraj,active learning without ESB,960,0.8709677419354839,65507
+P1 LiTraj,active learning without ESB,980,0.8763440860215054,65507
+P1 LiTraj,active learning without ESB,1000,0.8844086021505376,65507
+P1 LiTraj,active learning without ESB,1020,0.8844086021505376,65507
+P1 LiTraj,active learning without ESB,1040,0.8978494623655914,65507
+P1 LiTraj,active learning without ESB,1060,0.9059139784946236,65507
+P1 LiTraj,active learning without ESB,1080,0.9166666666666666,65507
+P1 LiTraj,active learning without ESB,1100,0.9193548387096774,65507
+P1 LiTraj,active learning without ESB,1120,0.9220430107526881,65507
+P1 LiTraj,active learning without ESB,1140,0.9247311827956989,65507
+P1 LiTraj,active learning without ESB,1160,0.9274193548387096,65507
+P1 LiTraj,active learning without ESB,1180,0.9301075268817204,65507
+P1 LiTraj,active learning without ESB,1200,0.9301075268817204,65507
+P1 LiTraj,active learning without ESB,1220,0.9327956989247311,65507
+P1 LiTraj,active learning without ESB,1240,0.9596774193548387,65507
+P1 LiTraj,active learning without ESB,1260,0.9650537634408602,65507
+P1 LiTraj,active learning without ESB,1280,0.9758064516129032,65507
+P1 LiTraj,active learning without ESB,1300,0.9811827956989247,65507
+P1 LiTraj,active learning without ESB,1320,0.9811827956989247,65507
+P1 LiTraj,active learning without ESB,1340,0.989247311827957,65507
+P1 LiTraj,active learning without ESB,1360,0.989247311827957,65507
+P1 LiTraj,active learning without ESB,1380,0.989247311827957,65507
+P1 LiTraj,active learning without ESB,1400,0.9919354838709677,65507
+P1 LiTraj,active learning without ESB,1420,0.9946236559139785,65507
+P1 LiTraj,active learning without ESB,1440,0.9946236559139785,65507
+P1 LiTraj,active learning without ESB,1460,0.9946236559139785,65507
+P1 LiTraj,active learning without ESB,1480,0.9946236559139785,65507
+P1 LiTraj,active learning without ESB,1500,0.9946236559139785,65507
+P1 LiTraj,active learning without ESB,1520,0.9946236559139785,65507
+P1 LiTraj,active learning without ESB,1540,0.9973118279569892,65507
+P1 LiTraj,active learning without ESB,1560,0.9973118279569892,65507
+P1 LiTraj,active learning without ESB,1580,0.9973118279569892,65507
+P1 LiTraj,active learning without ESB,1600,1.0,65507
+P1 LiTraj,active learning without ESB,1620,1.0,65507
+P1 LiTraj,active learning without ESB,1640,1.0,65507
+P1 LiTraj,active learning without ESB,1660,1.0,65507
+P1 LiTraj,active learning without ESB,1680,1.0,65507
+P1 LiTraj,active learning without ESB,1681,1.0,65507
+P1 LiTraj,active learning without ESB,20,0.016129032258064516,65508
+P1 LiTraj,active learning without ESB,40,0.0456989247311828,65508
+P1 LiTraj,active learning without ESB,60,0.07526881720430108,65508
+P1 LiTraj,active learning without ESB,80,0.11021505376344086,65508
+P1 LiTraj,active learning without ESB,100,0.14516129032258066,65508
+P1 LiTraj,active learning without ESB,120,0.17204301075268819,65508
+P1 LiTraj,active learning without ESB,140,0.20430107526881722,65508
+P1 LiTraj,active learning without ESB,160,0.22043010752688172,65508
+P1 LiTraj,active learning without ESB,180,0.2661290322580645,65508
+P1 LiTraj,active learning without ESB,200,0.28225806451612906,65508
+P1 LiTraj,active learning without ESB,220,0.3118279569892473,65508
+P1 LiTraj,active learning without ESB,240,0.3387096774193548,65508
+P1 LiTraj,active learning without ESB,260,0.3790322580645161,65508
+P1 LiTraj,active learning without ESB,280,0.3951612903225806,65508
+P1 LiTraj,active learning without ESB,300,0.4220430107526882,65508
+P1 LiTraj,active learning without ESB,320,0.43010752688172044,65508
+P1 LiTraj,active learning without ESB,340,0.46236559139784944,65508
+P1 LiTraj,active learning without ESB,360,0.48655913978494625,65508
+P1 LiTraj,active learning without ESB,380,0.5053763440860215,65508
+P1 LiTraj,active learning without ESB,400,0.5134408602150538,65508
+P1 LiTraj,active learning without ESB,420,0.543010752688172,65508
+P1 LiTraj,active learning without ESB,440,0.5645161290322581,65508
+P1 LiTraj,active learning without ESB,460,0.5940860215053764,65508
+P1 LiTraj,active learning without ESB,480,0.6236559139784946,65508
+P1 LiTraj,active learning without ESB,500,0.6397849462365591,65508
+P1 LiTraj,active learning without ESB,520,0.6586021505376344,65508
+P1 LiTraj,active learning without ESB,540,0.6774193548387096,65508
+P1 LiTraj,active learning without ESB,560,0.6881720430107527,65508
+P1 LiTraj,active learning without ESB,580,0.7043010752688172,65508
+P1 LiTraj,active learning without ESB,600,0.7231182795698925,65508
+P1 LiTraj,active learning without ESB,620,0.739247311827957,65508
+P1 LiTraj,active learning without ESB,640,0.75,65508
+P1 LiTraj,active learning without ESB,660,0.7580645161290323,65508
+P1 LiTraj,active learning without ESB,680,0.7580645161290323,65508
+P1 LiTraj,active learning without ESB,700,0.7634408602150538,65508
+P1 LiTraj,active learning without ESB,720,0.7741935483870968,65508
+P1 LiTraj,active learning without ESB,740,0.7795698924731183,65508
+P1 LiTraj,active learning without ESB,760,0.793010752688172,65508
+P1 LiTraj,active learning without ESB,780,0.793010752688172,65508
+P1 LiTraj,active learning without ESB,800,0.8010752688172043,65508
+P1 LiTraj,active learning without ESB,820,0.803763440860215,65508
+P1 LiTraj,active learning without ESB,840,0.8118279569892473,65508
+P1 LiTraj,active learning without ESB,860,0.8145161290322581,65508
+P1 LiTraj,active learning without ESB,880,0.8306451612903226,65508
+P1 LiTraj,active learning without ESB,900,0.8333333333333334,65508
+P1 LiTraj,active learning without ESB,920,0.8467741935483871,65508
+P1 LiTraj,active learning without ESB,940,0.8548387096774194,65508
+P1 LiTraj,active learning without ESB,960,0.8602150537634409,65508
+P1 LiTraj,active learning without ESB,980,0.8682795698924731,65508
+P1 LiTraj,active learning without ESB,1000,0.8736559139784946,65508
+P1 LiTraj,active learning without ESB,1020,0.8763440860215054,65508
+P1 LiTraj,active learning without ESB,1040,0.8790322580645161,65508
+P1 LiTraj,active learning without ESB,1060,0.8844086021505376,65508
+P1 LiTraj,active learning without ESB,1080,0.8924731182795699,65508
+P1 LiTraj,active learning without ESB,1100,0.8978494623655914,65508
+P1 LiTraj,active learning without ESB,1120,0.9086021505376344,65508
+P1 LiTraj,active learning without ESB,1140,0.9166666666666666,65508
+P1 LiTraj,active learning without ESB,1160,0.9327956989247311,65508
+P1 LiTraj,active learning without ESB,1180,0.9408602150537635,65508
+P1 LiTraj,active learning without ESB,1200,0.9650537634408602,65508
+P1 LiTraj,active learning without ESB,1220,0.9650537634408602,65508
+P1 LiTraj,active learning without ESB,1240,0.9704301075268817,65508
+P1 LiTraj,active learning without ESB,1260,0.9758064516129032,65508
+P1 LiTraj,active learning without ESB,1280,0.9811827956989247,65508
+P1 LiTraj,active learning without ESB,1300,0.9811827956989247,65508
+P1 LiTraj,active learning without ESB,1320,0.9811827956989247,65508
+P1 LiTraj,active learning without ESB,1340,0.9811827956989247,65508
+P1 LiTraj,active learning without ESB,1360,0.9811827956989247,65508
+P1 LiTraj,active learning without ESB,1380,0.9811827956989247,65508
+P1 LiTraj,active learning without ESB,1400,0.9811827956989247,65508
+P1 LiTraj,active learning without ESB,1420,0.9865591397849462,65508
+P1 LiTraj,active learning without ESB,1440,0.989247311827957,65508
+P1 LiTraj,active learning without ESB,1460,0.989247311827957,65508
+P1 LiTraj,active learning without ESB,1480,0.989247311827957,65508
+P1 LiTraj,active learning without ESB,1500,0.989247311827957,65508
+P1 LiTraj,active learning without ESB,1520,0.9919354838709677,65508
+P1 LiTraj,active learning without ESB,1540,0.9919354838709677,65508
+P1 LiTraj,active learning without ESB,1560,0.9946236559139785,65508
+P1 LiTraj,active learning without ESB,1580,0.9946236559139785,65508
+P1 LiTraj,active learning without ESB,1600,0.9946236559139785,65508
+P1 LiTraj,active learning without ESB,1620,0.9973118279569892,65508
+P1 LiTraj,active learning without ESB,1640,1.0,65508
+P1 LiTraj,active learning without ESB,1660,1.0,65508
+P1 LiTraj,active learning without ESB,1680,1.0,65508
+P1 LiTraj,active learning without ESB,1681,1.0,65508
+P1 LiTraj,active learning without ESB,20,0.016129032258064516,65509
+P1 LiTraj,active learning without ESB,40,0.043010752688172046,65509
+P1 LiTraj,active learning without ESB,60,0.06451612903225806,65509
+P1 LiTraj,active learning without ESB,80,0.0967741935483871,65509
+P1 LiTraj,active learning without ESB,100,0.11827956989247312,65509
+P1 LiTraj,active learning without ESB,120,0.12903225806451613,65509
+P1 LiTraj,active learning without ESB,140,0.1586021505376344,65509
+P1 LiTraj,active learning without ESB,160,0.17473118279569894,65509
+P1 LiTraj,active learning without ESB,180,0.1935483870967742,65509
+P1 LiTraj,active learning without ESB,200,0.22311827956989247,65509
+P1 LiTraj,active learning without ESB,220,0.2553763440860215,65509
+P1 LiTraj,active learning without ESB,240,0.28763440860215056,65509
+P1 LiTraj,active learning without ESB,260,0.31989247311827956,65509
+P1 LiTraj,active learning without ESB,280,0.34139784946236557,65509
+P1 LiTraj,active learning without ESB,300,0.3736559139784946,65509
+P1 LiTraj,active learning without ESB,320,0.40591397849462363,65509
+P1 LiTraj,active learning without ESB,340,0.44086021505376344,65509
+P1 LiTraj,active learning without ESB,360,0.47580645161290325,65509
+P1 LiTraj,active learning without ESB,380,0.5134408602150538,65509
+P1 LiTraj,active learning without ESB,400,0.5403225806451613,65509
+P1 LiTraj,active learning without ESB,420,0.5483870967741935,65509
+P1 LiTraj,active learning without ESB,440,0.5725806451612904,65509
+P1 LiTraj,active learning without ESB,460,0.6075268817204301,65509
+P1 LiTraj,active learning without ESB,480,0.6209677419354839,65509
+P1 LiTraj,active learning without ESB,500,0.6344086021505376,65509
+P1 LiTraj,active learning without ESB,520,0.6451612903225806,65509
+P1 LiTraj,active learning without ESB,540,0.6532258064516129,65509
+P1 LiTraj,active learning without ESB,560,0.6774193548387096,65509
+P1 LiTraj,active learning without ESB,580,0.696236559139785,65509
+P1 LiTraj,active learning without ESB,600,0.7150537634408602,65509
+P1 LiTraj,active learning without ESB,620,0.7365591397849462,65509
+P1 LiTraj,active learning without ESB,640,0.7419354838709677,65509
+P1 LiTraj,active learning without ESB,660,0.7473118279569892,65509
+P1 LiTraj,active learning without ESB,680,0.7526881720430108,65509
+P1 LiTraj,active learning without ESB,700,0.7553763440860215,65509
+P1 LiTraj,active learning without ESB,720,0.7580645161290323,65509
+P1 LiTraj,active learning without ESB,740,0.7661290322580645,65509
+P1 LiTraj,active learning without ESB,760,0.7741935483870968,65509
+P1 LiTraj,active learning without ESB,780,0.7768817204301075,65509
+P1 LiTraj,active learning without ESB,800,0.793010752688172,65509
+P1 LiTraj,active learning without ESB,820,0.8118279569892473,65509
+P1 LiTraj,active learning without ESB,840,0.8279569892473119,65509
+P1 LiTraj,active learning without ESB,860,0.8440860215053764,65509
+P1 LiTraj,active learning without ESB,880,0.8521505376344086,65509
+P1 LiTraj,active learning without ESB,900,0.8629032258064516,65509
+P1 LiTraj,active learning without ESB,920,0.8655913978494624,65509
+P1 LiTraj,active learning without ESB,940,0.8709677419354839,65509
+P1 LiTraj,active learning without ESB,960,0.8709677419354839,65509
+P1 LiTraj,active learning without ESB,980,0.8709677419354839,65509
+P1 LiTraj,active learning without ESB,1000,0.8790322580645161,65509
+P1 LiTraj,active learning without ESB,1020,0.8817204301075269,65509
+P1 LiTraj,active learning without ESB,1040,0.9005376344086021,65509
+P1 LiTraj,active learning without ESB,1060,0.9059139784946236,65509
+P1 LiTraj,active learning without ESB,1080,0.9139784946236559,65509
+P1 LiTraj,active learning without ESB,1100,0.9193548387096774,65509
+P1 LiTraj,active learning without ESB,1120,0.9354838709677419,65509
+P1 LiTraj,active learning without ESB,1140,0.946236559139785,65509
+P1 LiTraj,active learning without ESB,1160,0.9489247311827957,65509
+P1 LiTraj,active learning without ESB,1180,0.956989247311828,65509
+P1 LiTraj,active learning without ESB,1200,0.956989247311828,65509
+P1 LiTraj,active learning without ESB,1220,0.956989247311828,65509
+P1 LiTraj,active learning without ESB,1240,0.9596774193548387,65509
+P1 LiTraj,active learning without ESB,1260,0.9704301075268817,65509
+P1 LiTraj,active learning without ESB,1280,0.978494623655914,65509
+P1 LiTraj,active learning without ESB,1300,0.9811827956989247,65509
+P1 LiTraj,active learning without ESB,1320,0.9838709677419355,65509
+P1 LiTraj,active learning without ESB,1340,0.9838709677419355,65509
+P1 LiTraj,active learning without ESB,1360,0.9865591397849462,65509
+P1 LiTraj,active learning without ESB,1380,0.989247311827957,65509
+P1 LiTraj,active learning without ESB,1400,0.989247311827957,65509
+P1 LiTraj,active learning without ESB,1420,0.989247311827957,65509
+P1 LiTraj,active learning without ESB,1440,0.989247311827957,65509
+P1 LiTraj,active learning without ESB,1460,0.989247311827957,65509
+P1 LiTraj,active learning without ESB,1480,0.989247311827957,65509
+P1 LiTraj,active learning without ESB,1500,0.9919354838709677,65509
+P1 LiTraj,active learning without ESB,1520,0.9919354838709677,65509
+P1 LiTraj,active learning without ESB,1540,0.9919354838709677,65509
+P1 LiTraj,active learning without ESB,1560,0.9946236559139785,65509
+P1 LiTraj,active learning without ESB,1580,0.9946236559139785,65509
+P1 LiTraj,active learning without ESB,1600,0.9946236559139785,65509
+P1 LiTraj,active learning without ESB,1620,0.9973118279569892,65509
+P1 LiTraj,active learning without ESB,1640,0.9973118279569892,65509
+P1 LiTraj,active learning without ESB,1660,1.0,65509
+P1 LiTraj,active learning without ESB,1680,1.0,65509
+P1 LiTraj,active learning without ESB,1681,1.0,65509
+P1 LiTraj,active learning without ESB,20,0.005376344086021506,65510
+P1 LiTraj,active learning without ESB,40,0.021505376344086023,65510
+P1 LiTraj,active learning without ESB,60,0.03763440860215054,65510
+P1 LiTraj,active learning without ESB,80,0.07795698924731183,65510
+P1 LiTraj,active learning without ESB,100,0.11021505376344086,65510
+P1 LiTraj,active learning without ESB,120,0.1532258064516129,65510
+P1 LiTraj,active learning without ESB,140,0.18010752688172044,65510
+P1 LiTraj,active learning without ESB,160,0.20161290322580644,65510
+P1 LiTraj,active learning without ESB,180,0.22580645161290322,65510
+P1 LiTraj,active learning without ESB,200,0.25806451612903225,65510
+P1 LiTraj,active learning without ESB,220,0.27419354838709675,65510
+P1 LiTraj,active learning without ESB,240,0.29838709677419356,65510
+P1 LiTraj,active learning without ESB,260,0.30376344086021506,65510
+P1 LiTraj,active learning without ESB,280,0.32526881720430106,65510
+P1 LiTraj,active learning without ESB,300,0.3521505376344086,65510
+P1 LiTraj,active learning without ESB,320,0.3897849462365591,65510
+P1 LiTraj,active learning without ESB,340,0.4220430107526882,65510
+P1 LiTraj,active learning without ESB,360,0.44086021505376344,65510
+P1 LiTraj,active learning without ESB,380,0.45161290322580644,65510
+P1 LiTraj,active learning without ESB,400,0.46236559139784944,65510
+P1 LiTraj,active learning without ESB,420,0.48118279569892475,65510
+P1 LiTraj,active learning without ESB,440,0.5,65510
+P1 LiTraj,active learning without ESB,460,0.5161290322580645,65510
+P1 LiTraj,active learning without ESB,480,0.5376344086021505,65510
+P1 LiTraj,active learning without ESB,500,0.5564516129032258,65510
+P1 LiTraj,active learning without ESB,520,0.5860215053763441,65510
+P1 LiTraj,active learning without ESB,540,0.6155913978494624,65510
+P1 LiTraj,active learning without ESB,560,0.6397849462365591,65510
+P1 LiTraj,active learning without ESB,580,0.6586021505376344,65510
+P1 LiTraj,active learning without ESB,600,0.6854838709677419,65510
+P1 LiTraj,active learning without ESB,620,0.6908602150537635,65510
+P1 LiTraj,active learning without ESB,640,0.7016129032258065,65510
+P1 LiTraj,active learning without ESB,660,0.7150537634408602,65510
+P1 LiTraj,active learning without ESB,680,0.7258064516129032,65510
+P1 LiTraj,active learning without ESB,700,0.7446236559139785,65510
+P1 LiTraj,active learning without ESB,720,0.7634408602150538,65510
+P1 LiTraj,active learning without ESB,740,0.771505376344086,65510
+P1 LiTraj,active learning without ESB,760,0.7876344086021505,65510
+P1 LiTraj,active learning without ESB,780,0.803763440860215,65510
+P1 LiTraj,active learning without ESB,800,0.8252688172043011,65510
+P1 LiTraj,active learning without ESB,820,0.8387096774193549,65510
+P1 LiTraj,active learning without ESB,840,0.8494623655913979,65510
+P1 LiTraj,active learning without ESB,860,0.8548387096774194,65510
+P1 LiTraj,active learning without ESB,880,0.8602150537634409,65510
+P1 LiTraj,active learning without ESB,900,0.8655913978494624,65510
+P1 LiTraj,active learning without ESB,920,0.8655913978494624,65510
+P1 LiTraj,active learning without ESB,940,0.8709677419354839,65510
+P1 LiTraj,active learning without ESB,960,0.8709677419354839,65510
+P1 LiTraj,active learning without ESB,980,0.8790322580645161,65510
+P1 LiTraj,active learning without ESB,1000,0.8817204301075269,65510
+P1 LiTraj,active learning without ESB,1020,0.8870967741935484,65510
+P1 LiTraj,active learning without ESB,1040,0.8870967741935484,65510
+P1 LiTraj,active learning without ESB,1060,0.8924731182795699,65510
+P1 LiTraj,active learning without ESB,1080,0.9059139784946236,65510
+P1 LiTraj,active learning without ESB,1100,0.9166666666666666,65510
+P1 LiTraj,active learning without ESB,1120,0.9193548387096774,65510
+P1 LiTraj,active learning without ESB,1140,0.9274193548387096,65510
+P1 LiTraj,active learning without ESB,1160,0.9274193548387096,65510
+P1 LiTraj,active learning without ESB,1180,0.9354838709677419,65510
+P1 LiTraj,active learning without ESB,1200,0.9408602150537635,65510
+P1 LiTraj,active learning without ESB,1220,0.946236559139785,65510
+P1 LiTraj,active learning without ESB,1240,0.946236559139785,65510
+P1 LiTraj,active learning without ESB,1260,0.9596774193548387,65510
+P1 LiTraj,active learning without ESB,1280,0.967741935483871,65510
+P1 LiTraj,active learning without ESB,1300,0.967741935483871,65510
+P1 LiTraj,active learning without ESB,1320,0.989247311827957,65510
+P1 LiTraj,active learning without ESB,1340,0.989247311827957,65510
+P1 LiTraj,active learning without ESB,1360,0.9946236559139785,65510
+P1 LiTraj,active learning without ESB,1380,0.9946236559139785,65510
+P1 LiTraj,active learning without ESB,1400,0.9946236559139785,65510
+P1 LiTraj,active learning without ESB,1420,0.9946236559139785,65510
+P1 LiTraj,active learning without ESB,1440,0.9946236559139785,65510
+P1 LiTraj,active learning without ESB,1460,0.9946236559139785,65510
+P1 LiTraj,active learning without ESB,1480,0.9946236559139785,65510
+P1 LiTraj,active learning without ESB,1500,0.9973118279569892,65510
+P1 LiTraj,active learning without ESB,1520,0.9973118279569892,65510
+P1 LiTraj,active learning without ESB,1540,0.9973118279569892,65510
+P1 LiTraj,active learning without ESB,1560,0.9973118279569892,65510
+P1 LiTraj,active learning without ESB,1580,0.9973118279569892,65510
+P1 LiTraj,active learning without ESB,1600,0.9973118279569892,65510
+P1 LiTraj,active learning without ESB,1620,1.0,65510
+P1 LiTraj,active learning without ESB,1640,1.0,65510
+P1 LiTraj,active learning without ESB,1660,1.0,65510
+P1 LiTraj,active learning without ESB,1680,1.0,65510
+P1 LiTraj,active learning without ESB,1681,1.0,65510
+P2f UMA-final Li,random order (mean of 200),20,0.04223880597014924,-1
+P2f UMA-final Li,random order (mean of 200),40,0.08171641791044769,-1
+P2f UMA-final Li,random order (mean of 200),60,0.12246268656716403,-1
+P2f UMA-final Li,random order (mean of 200),80,0.1623134328358207,-1
+P2f UMA-final Li,random order (mean of 200),100,0.2075373134328358,-1
+P2f UMA-final Li,random order (mean of 200),120,0.25141791044776124,-1
+P2f UMA-final Li,random order (mean of 200),140,0.2929850746268655,-1
+P2f UMA-final Li,random order (mean of 200),160,0.3355970149253732,-1
+P2f UMA-final Li,random order (mean of 200),180,0.37999999999999995,-1
+P2f UMA-final Li,random order (mean of 200),200,0.42074626865671616,-1
+P2f UMA-final Li,random order (mean of 200),220,0.4643283582089549,-1
+P2f UMA-final Li,random order (mean of 200),240,0.5064179104477613,-1
+P2f UMA-final Li,random order (mean of 200),260,0.5470149253731345,-1
+P2f UMA-final Li,random order (mean of 200),280,0.585820895522388,-1
+P2f UMA-final Li,random order (mean of 200),300,0.6289552238805975,-1
+P2f UMA-final Li,random order (mean of 200),320,0.6737313432835816,-1
+P2f UMA-final Li,random order (mean of 200),340,0.7158955223880598,-1
+P2f UMA-final Li,random order (mean of 200),360,0.7578358208955226,-1
+P2f UMA-final Li,random order (mean of 200),380,0.8004477611940295,-1
+P2f UMA-final Li,random order (mean of 200),400,0.8459701492537299,-1
+P2f UMA-final Li,random order (mean of 200),420,0.8875373134328362,-1
+P2f UMA-final Li,random order (mean of 200),440,0.9311940298507467,-1
+P2f UMA-final Li,random order (mean of 200),460,0.9755970149253718,-1
+P2f UMA-final Li,random order (mean of 200),472,1.0,-1
+P2f UMA-final Li,hop length,20,0.208955223880597,-1
+P2f UMA-final Li,hop length,40,0.3283582089552239,-1
+P2f UMA-final Li,hop length,60,0.3880597014925373,-1
+P2f UMA-final Li,hop length,80,0.5074626865671642,-1
+P2f UMA-final Li,hop length,100,0.5373134328358209,-1
+P2f UMA-final Li,hop length,120,0.5671641791044776,-1
+P2f UMA-final Li,hop length,140,0.6119402985074627,-1
+P2f UMA-final Li,hop length,160,0.7164179104477612,-1
+P2f UMA-final Li,hop length,180,0.835820895522388,-1
+P2f UMA-final Li,hop length,200,0.8805970149253731,-1
+P2f UMA-final Li,hop length,220,0.9104477611940298,-1
+P2f UMA-final Li,hop length,240,0.9253731343283582,-1
+P2f UMA-final Li,hop length,260,0.9253731343283582,-1
+P2f UMA-final Li,hop length,280,0.9402985074626866,-1
+P2f UMA-final Li,hop length,300,0.9701492537313433,-1
+P2f UMA-final Li,hop length,320,0.9701492537313433,-1
+P2f UMA-final Li,hop length,340,0.9850746268656716,-1
+P2f UMA-final Li,hop length,360,1.0,-1
+P2f UMA-final Li,hop length,380,1.0,-1
+P2f UMA-final Li,hop length,400,1.0,-1
+P2f UMA-final Li,hop length,420,1.0,-1
+P2f UMA-final Li,hop length,440,1.0,-1
+P2f UMA-final Li,hop length,460,1.0,-1
+P2f UMA-final Li,hop length,472,1.0,-1
+P2f UMA-final Li,ESB order,20,0.08955223880597014,-1
+P2f UMA-final Li,ESB order,40,0.208955223880597,-1
+P2f UMA-final Li,ESB order,60,0.3283582089552239,-1
+P2f UMA-final Li,ESB order,80,0.47761194029850745,-1
+P2f UMA-final Li,ESB order,100,0.582089552238806,-1
+P2f UMA-final Li,ESB order,120,0.6865671641791045,-1
+P2f UMA-final Li,ESB order,140,0.7611940298507462,-1
+P2f UMA-final Li,ESB order,160,0.8208955223880597,-1
+P2f UMA-final Li,ESB order,180,0.835820895522388,-1
+P2f UMA-final Li,ESB order,200,0.8507462686567164,-1
+P2f UMA-final Li,ESB order,220,0.9402985074626866,-1
+P2f UMA-final Li,ESB order,240,0.9850746268656716,-1
+P2f UMA-final Li,ESB order,260,0.9850746268656716,-1
+P2f UMA-final Li,ESB order,280,0.9850746268656716,-1
+P2f UMA-final Li,ESB order,300,1.0,-1
+P2f UMA-final Li,ESB order,320,1.0,-1
+P2f UMA-final Li,ESB order,340,1.0,-1
+P2f UMA-final Li,ESB order,360,1.0,-1
+P2f UMA-final Li,ESB order,380,1.0,-1
+P2f UMA-final Li,ESB order,400,1.0,-1
+P2f UMA-final Li,ESB order,420,1.0,-1
+P2f UMA-final Li,ESB order,440,1.0,-1
+P2f UMA-final Li,ESB order,460,1.0,-1
+P2f UMA-final Li,ESB order,472,1.0,-1
+P2f UMA-final Li,active learning with ESB prior,20,0.08955223880597014,65501
+P2f UMA-final Li,active learning with ESB prior,40,0.2835820895522388,65501
+P2f UMA-final Li,active learning with ESB prior,60,0.417910447761194,65501
+P2f UMA-final Li,active learning with ESB prior,80,0.5223880597014925,65501
+P2f UMA-final Li,active learning with ESB prior,100,0.6268656716417911,65501
+P2f UMA-final Li,active learning with ESB prior,120,0.7611940298507462,65501
+P2f UMA-final Li,active learning with ESB prior,140,0.835820895522388,65501
+P2f UMA-final Li,active learning with ESB prior,160,0.8955223880597015,65501
+P2f UMA-final Li,active learning with ESB prior,180,0.9253731343283582,65501
+P2f UMA-final Li,active learning with ESB prior,200,0.9402985074626866,65501
+P2f UMA-final Li,active learning with ESB prior,220,0.9701492537313433,65501
+P2f UMA-final Li,active learning with ESB prior,240,0.9850746268656716,65501
+P2f UMA-final Li,active learning with ESB prior,260,0.9850746268656716,65501
+P2f UMA-final Li,active learning with ESB prior,280,1.0,65501
+P2f UMA-final Li,active learning with ESB prior,300,1.0,65501
+P2f UMA-final Li,active learning with ESB prior,320,1.0,65501
+P2f UMA-final Li,active learning with ESB prior,340,1.0,65501
+P2f UMA-final Li,active learning with ESB prior,360,1.0,65501
+P2f UMA-final Li,active learning with ESB prior,380,1.0,65501
+P2f UMA-final Li,active learning with ESB prior,400,1.0,65501
+P2f UMA-final Li,active learning with ESB prior,420,1.0,65501
+P2f UMA-final Li,active learning with ESB prior,440,1.0,65501
+P2f UMA-final Li,active learning with ESB prior,460,1.0,65501
+P2f UMA-final Li,active learning with ESB prior,472,1.0,65501
+P2f UMA-final Li,active learning with ESB prior,20,0.08955223880597014,65502
+P2f UMA-final Li,active learning with ESB prior,40,0.26865671641791045,65502
+P2f UMA-final Li,active learning with ESB prior,60,0.43283582089552236,65502
+P2f UMA-final Li,active learning with ESB prior,80,0.5522388059701493,65502
+P2f UMA-final Li,active learning with ESB prior,100,0.7014925373134329,65502
+P2f UMA-final Li,active learning with ESB prior,120,0.7761194029850746,65502
+P2f UMA-final Li,active learning with ESB prior,140,0.8507462686567164,65502
+P2f UMA-final Li,active learning with ESB prior,160,0.8955223880597015,65502
+P2f UMA-final Li,active learning with ESB prior,180,0.9253731343283582,65502
+P2f UMA-final Li,active learning with ESB prior,200,0.9253731343283582,65502
+P2f UMA-final Li,active learning with ESB prior,220,0.9402985074626866,65502
+P2f UMA-final Li,active learning with ESB prior,240,0.9701492537313433,65502
+P2f UMA-final Li,active learning with ESB prior,260,0.9850746268656716,65502
+P2f UMA-final Li,active learning with ESB prior,280,1.0,65502
+P2f UMA-final Li,active learning with ESB prior,300,1.0,65502
+P2f UMA-final Li,active learning with ESB prior,320,1.0,65502
+P2f UMA-final Li,active learning with ESB prior,340,1.0,65502
+P2f UMA-final Li,active learning with ESB prior,360,1.0,65502
+P2f UMA-final Li,active learning with ESB prior,380,1.0,65502
+P2f UMA-final Li,active learning with ESB prior,400,1.0,65502
+P2f UMA-final Li,active learning with ESB prior,420,1.0,65502
+P2f UMA-final Li,active learning with ESB prior,440,1.0,65502
+P2f UMA-final Li,active learning with ESB prior,460,1.0,65502
+P2f UMA-final Li,active learning with ESB prior,472,1.0,65502
+P2f UMA-final Li,active learning with ESB prior,20,0.08955223880597014,65503
+P2f UMA-final Li,active learning with ESB prior,40,0.29850746268656714,65503
+P2f UMA-final Li,active learning with ESB prior,60,0.44776119402985076,65503
+P2f UMA-final Li,active learning with ESB prior,80,0.5223880597014925,65503
+P2f UMA-final Li,active learning with ESB prior,100,0.6417910447761194,65503
+P2f UMA-final Li,active learning with ESB prior,120,0.746268656716418,65503
+P2f UMA-final Li,active learning with ESB prior,140,0.835820895522388,65503
+P2f UMA-final Li,active learning with ESB prior,160,0.9104477611940298,65503
+P2f UMA-final Li,active learning with ESB prior,180,0.9253731343283582,65503
+P2f UMA-final Li,active learning with ESB prior,200,0.9253731343283582,65503
+P2f UMA-final Li,active learning with ESB prior,220,0.9402985074626866,65503
+P2f UMA-final Li,active learning with ESB prior,240,0.9850746268656716,65503
+P2f UMA-final Li,active learning with ESB prior,260,0.9850746268656716,65503
+P2f UMA-final Li,active learning with ESB prior,280,0.9850746268656716,65503
+P2f UMA-final Li,active learning with ESB prior,300,1.0,65503
+P2f UMA-final Li,active learning with ESB prior,320,1.0,65503
+P2f UMA-final Li,active learning with ESB prior,340,1.0,65503
+P2f UMA-final Li,active learning with ESB prior,360,1.0,65503
+P2f UMA-final Li,active learning with ESB prior,380,1.0,65503
+P2f UMA-final Li,active learning with ESB prior,400,1.0,65503
+P2f UMA-final Li,active learning with ESB prior,420,1.0,65503
+P2f UMA-final Li,active learning with ESB prior,440,1.0,65503
+P2f UMA-final Li,active learning with ESB prior,460,1.0,65503
+P2f UMA-final Li,active learning with ESB prior,472,1.0,65503
+P2f UMA-final Li,active learning with ESB prior,20,0.08955223880597014,65504
+P2f UMA-final Li,active learning with ESB prior,40,0.31343283582089554,65504
+P2f UMA-final Li,active learning with ESB prior,60,0.47761194029850745,65504
+P2f UMA-final Li,active learning with ESB prior,80,0.582089552238806,65504
+P2f UMA-final Li,active learning with ESB prior,100,0.6716417910447762,65504
+P2f UMA-final Li,active learning with ESB prior,120,0.746268656716418,65504
+P2f UMA-final Li,active learning with ESB prior,140,0.835820895522388,65504
+P2f UMA-final Li,active learning with ESB prior,160,0.8805970149253731,65504
+P2f UMA-final Li,active learning with ESB prior,180,0.9253731343283582,65504
+P2f UMA-final Li,active learning with ESB prior,200,0.9253731343283582,65504
+P2f UMA-final Li,active learning with ESB prior,220,0.9701492537313433,65504
+P2f UMA-final Li,active learning with ESB prior,240,0.9850746268656716,65504
+P2f UMA-final Li,active learning with ESB prior,260,0.9850746268656716,65504
+P2f UMA-final Li,active learning with ESB prior,280,0.9850746268656716,65504
+P2f UMA-final Li,active learning with ESB prior,300,1.0,65504
+P2f UMA-final Li,active learning with ESB prior,320,1.0,65504
+P2f UMA-final Li,active learning with ESB prior,340,1.0,65504
+P2f UMA-final Li,active learning with ESB prior,360,1.0,65504
+P2f UMA-final Li,active learning with ESB prior,380,1.0,65504
+P2f UMA-final Li,active learning with ESB prior,400,1.0,65504
+P2f UMA-final Li,active learning with ESB prior,420,1.0,65504
+P2f UMA-final Li,active learning with ESB prior,440,1.0,65504
+P2f UMA-final Li,active learning with ESB prior,460,1.0,65504
+P2f UMA-final Li,active learning with ESB prior,472,1.0,65504
+P2f UMA-final Li,active learning with ESB prior,20,0.08955223880597014,65505
+P2f UMA-final Li,active learning with ESB prior,40,0.29850746268656714,65505
+P2f UMA-final Li,active learning with ESB prior,60,0.4626865671641791,65505
+P2f UMA-final Li,active learning with ESB prior,80,0.5671641791044776,65505
+P2f UMA-final Li,active learning with ESB prior,100,0.6716417910447762,65505
+P2f UMA-final Li,active learning with ESB prior,120,0.7761194029850746,65505
+P2f UMA-final Li,active learning with ESB prior,140,0.8507462686567164,65505
+P2f UMA-final Li,active learning with ESB prior,160,0.8955223880597015,65505
+P2f UMA-final Li,active learning with ESB prior,180,0.9253731343283582,65505
+P2f UMA-final Li,active learning with ESB prior,200,0.9402985074626866,65505
+P2f UMA-final Li,active learning with ESB prior,220,0.9850746268656716,65505
+P2f UMA-final Li,active learning with ESB prior,240,0.9850746268656716,65505
+P2f UMA-final Li,active learning with ESB prior,260,0.9850746268656716,65505
+P2f UMA-final Li,active learning with ESB prior,280,1.0,65505
+P2f UMA-final Li,active learning with ESB prior,300,1.0,65505
+P2f UMA-final Li,active learning with ESB prior,320,1.0,65505
+P2f UMA-final Li,active learning with ESB prior,340,1.0,65505
+P2f UMA-final Li,active learning with ESB prior,360,1.0,65505
+P2f UMA-final Li,active learning with ESB prior,380,1.0,65505
+P2f UMA-final Li,active learning with ESB prior,400,1.0,65505
+P2f UMA-final Li,active learning with ESB prior,420,1.0,65505
+P2f UMA-final Li,active learning with ESB prior,440,1.0,65505
+P2f UMA-final Li,active learning with ESB prior,460,1.0,65505
+P2f UMA-final Li,active learning with ESB prior,472,1.0,65505
+P2f UMA-final Li,active learning with ESB prior,20,0.08955223880597014,65506
+P2f UMA-final Li,active learning with ESB prior,40,0.26865671641791045,65506
+P2f UMA-final Li,active learning with ESB prior,60,0.44776119402985076,65506
+P2f UMA-final Li,active learning with ESB prior,80,0.6417910447761194,65506
+P2f UMA-final Li,active learning with ESB prior,100,0.6865671641791045,65506
+P2f UMA-final Li,active learning with ESB prior,120,0.7611940298507462,65506
+P2f UMA-final Li,active learning with ESB prior,140,0.835820895522388,65506
+P2f UMA-final Li,active learning with ESB prior,160,0.8955223880597015,65506
+P2f UMA-final Li,active learning with ESB prior,180,0.9253731343283582,65506
+P2f UMA-final Li,active learning with ESB prior,200,0.9253731343283582,65506
+P2f UMA-final Li,active learning with ESB prior,220,0.9402985074626866,65506
+P2f UMA-final Li,active learning with ESB prior,240,0.9850746268656716,65506
+P2f UMA-final Li,active learning with ESB prior,260,1.0,65506
+P2f UMA-final Li,active learning with ESB prior,280,1.0,65506
+P2f UMA-final Li,active learning with ESB prior,300,1.0,65506
+P2f UMA-final Li,active learning with ESB prior,320,1.0,65506
+P2f UMA-final Li,active learning with ESB prior,340,1.0,65506
+P2f UMA-final Li,active learning with ESB prior,360,1.0,65506
+P2f UMA-final Li,active learning with ESB prior,380,1.0,65506
+P2f UMA-final Li,active learning with ESB prior,400,1.0,65506
+P2f UMA-final Li,active learning with ESB prior,420,1.0,65506
+P2f UMA-final Li,active learning with ESB prior,440,1.0,65506
+P2f UMA-final Li,active learning with ESB prior,460,1.0,65506
+P2f UMA-final Li,active learning with ESB prior,472,1.0,65506
+P2f UMA-final Li,active learning with ESB prior,20,0.08955223880597014,65507
+P2f UMA-final Li,active learning with ESB prior,40,0.29850746268656714,65507
+P2f UMA-final Li,active learning with ESB prior,60,0.44776119402985076,65507
+P2f UMA-final Li,active learning with ESB prior,80,0.5074626865671642,65507
+P2f UMA-final Li,active learning with ESB prior,100,0.6567164179104478,65507
+P2f UMA-final Li,active learning with ESB prior,120,0.7611940298507462,65507
+P2f UMA-final Li,active learning with ESB prior,140,0.835820895522388,65507
+P2f UMA-final Li,active learning with ESB prior,160,0.9104477611940298,65507
+P2f UMA-final Li,active learning with ESB prior,180,0.9253731343283582,65507
+P2f UMA-final Li,active learning with ESB prior,200,0.9402985074626866,65507
+P2f UMA-final Li,active learning with ESB prior,220,0.9701492537313433,65507
+P2f UMA-final Li,active learning with ESB prior,240,0.9850746268656716,65507
+P2f UMA-final Li,active learning with ESB prior,260,0.9850746268656716,65507
+P2f UMA-final Li,active learning with ESB prior,280,0.9850746268656716,65507
+P2f UMA-final Li,active learning with ESB prior,300,1.0,65507
+P2f UMA-final Li,active learning with ESB prior,320,1.0,65507
+P2f UMA-final Li,active learning with ESB prior,340,1.0,65507
+P2f UMA-final Li,active learning with ESB prior,360,1.0,65507
+P2f UMA-final Li,active learning with ESB prior,380,1.0,65507
+P2f UMA-final Li,active learning with ESB prior,400,1.0,65507
+P2f UMA-final Li,active learning with ESB prior,420,1.0,65507
+P2f UMA-final Li,active learning with ESB prior,440,1.0,65507
+P2f UMA-final Li,active learning with ESB prior,460,1.0,65507
+P2f UMA-final Li,active learning with ESB prior,472,1.0,65507
+P2f UMA-final Li,active learning with ESB prior,20,0.08955223880597014,65508
+P2f UMA-final Li,active learning with ESB prior,40,0.31343283582089554,65508
+P2f UMA-final Li,active learning with ESB prior,60,0.44776119402985076,65508
+P2f UMA-final Li,active learning with ESB prior,80,0.582089552238806,65508
+P2f UMA-final Li,active learning with ESB prior,100,0.6567164179104478,65508
+P2f UMA-final Li,active learning with ESB prior,120,0.7611940298507462,65508
+P2f UMA-final Li,active learning with ESB prior,140,0.8059701492537313,65508
+P2f UMA-final Li,active learning with ESB prior,160,0.8507462686567164,65508
+P2f UMA-final Li,active learning with ESB prior,180,0.9253731343283582,65508
+P2f UMA-final Li,active learning with ESB prior,200,0.9253731343283582,65508
+P2f UMA-final Li,active learning with ESB prior,220,0.9701492537313433,65508
+P2f UMA-final Li,active learning with ESB prior,240,0.9850746268656716,65508
+P2f UMA-final Li,active learning with ESB prior,260,0.9850746268656716,65508
+P2f UMA-final Li,active learning with ESB prior,280,1.0,65508
+P2f UMA-final Li,active learning with ESB prior,300,1.0,65508
+P2f UMA-final Li,active learning with ESB prior,320,1.0,65508
+P2f UMA-final Li,active learning with ESB prior,340,1.0,65508
+P2f UMA-final Li,active learning with ESB prior,360,1.0,65508
+P2f UMA-final Li,active learning with ESB prior,380,1.0,65508
+P2f UMA-final Li,active learning with ESB prior,400,1.0,65508
+P2f UMA-final Li,active learning with ESB prior,420,1.0,65508
+P2f UMA-final Li,active learning with ESB prior,440,1.0,65508
+P2f UMA-final Li,active learning with ESB prior,460,1.0,65508
+P2f UMA-final Li,active learning with ESB prior,472,1.0,65508
+P2f UMA-final Li,active learning with ESB prior,20,0.08955223880597014,65509
+P2f UMA-final Li,active learning with ESB prior,40,0.29850746268656714,65509
+P2f UMA-final Li,active learning with ESB prior,60,0.4626865671641791,65509
+P2f UMA-final Li,active learning with ESB prior,80,0.47761194029850745,65509
+P2f UMA-final Li,active learning with ESB prior,100,0.6268656716417911,65509
+P2f UMA-final Li,active learning with ESB prior,120,0.7313432835820896,65509
+P2f UMA-final Li,active learning with ESB prior,140,0.835820895522388,65509
+P2f UMA-final Li,active learning with ESB prior,160,0.8805970149253731,65509
+P2f UMA-final Li,active learning with ESB prior,180,0.9104477611940298,65509
+P2f UMA-final Li,active learning with ESB prior,200,0.9253731343283582,65509
+P2f UMA-final Li,active learning with ESB prior,220,0.9402985074626866,65509
+P2f UMA-final Li,active learning with ESB prior,240,0.9701492537313433,65509
+P2f UMA-final Li,active learning with ESB prior,260,0.9850746268656716,65509
+P2f UMA-final Li,active learning with ESB prior,280,0.9850746268656716,65509
+P2f UMA-final Li,active learning with ESB prior,300,0.9850746268656716,65509
+P2f UMA-final Li,active learning with ESB prior,320,1.0,65509
+P2f UMA-final Li,active learning with ESB prior,340,1.0,65509
+P2f UMA-final Li,active learning with ESB prior,360,1.0,65509
+P2f UMA-final Li,active learning with ESB prior,380,1.0,65509
+P2f UMA-final Li,active learning with ESB prior,400,1.0,65509
+P2f UMA-final Li,active learning with ESB prior,420,1.0,65509
+P2f UMA-final Li,active learning with ESB prior,440,1.0,65509
+P2f UMA-final Li,active learning with ESB prior,460,1.0,65509
+P2f UMA-final Li,active learning with ESB prior,472,1.0,65509
+P2f UMA-final Li,active learning with ESB prior,20,0.08955223880597014,65510
+P2f UMA-final Li,active learning with ESB prior,40,0.29850746268656714,65510
+P2f UMA-final Li,active learning with ESB prior,60,0.4626865671641791,65510
+P2f UMA-final Li,active learning with ESB prior,80,0.5074626865671642,65510
+P2f UMA-final Li,active learning with ESB prior,100,0.6417910447761194,65510
+P2f UMA-final Li,active learning with ESB prior,120,0.7313432835820896,65510
+P2f UMA-final Li,active learning with ESB prior,140,0.8059701492537313,65510
+P2f UMA-final Li,active learning with ESB prior,160,0.8507462686567164,65510
+P2f UMA-final Li,active learning with ESB prior,180,0.8955223880597015,65510
+P2f UMA-final Li,active learning with ESB prior,200,0.9253731343283582,65510
+P2f UMA-final Li,active learning with ESB prior,220,0.9552238805970149,65510
+P2f UMA-final Li,active learning with ESB prior,240,0.9850746268656716,65510
+P2f UMA-final Li,active learning with ESB prior,260,0.9850746268656716,65510
+P2f UMA-final Li,active learning with ESB prior,280,0.9850746268656716,65510
+P2f UMA-final Li,active learning with ESB prior,300,0.9850746268656716,65510
+P2f UMA-final Li,active learning with ESB prior,320,1.0,65510
+P2f UMA-final Li,active learning with ESB prior,340,1.0,65510
+P2f UMA-final Li,active learning with ESB prior,360,1.0,65510
+P2f UMA-final Li,active learning with ESB prior,380,1.0,65510
+P2f UMA-final Li,active learning with ESB prior,400,1.0,65510
+P2f UMA-final Li,active learning with ESB prior,420,1.0,65510
+P2f UMA-final Li,active learning with ESB prior,440,1.0,65510
+P2f UMA-final Li,active learning with ESB prior,460,1.0,65510
+P2f UMA-final Li,active learning with ESB prior,472,1.0,65510
+P2f UMA-final Li,active learning without ESB,20,0.014925373134328358,65501
+P2f UMA-final Li,active learning without ESB,40,0.04477611940298507,65501
+P2f UMA-final Li,active learning without ESB,60,0.14925373134328357,65501
+P2f UMA-final Li,active learning without ESB,80,0.373134328358209,65501
+P2f UMA-final Li,active learning without ESB,100,0.44776119402985076,65501
+P2f UMA-final Li,active learning without ESB,120,0.5671641791044776,65501
+P2f UMA-final Li,active learning without ESB,140,0.6865671641791045,65501
+P2f UMA-final Li,active learning without ESB,160,0.8059701492537313,65501
+P2f UMA-final Li,active learning without ESB,180,0.8208955223880597,65501
+P2f UMA-final Li,active learning without ESB,200,0.8507462686567164,65501
+P2f UMA-final Li,active learning without ESB,220,0.8805970149253731,65501
+P2f UMA-final Li,active learning without ESB,240,0.9402985074626866,65501
+P2f UMA-final Li,active learning without ESB,260,0.9552238805970149,65501
+P2f UMA-final Li,active learning without ESB,280,0.9850746268656716,65501
+P2f UMA-final Li,active learning without ESB,300,0.9850746268656716,65501
+P2f UMA-final Li,active learning without ESB,320,0.9850746268656716,65501
+P2f UMA-final Li,active learning without ESB,340,0.9850746268656716,65501
+P2f UMA-final Li,active learning without ESB,360,1.0,65501
+P2f UMA-final Li,active learning without ESB,380,1.0,65501
+P2f UMA-final Li,active learning without ESB,400,1.0,65501
+P2f UMA-final Li,active learning without ESB,420,1.0,65501
+P2f UMA-final Li,active learning without ESB,440,1.0,65501
+P2f UMA-final Li,active learning without ESB,460,1.0,65501
+P2f UMA-final Li,active learning without ESB,472,1.0,65501
+P2f UMA-final Li,active learning without ESB,20,0.014925373134328358,65502
+P2f UMA-final Li,active learning without ESB,40,0.05970149253731343,65502
+P2f UMA-final Li,active learning without ESB,60,0.2537313432835821,65502
+P2f UMA-final Li,active learning without ESB,80,0.44776119402985076,65502
+P2f UMA-final Li,active learning without ESB,100,0.5373134328358209,65502
+P2f UMA-final Li,active learning without ESB,120,0.6417910447761194,65502
+P2f UMA-final Li,active learning without ESB,140,0.7611940298507462,65502
+P2f UMA-final Li,active learning without ESB,160,0.8208955223880597,65502
+P2f UMA-final Li,active learning without ESB,180,0.8208955223880597,65502
+P2f UMA-final Li,active learning without ESB,200,0.8656716417910447,65502
+P2f UMA-final Li,active learning without ESB,220,0.9104477611940298,65502
+P2f UMA-final Li,active learning without ESB,240,0.9402985074626866,65502
+P2f UMA-final Li,active learning without ESB,260,0.9701492537313433,65502
+P2f UMA-final Li,active learning without ESB,280,0.9701492537313433,65502
+P2f UMA-final Li,active learning without ESB,300,0.9850746268656716,65502
+P2f UMA-final Li,active learning without ESB,320,1.0,65502
+P2f UMA-final Li,active learning without ESB,340,1.0,65502
+P2f UMA-final Li,active learning without ESB,360,1.0,65502
+P2f UMA-final Li,active learning without ESB,380,1.0,65502
+P2f UMA-final Li,active learning without ESB,400,1.0,65502
+P2f UMA-final Li,active learning without ESB,420,1.0,65502
+P2f UMA-final Li,active learning without ESB,440,1.0,65502
+P2f UMA-final Li,active learning without ESB,460,1.0,65502
+P2f UMA-final Li,active learning without ESB,472,1.0,65502
+P2f UMA-final Li,active learning without ESB,20,0.029850746268656716,65503
+P2f UMA-final Li,active learning without ESB,40,0.22388059701492538,65503
+P2f UMA-final Li,active learning without ESB,60,0.3880597014925373,65503
+P2f UMA-final Li,active learning without ESB,80,0.47761194029850745,65503
+P2f UMA-final Li,active learning without ESB,100,0.5970149253731343,65503
+P2f UMA-final Li,active learning without ESB,120,0.6567164179104478,65503
+P2f UMA-final Li,active learning without ESB,140,0.7313432835820896,65503
+P2f UMA-final Li,active learning without ESB,160,0.8208955223880597,65503
+P2f UMA-final Li,active learning without ESB,180,0.8507462686567164,65503
+P2f UMA-final Li,active learning without ESB,200,0.8507462686567164,65503
+P2f UMA-final Li,active learning without ESB,220,0.9104477611940298,65503
+P2f UMA-final Li,active learning without ESB,240,0.9402985074626866,65503
+P2f UMA-final Li,active learning without ESB,260,0.9552238805970149,65503
+P2f UMA-final Li,active learning without ESB,280,0.9850746268656716,65503
+P2f UMA-final Li,active learning without ESB,300,0.9850746268656716,65503
+P2f UMA-final Li,active learning without ESB,320,1.0,65503
+P2f UMA-final Li,active learning without ESB,340,1.0,65503
+P2f UMA-final Li,active learning without ESB,360,1.0,65503
+P2f UMA-final Li,active learning without ESB,380,1.0,65503
+P2f UMA-final Li,active learning without ESB,400,1.0,65503
+P2f UMA-final Li,active learning without ESB,420,1.0,65503
+P2f UMA-final Li,active learning without ESB,440,1.0,65503
+P2f UMA-final Li,active learning without ESB,460,1.0,65503
+P2f UMA-final Li,active learning without ESB,472,1.0,65503
+P2f UMA-final Li,active learning without ESB,20,0.04477611940298507,65504
+P2f UMA-final Li,active learning without ESB,40,0.16417910447761194,65504
+P2f UMA-final Li,active learning without ESB,60,0.3582089552238806,65504
+P2f UMA-final Li,active learning without ESB,80,0.5223880597014925,65504
+P2f UMA-final Li,active learning without ESB,100,0.5522388059701493,65504
+P2f UMA-final Li,active learning without ESB,120,0.6417910447761194,65504
+P2f UMA-final Li,active learning without ESB,140,0.746268656716418,65504
+P2f UMA-final Li,active learning without ESB,160,0.7611940298507462,65504
+P2f UMA-final Li,active learning without ESB,180,0.835820895522388,65504
+P2f UMA-final Li,active learning without ESB,200,0.9104477611940298,65504
+P2f UMA-final Li,active learning without ESB,220,0.9552238805970149,65504
+P2f UMA-final Li,active learning without ESB,240,0.9701492537313433,65504
+P2f UMA-final Li,active learning without ESB,260,0.9850746268656716,65504
+P2f UMA-final Li,active learning without ESB,280,0.9850746268656716,65504
+P2f UMA-final Li,active learning without ESB,300,0.9850746268656716,65504
+P2f UMA-final Li,active learning without ESB,320,0.9850746268656716,65504
+P2f UMA-final Li,active learning without ESB,340,0.9850746268656716,65504
+P2f UMA-final Li,active learning without ESB,360,1.0,65504
+P2f UMA-final Li,active learning without ESB,380,1.0,65504
+P2f UMA-final Li,active learning without ESB,400,1.0,65504
+P2f UMA-final Li,active learning without ESB,420,1.0,65504
+P2f UMA-final Li,active learning without ESB,440,1.0,65504
+P2f UMA-final Li,active learning without ESB,460,1.0,65504
+P2f UMA-final Li,active learning without ESB,472,1.0,65504
+P2f UMA-final Li,active learning without ESB,20,0.029850746268656716,65505
+P2f UMA-final Li,active learning without ESB,40,0.08955223880597014,65505
+P2f UMA-final Li,active learning without ESB,60,0.31343283582089554,65505
+P2f UMA-final Li,active learning without ESB,80,0.40298507462686567,65505
+P2f UMA-final Li,active learning without ESB,100,0.5671641791044776,65505
+P2f UMA-final Li,active learning without ESB,120,0.6268656716417911,65505
+P2f UMA-final Li,active learning without ESB,140,0.7014925373134329,65505
+P2f UMA-final Li,active learning without ESB,160,0.7611940298507462,65505
+P2f UMA-final Li,active learning without ESB,180,0.835820895522388,65505
+P2f UMA-final Li,active learning without ESB,200,0.8656716417910447,65505
+P2f UMA-final Li,active learning without ESB,220,0.9104477611940298,65505
+P2f UMA-final Li,active learning without ESB,240,0.9402985074626866,65505
+P2f UMA-final Li,active learning without ESB,260,0.9552238805970149,65505
+P2f UMA-final Li,active learning without ESB,280,0.9850746268656716,65505
+P2f UMA-final Li,active learning without ESB,300,1.0,65505
+P2f UMA-final Li,active learning without ESB,320,1.0,65505
+P2f UMA-final Li,active learning without ESB,340,1.0,65505
+P2f UMA-final Li,active learning without ESB,360,1.0,65505
+P2f UMA-final Li,active learning without ESB,380,1.0,65505
+P2f UMA-final Li,active learning without ESB,400,1.0,65505
+P2f UMA-final Li,active learning without ESB,420,1.0,65505
+P2f UMA-final Li,active learning without ESB,440,1.0,65505
+P2f UMA-final Li,active learning without ESB,460,1.0,65505
+P2f UMA-final Li,active learning without ESB,472,1.0,65505
+P2f UMA-final Li,active learning without ESB,20,0.04477611940298507,65506
+P2f UMA-final Li,active learning without ESB,40,0.14925373134328357,65506
+P2f UMA-final Li,active learning without ESB,60,0.373134328358209,65506
+P2f UMA-final Li,active learning without ESB,80,0.5223880597014925,65506
+P2f UMA-final Li,active learning without ESB,100,0.6417910447761194,65506
+P2f UMA-final Li,active learning without ESB,120,0.6865671641791045,65506
+P2f UMA-final Li,active learning without ESB,140,0.7611940298507462,65506
+P2f UMA-final Li,active learning without ESB,160,0.7910447761194029,65506
+P2f UMA-final Li,active learning without ESB,180,0.835820895522388,65506
+P2f UMA-final Li,active learning without ESB,200,0.8955223880597015,65506
+P2f UMA-final Li,active learning without ESB,220,0.9552238805970149,65506
+P2f UMA-final Li,active learning without ESB,240,0.9552238805970149,65506
+P2f UMA-final Li,active learning without ESB,260,0.9701492537313433,65506
+P2f UMA-final Li,active learning without ESB,280,0.9850746268656716,65506
+P2f UMA-final Li,active learning without ESB,300,1.0,65506
+P2f UMA-final Li,active learning without ESB,320,1.0,65506
+P2f UMA-final Li,active learning without ESB,340,1.0,65506
+P2f UMA-final Li,active learning without ESB,360,1.0,65506
+P2f UMA-final Li,active learning without ESB,380,1.0,65506
+P2f UMA-final Li,active learning without ESB,400,1.0,65506
+P2f UMA-final Li,active learning without ESB,420,1.0,65506
+P2f UMA-final Li,active learning without ESB,440,1.0,65506
+P2f UMA-final Li,active learning without ESB,460,1.0,65506
+P2f UMA-final Li,active learning without ESB,472,1.0,65506
+P2f UMA-final Li,active learning without ESB,20,0.029850746268656716,65507
+P2f UMA-final Li,active learning without ESB,40,0.23880597014925373,65507
+P2f UMA-final Li,active learning without ESB,60,0.40298507462686567,65507
+P2f UMA-final Li,active learning without ESB,80,0.5223880597014925,65507
+P2f UMA-final Li,active learning without ESB,100,0.5373134328358209,65507
+P2f UMA-final Li,active learning without ESB,120,0.6119402985074627,65507
+P2f UMA-final Li,active learning without ESB,140,0.746268656716418,65507
+P2f UMA-final Li,active learning without ESB,160,0.8208955223880597,65507
+P2f UMA-final Li,active learning without ESB,180,0.8656716417910447,65507
+P2f UMA-final Li,active learning without ESB,200,0.8656716417910447,65507
+P2f UMA-final Li,active learning without ESB,220,0.9253731343283582,65507
+P2f UMA-final Li,active learning without ESB,240,0.9402985074626866,65507
+P2f UMA-final Li,active learning without ESB,260,0.9552238805970149,65507
+P2f UMA-final Li,active learning without ESB,280,0.9850746268656716,65507
+P2f UMA-final Li,active learning without ESB,300,0.9850746268656716,65507
+P2f UMA-final Li,active learning without ESB,320,0.9850746268656716,65507
+P2f UMA-final Li,active learning without ESB,340,0.9850746268656716,65507
+P2f UMA-final Li,active learning without ESB,360,0.9850746268656716,65507
+P2f UMA-final Li,active learning without ESB,380,1.0,65507
+P2f UMA-final Li,active learning without ESB,400,1.0,65507
+P2f UMA-final Li,active learning without ESB,420,1.0,65507
+P2f UMA-final Li,active learning without ESB,440,1.0,65507
+P2f UMA-final Li,active learning without ESB,460,1.0,65507
+P2f UMA-final Li,active learning without ESB,472,1.0,65507
+P2f UMA-final Li,active learning without ESB,20,0.05970149253731343,65508
+P2f UMA-final Li,active learning without ESB,40,0.19402985074626866,65508
+P2f UMA-final Li,active learning without ESB,60,0.3880597014925373,65508
+P2f UMA-final Li,active learning without ESB,80,0.4626865671641791,65508
+P2f UMA-final Li,active learning without ESB,100,0.6119402985074627,65508
+P2f UMA-final Li,active learning without ESB,120,0.6417910447761194,65508
+P2f UMA-final Li,active learning without ESB,140,0.746268656716418,65508
+P2f UMA-final Li,active learning without ESB,160,0.7611940298507462,65508
+P2f UMA-final Li,active learning without ESB,180,0.8656716417910447,65508
+P2f UMA-final Li,active learning without ESB,200,0.8805970149253731,65508
+P2f UMA-final Li,active learning without ESB,220,0.8955223880597015,65508
+P2f UMA-final Li,active learning without ESB,240,0.9701492537313433,65508
+P2f UMA-final Li,active learning without ESB,260,0.9850746268656716,65508
+P2f UMA-final Li,active learning without ESB,280,0.9850746268656716,65508
+P2f UMA-final Li,active learning without ESB,300,0.9850746268656716,65508
+P2f UMA-final Li,active learning without ESB,320,0.9850746268656716,65508
+P2f UMA-final Li,active learning without ESB,340,0.9850746268656716,65508
+P2f UMA-final Li,active learning without ESB,360,1.0,65508
+P2f UMA-final Li,active learning without ESB,380,1.0,65508
+P2f UMA-final Li,active learning without ESB,400,1.0,65508
+P2f UMA-final Li,active learning without ESB,420,1.0,65508
+P2f UMA-final Li,active learning without ESB,440,1.0,65508
+P2f UMA-final Li,active learning without ESB,460,1.0,65508
+P2f UMA-final Li,active learning without ESB,472,1.0,65508
+P2f UMA-final Li,active learning without ESB,20,0.05970149253731343,65509
+P2f UMA-final Li,active learning without ESB,40,0.13432835820895522,65509
+P2f UMA-final Li,active learning without ESB,60,0.29850746268656714,65509
+P2f UMA-final Li,active learning without ESB,80,0.40298507462686567,65509
+P2f UMA-final Li,active learning without ESB,100,0.5522388059701493,65509
+P2f UMA-final Li,active learning without ESB,120,0.6268656716417911,65509
+P2f UMA-final Li,active learning without ESB,140,0.6865671641791045,65509
+P2f UMA-final Li,active learning without ESB,160,0.7313432835820896,65509
+P2f UMA-final Li,active learning without ESB,180,0.8208955223880597,65509
+P2f UMA-final Li,active learning without ESB,200,0.8507462686567164,65509
+P2f UMA-final Li,active learning without ESB,220,0.9253731343283582,65509
+P2f UMA-final Li,active learning without ESB,240,0.9402985074626866,65509
+P2f UMA-final Li,active learning without ESB,260,0.9552238805970149,65509
+P2f UMA-final Li,active learning without ESB,280,0.9701492537313433,65509
+P2f UMA-final Li,active learning without ESB,300,0.9850746268656716,65509
+P2f UMA-final Li,active learning without ESB,320,0.9850746268656716,65509
+P2f UMA-final Li,active learning without ESB,340,1.0,65509
+P2f UMA-final Li,active learning without ESB,360,1.0,65509
+P2f UMA-final Li,active learning without ESB,380,1.0,65509
+P2f UMA-final Li,active learning without ESB,400,1.0,65509
+P2f UMA-final Li,active learning without ESB,420,1.0,65509
+P2f UMA-final Li,active learning without ESB,440,1.0,65509
+P2f UMA-final Li,active learning without ESB,460,1.0,65509
+P2f UMA-final Li,active learning without ESB,472,1.0,65509
+P2f UMA-final Li,active learning without ESB,20,0.05970149253731343,65510
+P2f UMA-final Li,active learning without ESB,40,0.26865671641791045,65510
+P2f UMA-final Li,active learning without ESB,60,0.4626865671641791,65510
+P2f UMA-final Li,active learning without ESB,80,0.5223880597014925,65510
+P2f UMA-final Li,active learning without ESB,100,0.5970149253731343,65510
+P2f UMA-final Li,active learning without ESB,120,0.6567164179104478,65510
+P2f UMA-final Li,active learning without ESB,140,0.7164179104477612,65510
+P2f UMA-final Li,active learning without ESB,160,0.7761194029850746,65510
+P2f UMA-final Li,active learning without ESB,180,0.8656716417910447,65510
+P2f UMA-final Li,active learning without ESB,200,0.9104477611940298,65510
+P2f UMA-final Li,active learning without ESB,220,0.9253731343283582,65510
+P2f UMA-final Li,active learning without ESB,240,0.9402985074626866,65510
+P2f UMA-final Li,active learning without ESB,260,0.9701492537313433,65510
+P2f UMA-final Li,active learning without ESB,280,0.9850746268656716,65510
+P2f UMA-final Li,active learning without ESB,300,0.9850746268656716,65510
+P2f UMA-final Li,active learning without ESB,320,0.9850746268656716,65510
+P2f UMA-final Li,active learning without ESB,340,1.0,65510
+P2f UMA-final Li,active learning without ESB,360,1.0,65510
+P2f UMA-final Li,active learning without ESB,380,1.0,65510
+P2f UMA-final Li,active learning without ESB,400,1.0,65510
+P2f UMA-final Li,active learning without ESB,420,1.0,65510
+P2f UMA-final Li,active learning without ESB,440,1.0,65510
+P2f UMA-final Li,active learning without ESB,460,1.0,65510
+P2f UMA-final Li,active learning without ESB,472,1.0,65510

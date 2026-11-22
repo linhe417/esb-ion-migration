@@ -1,0 +1,17 @@
+{
+ "uma": {
+  "delta": -0.07740434035081552,
+  "n_path_elements": 3642,
+  "errors": 0
+ },
+ "litraj": {
+  "delta": 0.03154319765282764,
+  "n_path_elements": 1828,
+  "errors": 0
+ },
+ "lit": {
+  "delta": -0.04602976031436469,
+  "n_path_elements": 476,
+  "errors": 0
+ }
+}

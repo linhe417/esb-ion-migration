@@ -1,0 +1,15 @@
+{
+ "ESB v1.0 dev rho": 0.7602378301255116,
+ "chosen": [
+  {
+   "cand": "P3",
+   "label": "P3 pinch energy",
+   "w": 0.5
+  },
+  {
+   "cand": "P1",
+   "label": "P1 barrier width",
+   "w": -0.1
+  }
+ ]
+}
