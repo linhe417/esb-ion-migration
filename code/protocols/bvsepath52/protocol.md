@@ -74,3 +74,19 @@ higher than ESB for Li (0.53 vs 0.40) and Na (0.57 vs 0.31) on the literature se
 S1 straight path: 0.49 (UMA), 0.19 (literature). S2 with the other mobile ions kept as Coulomb repulsors: 0.70 (UMA, below
 ESB 0.75) and 0.54 (literature, above ESB 0.43) -- registered as descriptive, so it is reported but not claimed. Median time
 per hop for BVSE-path: see results.json (sec_per_hop_median).
+
+### T1 LiTraj (appended 2026-12-13, after the run)
+nebDFT2k.zip re-downloaded with the user's OK from the official LiTraj link; SHA-256 b7a99d89...207d7f matches the value above.
+No setting changed. `src/bvsepath52.py features` (cached csv for T2/T3 reused), then `analyse_litraj`, which runs T1 alone and
+merges it into results.json (T2/T3 entries unchanged; their grid cache is not shipped).
+Coverage 1,674/1,681 (7 without a softBV pair parameter).
+
+| Set | n | rho ESB | rho BVSE-path | Delta rho [95% CI] | verdict |
+|---|---|---|---|---|---|
+| LiTraj | 1,674 | 0.618 | 0.489 | +0.129 [+0.080, +0.181] (5,000 material draws) | ESB better |
+
+Claims (rules above): ESB better on UMA and LiTraj, tie on the literature set, BVSE-path better on none, so both
+"matches or exceeds" and "outperforms an NEB-free bond-valence barrier" hold.
+Descriptive: partial rho (ESB | BVSE-path) 0.46, (BVSE-path | ESB) 0.18. BVSE-NEB (0.667) minus BVSE-path: +0.177
+[+0.137, +0.219], i.e. the NEB on the bond-valence landscape, not the bond-valence energy itself, is what makes BVSE-NEB
+stronger than ESB on LiTraj. S1 straight 0.35; S2 mobile ions kept 0.60. Macro AUC-PR ESB / BVSE-path 76.5 / 70.6.

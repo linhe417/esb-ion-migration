@@ -24,7 +24,7 @@ INK, INK2, GRID = BPP.INK, BPP.INK2, BPP.GRID
 C_ESB, C_DD, C_BV, C_HOP, C_GREY = '#2a78d6', '#eb6834', '#7d5fc9', '#e87ba4', '#9a9893'
 C_EL, C_ST = '#1b4f91', '#7fb3ea'          # ESB parts: darker / lighter step of the ESB hue
 IONS = ['Li', 'Na', 'K', 'Mg']
-plt.rcParams.update({'font.family': 'sans-serif', 'font.sans-serif': ['Helvetica', 'Arial', 'DejaVu Sans'], 'font.size': 7,
+plt.rcParams.update({'font.family': 'sans-serif', 'font.sans-serif': ['Helvetica', 'Arial', 'Liberation Sans', 'DejaVu Sans'], 'font.size': 7,
                      'axes.titlesize': 7.5, 'axes.labelsize': 7, 'xtick.labelsize': 6.5, 'ytick.labelsize': 6.5, 'legend.fontsize': 6.3})
 
 

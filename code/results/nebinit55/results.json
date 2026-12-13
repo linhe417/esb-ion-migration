@@ -1,0 +1,57 @@
+{
+ "chgnet_package": "0.4.2",
+ "sampled": 60,
+ "excluded": 0,
+ "analysed": 60,
+ "N1": {
+  "median_D": 0.0,
+  "ci": [
+   -1.0,
+   1.0
+  ],
+  "wilcoxon_p_one_sided": 0.45825033689761324,
+  "verdict": "no difference",
+  "median_steps_IDPP": 57.5,
+  "median_steps_ESB": 58.0,
+  "mean_steps_IDPP": 94.38333333333334,
+  "mean_steps_ESB": 85.25
+ },
+ "desc": {
+  "converged_IDPP": 0.9333333333333333,
+  "converged_ESB": 0.9666666666666667,
+  "median_step_ratio_ESB_over_IDPP": 1.0,
+  "frac_ESB_fewer": 0.4,
+  "frac_equal": 0.13333333333333333,
+  "same_saddle_frac_both_converged": 0.9272727272727272,
+  "n_both_converged": 55,
+  "lower_barrier_when_different": {
+   "ESB": 4,
+   "IDPP": 0
+  },
+  "median_init_minus_final_IDPP": 1.35894775390625,
+  "median_init_minus_final_ESB": 1.1891021728515625,
+  "per_ion": {
+   "K": {
+    "n": 15,
+    "median_steps_IDPP": 48.0,
+    "median_steps_ESB": 42.0
+   },
+   "Li": {
+    "n": 15,
+    "median_steps_IDPP": 54.0,
+    "median_steps_ESB": 53.0
+   },
+   "Mg": {
+    "n": 15,
+    "median_steps_IDPP": 120.0,
+    "median_steps_ESB": 91.0
+   },
+   "Na": {
+    "n": 15,
+    "median_steps_IDPP": 59.0,
+    "median_steps_ESB": 60.0
+   }
+  },
+  "wall_hours": 16.083874990145365
+ }
+}

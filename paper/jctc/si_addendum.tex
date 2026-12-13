@@ -1,0 +1,102 @@
+%% Supporting Information, part 2 (Sections S14-S16, Table S31-S32, Figure S7) of the JCTC manuscript.
+%% Part 1 (Notes S1-S13, Tables S1-S30, Figures S1-S6, pages S-1 to S-22) is built by build_si.py; merge: see build_si.py.
+%% Build: pdflatex si_addendum && bibtex si_addendum && pdflatex si_addendum && pdflatex si_addendum
+\documentclass[journal=jctcce,manuscript=suppinfo]{achemso}
+\usepackage[version=4]{mhchem}
+\usepackage{amsmath,amssymb,graphicx,booktabs,tabularx,array}
+\usepackage[hyphens]{xurl}
+\renewcommand{\thefigure}{S\arabic{figure}}
+\renewcommand{\thetable}{S\arabic{table}}
+\renewcommand{\thesection}{S\arabic{section}}
+\setcounter{section}{13}
+\setcounter{table}{30}
+\setcounter{figure}{6}
+\newcommand{\dd}{\Delta d}
+\newcommand{\EES}{\Delta E_{\mathrm{ES}}}
+\newcommand{\EESthree}{\Delta E_{\mathrm{ES,3D}}}
+
+\author{Linhe Zheng}
+\affiliation[UNSW Sydney]{UNSW Sydney, Sydney, NSW 2052, Australia}
+\author{Jodie Yuwono}
+\email{j.yuwono@unsw.edu.au}
+\affiliation[UNSW Sydney]{UNSW Sydney, Sydney, NSW 2052, Australia}
+\title{Part 2 (Sections S14--S16): An Electrostatic--Steric Barrier for Ranking Ion-Migration Paths in Inorganic Solids without Nudged Elastic Band Calculations}
+
+\begin{document}
+\setcounter{page}{23}
+
+\section{Experimental Conductivities and Li Disorder}
+\label{si:exp}
+
+\paragraph{Data.} The USMNet repository\cite{usmnet} (commit 0ffadbc) provides 326 room-temperature conductivity labels with 335 ordered CIFs supplied by its authors. We kept the 219 records with a valid ordered CIF, a point value (not one of 31 upper bounds), a traceable source and no evidence of extrapolation from high temperature, and removed nine more after checking the original papers or auditing the labels. In the ordered CIFs, each Li involved in a Li--Li or Li--framework contact below 1.5~\AA{} was moved, without using any conductivity, to a free site of its own symmetry orbit; 124 structures needed no change, 48 were repaired and 47 could not be repaired (of the 219 structures). The 163 records with a usable structure form the experimental set ($\log\sigma$ from $-10.1$ to $-1.8$; 22 families with at least two records). Doping series are families with at least three compositions, each with its own refined structure, spanning at least 0.3~dex: eight series with 70 compositions, 43 of them in the argyrodite series. The OBELiX database\cite{obelix} (commit 4eaac88) provides 285 records with a refined CIF and a numeric room-temperature conductivity in 87 families. Neither experimental set was used to develop ESB.
+
+\paragraph{Statistics.} Within each doping series, the registered statistic is the mean over series of the Spearman correlation between $-\EESthree$ and $\log\sigma$, with a one-sided permutation test (10,000 permutations of the descriptor within each series); a descriptor passes if the mean is at least 0.30 and at least six of the eight series are positive, and ESB exceeds $\dd$ if the mean difference is at least 0.15 and ESB is higher in at least six series. Within-family concordance is the fraction of within-family pairs in which the lower descriptor value goes with the higher conductivity, ties counting one half, with a family bootstrap. The Li--Li clash flag is 1 if any Li--Li distance in the ordered CIF is below 2~\AA; the OBELiX partial-occupancy flag is 1 if any Li site of the refined CIF has an occupancy below 0.99 or is shared with another species.
+
+\paragraph{Results.} In eight registered doping series from USMNet (70 compositions, each with its own refined structure), the structure-level ESB ranked the conductivities with a mean within-series $\rho$ of 0.56 (seven of eight series positive; one-sided permutation $p = 0.002$), whereas the BVSE percolation barrier did not ($-0.07$) and $\dd$ carried part of the signal (0.34; Figure~\ref{fig:exp}a). The registered criterion for ESB exceeding $\dd$ within series was met, but with seven of the eight series containing only three to five compositions, a sign test gives only $p = 0.14$. Over all 22 families with within-family pairs (970 pairs), no descriptor ordered the pairs significantly better than chance (concordance: ESB 0.61, $\dd$ 0.63, volume per anion 0.61, BVSE 0.35).
+
+Across families, the correlation of ESB with conductivity is largely an artifact (Figure~\ref{fig:exp}b). Ordered approximants of Li-disordered structures contain unphysical Li--Li contacts below 2~\AA{} (60 of 163 records), fast conductors are often Li-disordered, and these contacts lower ESB. A binary clash flag alone correlates with $\log\sigma$ at $\rho = 0.44$, close to ESB itself (0.48); among records without clashes, ESB falls to 0.18 ($n = 95$). The same confound appears in OBELiX, where partial Li occupancy in the refined structure alone correlates with $\log\sigma$ at $\rho = 0.40$ [0.20, 0.53]. ESB does not track the measured activation energy on clash-free records ($\rho = 0.15$ [$-0.15$, 0.38]) or the first-principles diffusion coefficients of Kahle et al.\cite{kahle2020} at 1000~K (Note S11).
+
+\begin{figure}[h]
+\centering
+\includegraphics[width=\textwidth]{fig6.png}
+\caption{ESB and experimental conductivities. (a) Within-series Spearman $\rho$ between the structure-level descriptors (sign chosen so that a low barrier predicts a high conductivity) and the room-temperature conductivity in the eight registered USMNet doping series (number of compositions in brackets). (b) Structure-level ESB against $\log\sigma$ for the 155 USMNet records with a finite value, colored by whether the ordered CIF contains a Li--Li contact below 2~\AA; $\rho$ values in the panel use all 163 records for the clash flag.}
+\label{fig:exp}
+\end{figure}
+
+\section{Transition-State Location: Details}
+\label{si:ts}
+
+\paragraph{Protocol and data.} The analysis was specified in protocol \texttt{tsgeom54} (dated 2026-12-12, committed before computation) and run with \texttt{analysis/src/tsgeom54.py}. The UMA-NEB files were downloaded again from figshare on 2026-12-12; their MD5 checksums are identical to those of the first download. The implementation reproduces the ESB value of every one of the 3,179 paths exactly. No UMA path has its highest-energy image at an end point, so no path was excluded. An earlier descriptive check (round 17b, 2026-11-12, coarser $11 \times 181$ grid, all paths) had reported median total distances of 0.42--0.58~\AA{} for the ESB point and 0.48--0.65~\AA{} for the hop midpoint; the lateral and path-deviation tests are new.
+
+\begin{table}[h]
+\caption{Transition-State Location on the UMA Paths\textsuperscript{\emph{a}}}
+\label{tab:ts}
+\small
+\begin{tabular}{lrrrrrr}
+\toprule
+set & paths & \multicolumn{2}{c}{median $e_{\mathrm{lat}}$ (\AA)} & \multicolumn{2}{c}{median path deviation (\AA)} & ESB laterally closer \\
+ & & ESB & line & ESB & line & \\
+\midrule
+held-out, all & 1,180 & 0.29 & 0.42 & 0.22 & 0.32 & 0.61 \\
+\quad Li & 472 & 0.36 & 0.49 & & & 0.59 \\
+\quad Na & 286 & 0.25 & 0.38 & & & 0.62 \\
+\quad K & 291 & 0.29 & 0.35 & & & 0.64 \\
+\quad Mg & 131 & 0.25 & 0.40 & & & 0.65 \\
+held-out, $h \geq 0.30$~\AA & 785 & 0.38 & 0.56 & & & \\
+development, all & 1,999 & 0.30 & 0.43 & 0.23 & 0.32 & \\
+\bottomrule
+\end{tabular}
+
+\textsuperscript{\emph{a}}Registered median paired differences (line minus ESB) with 95\% structure-bootstrap intervals, held-out split: G1 $+0.047$ [0.004, 0.090]~\AA; G2 $+0.16$ [0.13, 0.22]~\AA; G3 $+0.054$ [0.033, 0.080]~\AA; development split: $+0.061$ [0.000, 0.104], $+0.16$ [0.15, 0.21] and $+0.065$ [0.043, 0.082]~\AA. Total distance to the NEB transition state, held-out: 0.50~\AA{} (ESB point) versus 0.58~\AA{} (midpoint). Spearman $\rho$ between the axial fraction of the ESB bottleneck plane and that of the NEB transition state: 0.32 (held-out), 0.24 (development).
+\end{table}
+
+\section{NEB Initialization: Details}
+\label{si:neb}
+
+\paragraph{Sample and settings.} The test was registered before any NEB calculation (protocol \texttt{code/protocols/nebinit55}). Fifteen paths per ion were drawn at random (seed 55055) from the held-out UMA paths whose NEB transition state is an interior image and whose cell has at most 160 atoms (candidates: 322 Li, 168 Na, 261 K and 131 Mg paths); the sampled cells have 47--159 atoms (median 125). All energies and forces are from CHGNet 0.4.2 (model 0.3.0). End points were relaxed at fixed cell with FIRE to 0.02~eV~\AA$^{-1}$ (at most 500 steps); a path would have been excluded if a relaxation did not converge or moved the migrating ion by more than 0.5~\AA, and none was. Both bands have five intermediate images. The ESB band is the IDPP band with only the migrating ion moved onto the ESB polyline (end sites and the seven plane minimizers of the path search, computed on the relaxed initial end point, linear in the axial fraction between vertices). CI-NEB used \texttt{NEB(k=0.1, climb=True, method='improvedtangent')} in ASE with the FIRE optimizer, convergence at 0.05~eV~\AA$^{-1}$ and at most 400 steps. Before the first NEB calculation, a third, descriptive arm (plain linear interpolation) was dropped to limit the computing time (0.64~s per force call on one CPU core); the registered arms, sample and settings were unchanged. The calculations took 16.1 core-hours over four cores. The run was interrupted twice by a wall-clock limit and resumed from the per-path log; interrupted paths were restarted from the beginning, and no setting was changed.
+
+\paragraph{Results.} Table~\ref{tab:si_neb} gives the step counts by ion. The registered statistic is the median paired difference $D = $ steps(IDPP) $-$ steps(ESB), with unconverged runs counted as 400 steps: $D = 0$ [$-1$, 1] (2,000 path-bootstrap draws), one-sided Wilcoxon $p = 0.46$; verdict: no difference. Mean step counts were 94.4 (IDPP) and 85.3 (ESB), a difference that comes from the unconverged runs. Five runs did not converge within 400 steps: one ESB run (Li, ICSD 29967 path 39), three IDPP runs (Li, ICSD 254209 path 125; Mg, ICSD 83794 path 177 and ICSD 83795 path 47) and both runs of Mg ICSD 83794 path 191. When both arms converged ($n = 55$), the final barriers agreed to within 0.02~eV for 51 paths; for the other four (Li ICSD 237526 path 190; K ICSD 98734 path 40 and ICSD 201284 path 55; Mg ICSD 172816 path 3) the ESB band reached the lower saddle, by 0.76, 0.06, 0.03 and 0.02~eV. The highest image of the initial band lay a median of 1.36~eV (IDPP) and 1.19~eV (ESB) above the final barrier.
+
+\begin{table}
+\caption{CHGNet CI-NEB optimizer steps from the IDPP and the ESB initial bands (registered test N1)\textsuperscript{\emph{a}}}
+\label{tab:si_neb}
+\setstretch{1}
+\begin{tabular}{lcccccc}
+\toprule
+ & & \multicolumn{2}{c}{median steps} & \multicolumn{2}{c}{converged} & ESB fewer / \\
+ion & $n$ & IDPP & ESB & IDPP & ESB & more / equal \\
+\midrule
+Li & 15 & 54 & 53 & 14 & 14 & 7 / 8 / 0 \\
+Na & 15 & 59 & 60 & 15 & 15 & 4 / 7 / 4 \\
+K & 15 & 48 & 42 & 15 & 15 & 7 / 6 / 2 \\
+Mg & 15 & 120 & 91 & 12 & 14 & 6 / 7 / 2 \\
+all & 60 & 57.5 & 58 & 56 & 58 & 24 / 28 / 8 \\
+\bottomrule
+\end{tabular}
+
+\textsuperscript{\emph{a}}Unconverged runs are counted as 400 steps.
+\end{table}
+
+\bibliography{esb_jctc}
+
+\end{document}
