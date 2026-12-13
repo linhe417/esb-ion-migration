@@ -6,3 +6,20 @@ build/
 dist/
 .venv*/
 *_venv/
+data/
+paper/jctc/*.aux
+paper/jctc/*.log
+paper/jctc/*.blg
+paper/jctc/*.bbl
+paper/jctc/*.out
+paper/jctc/acs-*.bib
+paper/jctc/*Notes.bib
+# local compatibility links for re-running the analysis scripts (not part of the release layout)
+/code/experiments
+/code/reports/
+/code/src
+/code/analysis/experiments/
+/code/analysis/data/
+# regenerated intermediate caches
+/code/results/components25/grid_*.npz
+/code/analysis/paper_npj/*.png

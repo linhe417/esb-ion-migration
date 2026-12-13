@@ -148,8 +148,9 @@ def boot(fn, grp, nb, seed=SEED):
     return [float(np.quantile(out, .025)), float(np.quantile(out, .975))]
 
 
-def load():
+def load(only=None):
     S = {}
+    if only == 'LiTraj': return _load_litraj(S)
     g = np.load(C25.OUT/'grid_uma.npz'); key = pd.Series(range(len(g['ids'])), index=g['ids'])
     d = pd.read_csv(ROOT/'experiments/surrogate15/analysis_table.csv', dtype={'icsd': str}); d = d[d.split == 'final'].copy()
     d['id'] = d.icsd + '|' + d.path.astype(str) + '|' + d.ion; gi = d.id.map(key)
@@ -161,6 +162,10 @@ def load():
     t = t.merge(pd.read_csv(OUT/'bvpath_lit.csv', dtype={'id': str}), on='id', how='left')
     S['Lit'] = dict(t=t, y=t.target.to_numpy(float), ion=t.ion.to_numpy(), grp=t.pristine_formula.map(composition_key).to_numpy(),
                     extra={"Δd screening": t.dd_author.to_numpy(float)})
+    return _load_litraj(S)
+
+
+def _load_litraj(S):
     f = OUT/'bvpath_litraj.csv'
     if f.exists():
         t = pd.read_csv(ROOT/'experiments/litraj20/analysis_table.csv'); t['id'] = t.edge_id.astype(str)
@@ -174,8 +179,10 @@ def verdict(ci):
     return 'ESB better' if ci[0] > 0 else ('BVSE-path better' if ci[1] < 0 else 'tie')
 
 
-def analyse():
-    S = load(); res = {'protocol': 'experiments/bvsepath52/protocol.md', 'sets': {}}
+def analyse(only=None):
+    # only='LiTraj': run T1 alone and merge it into the existing results.json (T2/T3 unchanged; their grid cache is not shipped)
+    S = load(only); res = {'protocol': 'experiments/bvsepath52/protocol.md', 'sets': {}}
+    if only: res = json.loads((OUT/'results.json').read_text())
     for nm, s in S.items():
         t = s['t']; esb = t.ESB.to_numpy(float); bv = t.bv.to_numpy(float); m = np.isfinite(esb) & np.isfinite(bv)
         y, ion, grp = s['y'][m], s['ion'][m], s['grp'][m]
@@ -210,4 +217,4 @@ def analyse():
 
 
 if __name__ == '__main__':
-    {'features': features, 'analyse': analyse}[sys.argv[1]]()
+    {'features': features, 'analyse': analyse, 'analyse_litraj': lambda: analyse('LiTraj')}[sys.argv[1]]()

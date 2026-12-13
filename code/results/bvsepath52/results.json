@@ -189,15 +189,105 @@
     "BVSE-path | ESB": 0.28556863605039967
    },
    "sec_per_hop_median": 0.048155374999623704
+  },
+  "LiTraj": {
+   "n_total": 1681,
+   "n_paired": 1674,
+   "excluded": {
+    "missing BV parameter": 7
+   },
+   "n_by_ion": {
+    "Li": 1674
+   },
+   "rho": {
+    "ESB": {
+     "pooled": 0.6183232460031753,
+     "n": 1674,
+     "per_ion": {
+      "Li": 0.6183232460031755
+     },
+     "macro_auc": 76.49186832283394
+    },
+    "BVSE-path": {
+     "pooled": 0.4894753593862181,
+     "n": 1674,
+     "per_ion": {
+      "Li": 0.4894753593862181
+     },
+     "macro_auc": 70.60605161740885
+    },
+    "BVSE-path straight (S1)": {
+     "pooled": 0.34630514140952234,
+     "n": 1674,
+     "per_ion": {
+      "Li": 0.34630514140952234
+     },
+     "macro_auc": 63.02313011692768
+    },
+    "BVSE-path, mobile ions kept (S2)": {
+     "pooled": 0.5946314079325598,
+     "n": 1674,
+     "per_ion": {
+      "Li": 0.5946314079325598
+     },
+     "macro_auc": 74.95415470925508
+    },
+    "hop length": {
+     "pooled": 0.5504022665476156,
+     "n": 1674,
+     "per_ion": {
+      "Li": 0.5504022665476156
+     },
+     "macro_auc": 73.60277464586574
+    },
+    "Δd at DFT-NEB TS": {
+     "pooled": 0.4980004066716274,
+     "n": 1674,
+     "per_ion": {
+      "Li": 0.4980004066716274
+     },
+     "macro_auc": 70.31630855762899
+    },
+    "BVSE-NEB": {
+     "pooled": 0.666728599193391,
+     "n": 1674,
+     "per_ion": {
+      "Li": 0.6667285991933909
+     },
+     "macro_auc": 79.80671832563527
+    }
+   },
+   "delta_rho": {
+    "value": 0.12884788661695723,
+    "ci95": [
+     0.0801575728189512,
+     0.18064463979375298
+    ],
+    "draws": 5000,
+    "verdict": "ESB better"
+   },
+   "partial": {
+    "ESB | BVSE-path": 0.4629443286896379,
+    "BVSE-path | ESB": 0.18098550372888036
+   },
+   "BVSE-NEB minus BVSE-path": {
+    "value": 0.17725323980717278,
+    "ci95": [
+     0.13705562928211742,
+     0.21885042450241557
+    ]
+   },
+   "sec_per_hop_median": 0.032482091499986154
   }
  },
  "claims": {
   "sets_run": [
    "UMA-final",
-   "Lit"
+   "Lit",
+   "LiTraj"
   ],
   "matches_or_exceeds": true,
-  "outperforms": false,
-  "LiTraj_pending": true
+  "outperforms": true,
+  "LiTraj_pending": false
  }
 }

@@ -1,0 +1,40 @@
+{
+ "n": 9,
+ "spearman": 0.08333333333333334,
+ "ci95": [
+  -0.6752136752136751,
+  0.7636363636363637
+ ],
+ "spearman_hop3d": -0.18333333333333335,
+ "spearman_es3d": 0.4666666666666666,
+ "dropped": [
+  [
+   "Li6PS5Cl",
+   "no COD entry"
+  ],
+  [
+   "Li6PS5Br",
+   "no COD entry"
+  ],
+  [
+   "Li3YCl6",
+   "no COD entry with this composition"
+  ],
+  [
+   "Li3ErCl6",
+   "no COD entry"
+  ],
+  [
+   "Li3ScCl6",
+   "no COD entry"
+  ],
+  [
+   "Li2ZrCl6",
+   "no COD entry"
+  ],
+  [
+   "Li3SbS4",
+   "no COD entry with this composition"
+  ]
+ ]
+}
