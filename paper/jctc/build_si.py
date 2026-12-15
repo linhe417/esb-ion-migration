@@ -25,12 +25,12 @@ s = re.sub(r'<h1>Supplementary Information</h1>.*?</div><div class="affil">.*?</
            'in Inorganic Solids without Nudged Elastic Band Calculations</div><div class="affil">Linhe Zheng and Jodie Yuwono*, '
            'UNSW Sydney, Sydney, NSW 2052, Australia. E-mail: z5619405@ad.unsw.edu.au (L.Z.); *j.yuwono@unsw.edu.au (J.Y., corresponding author)</div>'
            '<p>Notes S1–S13 report analyses whose methods are given in the main text (sections Theory and Computational '
-           'Details); Sections S14–S16 follow after the references of this part. Equations, figures and tables without an '
+           'Details); Sections S14–S17 follow after the references of this part. Equations, figures and tables without an '
            '“S” refer to the main text. References are listed at the end of this part.</p>', s, count=1, flags=re.S)
 
 # main-text cross references (npj -> JCTC)
-s = re.sub(r'Fig\.\s*3c,d \(main text\)', 'Figure 7c,d of the main text', s)
-s = re.sub(r'Fig\.\s*1e,f \(main text\)', 'Figure 2e,f of the main text', s)
+s = re.sub(r'Fig\.\s*3c,d \(main text\)', 'Figure 4c,d of the main text', s)
+s = re.sub(r'Fig\.\s*1e,f \(main text\)', 'Figure S8e,f', s)
 s = s.replace('§3.2', 'main text')
 for k in ('B.6', 'B.2', 'B.3'): s = s.replace(f'see {k}', 'as in Note S11')
 # American spelling in prose (file names such as neighbour23.py are kept)
@@ -41,7 +41,7 @@ for a, b in [('neighbour', 'neighbor'), ('favour', 'favor'), ('behaviour', 'beha
     s = re.sub(a + r'(?![0-9_.])', b, s)
     s = re.sub(a.capitalize() + r'(?![0-9_.])', b.capitalize(), s)
 s = s.replace('They are collected here so that Methods can follow the analyses that succeeded; each is summarised at the start of Methods.',
-              'They are collected here; each is listed in Table 2 of the main text.')
+              'They are collected here; each is listed in Table S33.')
 s = s.replace('the ESB specification (Methods)', 'the ESB specification v1.0 (main text)')
 s = s.replace('ESB specification (Methods)', 'ESB specification v1.0 (main text)')
 s = s.replace('form of E<sub>st</sub> of Methods', 'form of E<sub>st</sub> in the main text')

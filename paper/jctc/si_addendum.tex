@@ -1,4 +1,4 @@
-%% Supporting Information, part 2 (Sections S14-S16, Table S31-S32, Figure S7) of the JCTC manuscript.
+%% Supporting Information, part 2 (Sections S14-S17, Tables S31-S33, Figures S7-S13) of the JCTC manuscript.
 %% Part 1 (Notes S1-S13, Tables S1-S30, Figures S1-S6, pages S-1 to S-22) is built by build_si.py; merge: see build_si.py.
 %% Build: pdflatex si_addendum && bibtex si_addendum && pdflatex si_addendum && pdflatex si_addendum
 \documentclass[journal=jctcce,manuscript=suppinfo]{achemso}
@@ -14,6 +14,13 @@
 \newcommand{\dd}{\Delta d}
 \newcommand{\EES}{\Delta E_{\mathrm{ES}}}
 \newcommand{\EESthree}{\Delta E_{\mathrm{ES,3D}}}
+\newcommand{\Eel}{E_{\mathrm{el}}}
+\newcommand{\Est}{E_{\mathrm{st}}}
+\newcommand{\deq}{d_{\mathrm{eq}}}
+\newcommand{\Cmax}{C_{\max}}
+\newcommand{\xIS}{\mathbf{x}_{\mathrm{IS}}}
+\newcommand{\xFS}{\mathbf{x}_{\mathrm{FS}}}
+\newcommand{\xTS}{\mathbf{x}_{\mathrm{TS}}}
 
 \author{Linhe Zheng}
 \affiliation[UNSW Sydney]{UNSW Sydney, Sydney, NSW 2052, Australia}
@@ -97,6 +104,93 @@ all & 60 & 57.5 & 58 & 56 & 58 & 24 / 28 / 8 \\
 \textsuperscript{\emph{a}}Unconverged runs are counted as 400 steps.
 \end{table}
 
+\section{Further Results Figures and Summary of Registered Tests}
+\label{si:more}
+
+Figures S8--S13 and Table S33 belong to the Results and Discussion of the main text, which refers to them by these numbers. Figure~\ref{fig:esb} illustrates the ESB construction on one hop; Figures~\ref{fig:paths}--\ref{fig:errors} give further views of the path, parity, decomposition, active-learning and error analyses; Table~\ref{tab:tests} lists every registered test and its outcome.
+
+\begin{figure}
+\centering
+\includegraphics[width=\textwidth]{fig1.png}
+\caption{What $\dd$ discards and how ESB is computed. (a--c) Schematic contacts of a mobile ion (blue). The dashed circle marks the equilibrium distance seen at the end sites; filled neighbors inside it are contracted. (a) and (b) have the same largest contraction and therefore the same $\dd$, but (b) has a second contact, which the squared sum $\sum c^2$ registers. (a) and (c) have identical geometry, but in (c) the contracted neighbor is a highly charged cation, which only the electrostatic part $\Eel$ registers. (d) Pair energy of a monovalent cation and a divalent anion (Coulomb attraction plus Born--Mayer repulsion with softness 0.30~\AA, minimum at 2.0~\AA; illustrative parameters) and its second-order expansion $\frac{1}{2}kc^2$ about the equilibrium distance. (e, f) ESB for a Li vacancy hop in \ce{Li6BeZrF12} (ICSD 18004, UMA held-out split). (e) Framework atoms within 1.8~\AA{} of the plane that contains the hop and the predicted transition state $\xTS$, projected onto that plane, with the end sites (squares), the seven cross-sections (gray) and the lowest point of each (blue). (f) $E$ relative to the mean of the end sites at the straight-line point (dashed) and at the lowest point (solid) of each plane, with the electrostatic and weighted steric parts at the plane minima; $\EES$ is the highest plane minimum.}
+\label{fig:esb}
+\end{figure}
+
+\begin{figure}
+\centering
+\includegraphics[width=\textwidth]{fig_paths.png}
+\caption{ESB path and NEB path in three hops of the UMA held-out split, drawn in the plane that contains the hop axis and the NEB transition state. (a) Li hop, ICSD 48556 path 26; (b) K hop, ICSD 2637 path 56; (c) Li hop, ICSD 118159 path 199, a case in which ESB is laterally further from the NEB transition state than the straight line. NEB images and ESB plane minima are projected onto the plane; framework atoms within 1.6~\AA{} of it are shown. The first two cases are close to the median lateral error of ESB among the 346 held-out paths with an offset $h \geq 0.6$~\AA{} (0.53~\AA; straight line 0.80~\AA).}
+\label{fig:paths}
+\end{figure}
+
+\begin{figure}
+\centering
+\includegraphics[width=\textwidth]{fig_parity.png}
+\caption{The hops behind the rank correlations. NEB barrier against ESB (a--c) and against the $\dd$ baseline of each set (d--f) for the UMA held-out split (a, d; straight-path $\dd_{\mathrm{lin}}$), the LiTraj DFT-NEB barriers (b, e; $\dd$ at the DFT transition state, which requires the NEB) and the literature DFT-NEB barriers (c, f; NEB-free screening $\dd$, 411 entries for which it is defined). Points are colored by ion; the black line connects the median barrier in deciles of the descriptor. $\rho$ is the Spearman correlation pooled within ion. Descriptor values outside the 0.5th--99.5th percentiles are drawn at the boundary.}
+\label{fig:parity}
+\end{figure}
+
+\begin{figure}
+\centering
+\includegraphics[width=\textwidth]{fig4.png}
+\caption{The two parts of ESB and their weights. (a) Pooled within-ion Spearman $\rho$ of the full ESB, its electrostatic and steric parts (each with its own path search) and the $\dd$ baseline of each set (open symbols: $\dd$ at an NEB transition state), with 95\% cluster-bootstrap intervals. (b) Post hoc scan of the steric weight $\lambda$ at the frozen screening length; the dashed line marks v1.0. (c) Transfer of re-tuned parameters: pooled within-ion $\rho$ on each evaluation set for the parameters that are best on each source set (LiTraj and literature diagonals are in-sample; the UMA row is tuned on the development split).}
+\label{fig:parts}
+\end{figure}
+
+\begin{figure}
+\centering
+\includegraphics[width=\textwidth]{fig5.png}
+\caption{ESB as a prior for NEB campaigns. (a, b) Share of fast paths (below 0.3~eV) found against the number of NEB calculations, for LiTraj and the UMA held-out Li paths. Active-learning curves are medians of ten seeds with their range (shaded); random order is the mean of 200 permutations; the dotted line marks 90\%. The curves replay the registered simulation with identical seeds. (c) Static ranking on the UMA held-out split: share of low-barrier paths found when NEB is run only on the top-ranked fraction of paths, averaged over the four ions (registered evaluation, original $11 \times 181$ grid).}
+\label{fig:al}
+\end{figure}
+
+\begin{figure}
+\centering
+\includegraphics[width=\textwidth]{fig_errors.png}
+\caption{Where ESB ranks well. (a, b) Spearman $\rho$ of ESB (filled) and of the $\dd$ baseline of each set (open; straight-path $\dd_{\mathrm{lin}}$ for the UMA held-out split, $\dd$ at the DFT transition state for LiTraj, screening $\dd$ for the literature set) within anion classes (a) and hop-length bins (b), pooled within ion; subgroups with at least 30 hops; numbers give the hop count. (c) Rank residual of each hop, the percentile of its NEB barrier minus the percentile of its ESB value within ion and set; boxes give the interquartile range and the median, whiskers 1.5 times the interquartile range; colors as in (a).}
+\label{fig:errors}
+\end{figure}
+
+\begin{table}
+\caption{Registered Tests and Their Outcomes\textsuperscript{\emph{a}}}
+\label{tab:tests}
+\scriptsize\setstretch{1}\setlength{\tabcolsep}{3pt}
+\begin{tabularx}{\textwidth}{>{\raggedright\arraybackslash}p{2.3cm}>{\raggedright\arraybackslash}X>{\raggedright\arraybackslash}p{3.6cm}>{\raggedright\arraybackslash}p{3.0cm}>{\raggedright\arraybackslash}p{1.3cm}}
+\toprule
+data & test & registered criterion & outcome & verdict \\
+\midrule
+UMA held-out & ESB vs screening $\dd$ & AUC-PR gain $\geq 5$ and positive $\Delta\rho$ interval in $\geq 3$ ions & 4 of 4 ions & passed \\
+UMA held-out & $\dd$ at the ESB transition state; rank combination & positive $\Delta\rho$ interval in $\geq 3$ ions; combination better than ESB & Li only; no ion & not passed \\
+UMA confirmation & cation Coulomb term beyond $\dd$ & partial $\rho > 0$ and AUC-PR gain $\geq 2$ in $\geq 3$ ions & 4 of 4 ions & passed \\
+S4 percolation & $\EESthree$ vs $\dd_{\mathrm{3D}}$ (100 structures) & positive $\Delta\rho$ interval & $+0.08$ [$-0.11$, 0.25] & not passed \\
+Kahle FPMD & $|\rho|$ with $\log D$(1000~K) vs $\dd_{\mathrm{3D}}$ & positive difference interval & $-0.02$ [$-0.13$, 0.11] & not passed \\
+LiTraj (I) & ESB vs $\dd$ at the DFT transition state & positive $\Delta\rho$ interval & $+0.12$ [0.07, 0.17] & passed \\
+LiTraj (I) & rank combination vs $\dd$ at the DFT transition state & positive $\Delta\rho$ interval & $+0.11$ [0.07, 0.15] & passed \\
+LiTraj (I) & ESB vs BVSE-NEB barrier & $\Delta\rho$ interval not below 0 & $-0.05$ [$-0.08$, $-0.01$] & not passed \\
+literature (II) & ESB vs screening $\dd$; per ion; vs hop length & positive pooled $\Delta\rho$; $\rho > 0$ in $\geq 3$ ions; positive $\Delta\rho$ & $+0.23$ [0.13, 0.33]; 3 of 4; $+0.39$ [0.27, 0.50] & passed \\
+UMA held-out; LiTraj & squared steric sum vs $\dd$ at the NEB transition state & positive $\Delta\rho$ interval on both & $+0.11$ [0.06, 0.16]; $+0.02$ [$-0.00$, 0.04] & not passed \\
+UMA held-out; LiTraj & second neighbor carries the rest (truncation) & $R_2$ criterion in every ion & mean met; Mg 0.55 & not passed \\
+UMA held-out; LiTraj; literature & bond multiplicity $\rho(\text{barrier}, m \mid \Cmax)$ & positive interval on $\geq 2$ of 3 sets & 3 of 3; with $\Eel$ and hop length 2 of 3 & passed \\
+UMA development & element-specific steric stiffness & $\Delta\rho$ interval above 0 & $-0.000$ [$-0.012$, $+0.010$] & not passed \\
+LiTraj; UMA held-out Li & active learning (find 90\% of fast paths) & four criteria D1--D4 per pool & D3, D4 met in both; D1, D2 in one each & mixed \\
+USMNet series & ESB within doping series; ESB vs $\dd$ & mean $\rho \geq 0.30$, $\geq 6$ of 8 positive; $\Delta\rho \geq 0.15$, higher in $\geq 6$ & 0.56, 7 of 8; $+0.23$, 6 of 8 & passed \\
+USMNet families & ESB vs $\dd$ within families & equivalence or superiority rule & neither & not passed \\
+USMNet & ESB and measured $E_a$ (clash-free) & $\rho \geq 0.30$, lower bound $> 0$, above BVSE & 0.15 [$-0.15$, 0.38] & not passed \\
+UMA held-out & lateral TS error, ESB vs straight line (G1; G2: $h \geq 0.30$~\AA) & positive median paired difference interval & $+0.047$ [0.004, 0.090]; $+0.16$ [0.13, 0.22]~\AA & passed \\
+UMA held-out & path deviation, ESB vs straight line (G3) & positive median paired difference interval & $+0.054$ [0.033, 0.080]~\AA & passed \\
+UMA held-out (60 paths, CHGNet) & CI-NEB steps, IDPP vs ESB start (N1) & median paired difference interval above 0 & 0 [$-1$, 1] steps; median 58 vs 57.5 & not met (no difference) \\
+UMA held-out & ESB vs BVSE-path & positive/negative $\Delta\rho$ interval & $+0.26$ [0.19, 0.32] & ESB better \\
+literature (II) & ESB vs BVSE-path & positive/negative $\Delta\rho$ interval & $+0.02$ [$-0.09$, 0.14] & tie \\
+LiTraj (I) & ESB vs BVSE-path & positive/negative $\Delta\rho$ interval & $+0.13$ [0.08, 0.18] & ESB better \\
+UMA held-out; LiTraj (within material) & NEB calculations until the fastest hop, ESB vs random order & positive paired-difference interval in both sets & $+0.27$ [0.22, 0.32]; $+0.17$ [0.13, 0.22] & passed \\
+UMA held-out; LiTraj (within material) & same, ESB vs hop length; vs $\dd$ & positive/negative paired-difference interval & $-0.00$, $-0.04$; $+0.03$, $+0.04$ (all intervals contain 0) & tie \\
+\bottomrule
+\end{tabularx}
+
+\textsuperscript{\emph{a}}Every confirmatory test, with the criterion written in its dated protocol before the computation. Bracketed values are 95\% cluster-bootstrap intervals of the difference in Spearman $\rho$ (ESB minus comparator) or of the statistic itself. Active-learning criteria: D1, static ESB order needs $\leq 0.7$ times the random count; D2, fewer than hop length; D3, active learning $\leq 0.9$ times the static ESB count; D4, fewer than active learning without ESB. For ESB versus BVSE-path, ``tie'' means that the interval contains zero. Details of the tests that did not pass are given in Note S11.
+\end{table}
+
+\clearpage
 \bibliography{esb_jctc}
 
 \end{document}
