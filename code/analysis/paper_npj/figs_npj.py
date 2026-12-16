@@ -266,14 +266,14 @@ def fig4():
     lam = Lc['lambda'].to_numpy(); xs = np.arange(len(lam))
     for col, lab, c, m_ in [('UMA-final', 'UMA held-out', C_ESB, 'o'), ('LiTraj', 'LiTraj', C_EL, 's'), ('Lit', 'literature', C_ST, '^')]:
         ax.plot(xs, Lc[col], color=c, lw=1.2, marker=m_, ms=3.0, label=lab)
-    i01 = int(np.where(np.isclose(lam, 0.1))[0][0]); ax.axvline(i01, color=INK2, lw=0.6, ls=(0, (3, 3))); ax.text(i01 + 0.1, 0.33, 'v1.0', fontsize=5.8, color=INK2)
+    i01 = int(np.where(np.isclose(lam, 0.1))[0][0]); ax.axvline(i01, color=INK2, lw=0.6, ls=(0, (3, 3))); ax.text(i01 + 0.1, 0.33, 'frozen', fontsize=5.8, color=INK2)
     ax.set_xticks(xs, ['0' if l == 0 else ('∞' if np.isinf(l) else f'{l:g}') for l in lam], rotation=45); ax.set_ylim(0.3, 0.8)
     ax.set_xlabel(r'steric weight λ ($\ell$ = 1.5 Å)'); ax.set_ylabel('pooled within-ion ρ'); tidy(ax, 'y')
     ax.legend(loc='upper center', bbox_to_anchor=(0.5, -0.33), ncol=3, frameon=False, fontsize=5.8, columnspacing=0.8)
     ax.set_title('post hoc scan: a broad plateau', fontsize=7.2, pad=2); letter(ax, 'b', x=-0.28)
     # (c) transfer of tuned parameters
     ax = fig.add_subplot(G[2]); T = pd.read_csv(EXP/'components25/transfer.csv')
-    M = T[['UMA-final', 'LiTraj', 'Lit']].to_numpy(float); rl = ['tuned on\nUMA dev.', 'tuned on\nLiTraj', 'tuned on\nliterature', 'v1.0\n(frozen)']
+    M = T[['UMA-final', 'LiTraj', 'Lit']].to_numpy(float); rl = ['tuned on\nUMA dev.', 'tuned on\nLiTraj', 'tuned on\nliterature', 'frozen']
     im = ax.imshow(M, cmap='Blues', vmin=0.3, vmax=0.8, aspect='auto')
     for a_ in range(M.shape[0]):
         for b_ in range(M.shape[1]):

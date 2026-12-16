@@ -51,6 +51,34 @@ s = re.sub(r'(?<![A-Za-z])Methods(?![A-Za-z])', 'main text', s)
 s = s.replace('optimisation', 'optimization').replace('Optimisation', 'Optimization').replace('summarised', 'summarized')
 
 s = s.replace('the ion is far from that site; moreover E', 'the ion is far from that site, and E')
+# version label 'v1.0' -> 'frozen' wording (same rules as applied to the LaTeX sources)
+RULES = [
+ (r'ESB Specification v1\.0', 'Frozen ESB Specification'),
+ (r'the ESB specification v1\.0', 'the frozen ESB specification'),
+ (r'The ESB specification v1\.0', 'The frozen ESB specification'),
+ (r'ESB specification v1\.0', 'frozen ESB specification'),
+ (r'the specification v1\.0 was', 'the specification was'),
+ (r'Specification v1\.0 defines', 'The frozen specification defines'),
+ (r'specification v1\.0', 'specification'),
+ (r'the frozen v1\.0', 'the frozen specification'),
+ (r'with the v1\.0 grid', 'with the final grid'),
+ (r'use the v1\.0 grid', 'use the final grid'),
+ (r'In the v1\.0 setting', 'In the frozen setting'),
+ (r'better than v1\.0', 'better than the frozen setting'),
+ (r'beat v1\.0', 'beat the frozen setting'),
+ (r'over v1\.0', 'over the frozen setting'),
+ (r'the dashed line marks v1\.0', 'the dashed line marks the frozen value'),
+ (r'implementation of ESB v1\.0', 'implementation of ESB'),
+ (r'Full ESB \(v1\.0\)', 'Full ESB (frozen)'),
+ (r'v1\.0 \(frozen\)', 'Frozen'),
+ (r'\(v1\.0\)', '(frozen)'),
+ (r'v1\.0 on the same folds', 'Frozen on the same folds'),
+ (r'ESB v1\.0', 'ESB'),
+]
+def apply(s):
+    for a, b in RULES: s = re.sub(a, b, s)
+    return s
+s = apply(s)
 # S-numbering
 s = re.sub(r'Supplementary Notes (\d+)[–-](\d+)', r'Notes S\1–S\2', s)
 s = re.sub(r'Supplementary Notes (\d+), (\d+)', r'Notes S\1, S\2', s)
