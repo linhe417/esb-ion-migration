@@ -37,7 +37,7 @@ for k in ('B.6', 'B.2', 'B.3'): s = s.replace(f'see {k}', 'as in Note S11')
 for a, b in [('neighbour', 'neighbor'), ('favour', 'favor'), ('behaviour', 'behavior'), ('colour', 'color'), ('centre', 'center'),
              ('analysed', 'analyzed'), ('analysing', 'analyzing'), ('normalis', 'normaliz'), ('summaris', 'summariz'), ('minimis', 'minimiz'),
              ('maximis', 'maximiz'), ('organis', 'organiz'), ('recognis', 'recogniz'), ('labelled', 'labeled'), ('modelling', 'modeling'),
-             ('parametris', 'parametriz'), ('characteris', 'characteriz'), ('randomis', 'randomiz'), ('licence', 'license'), ('optimised', 'optimized'), ('optimise', 'optimize')]:
+             ('parametris', 'parametriz'), ('characteris', 'characteriz'), ('randomis', 'randomiz'), ('generalis', 'generaliz'), ('licence', 'license'), ('optimised', 'optimized'), ('optimise', 'optimize')]:
     s = re.sub(a + r'(?![0-9_.])', b, s)
     s = re.sub(a.capitalize() + r'(?![0-9_.])', b.capitalize(), s)
 s = s.replace('They are collected here so that Methods can follow the analyses that succeeded; each is summarised at the start of Methods.',
@@ -111,6 +111,30 @@ def bare(m):
     if n not in order: order.append(n)
     return f'{m.group(1)}{order.index(n) + 1}'
 s = re.sub(r'(as published |ref\. )(\d+)(?!\d)', bare, s)
+
+
+# content fixes (stale or internal wording carried over from the npj supplement)
+FIXES = [
+    ('Protocol experiments/bvsepath52/protocol.md was written',
+     'The protocol (code/protocols/bvsepath52/protocol.md in the repository) was written'),
+    ('With LiTraj pending, the first claim holds and the second is not established.',
+     'With LiTraj included, ESB is better on two sets and ties on the third, so both claims hold (7 of the 1,681 LiTraj hops '
+     'received no BVSE-path value for lack of a bond-valence parameter).'),
+    ('<td colspan="9">pending: the nebDFT2k archive must be downloaded again</td>',
+     '<td>1,674</td><td>0.62</td><td>0.49</td><td>+0.13 [0.08, 0.18]</td><td>ESB better</td><td>76.5 / 70.6</td>'
+     '<td>0.46 / 0.18</td><td>0.35</td><td>0.60</td>'),
+    ('intervals resample structures (UMA, 2,000 draws) or compositions (literature, 5,000 draws)',
+     'intervals resample structures (UMA, 2,000 draws), compositions (literature, 5,000 draws) or materials (LiTraj, 5,000 draws)'),
+    ('<tr><td>Literature</td><td>Mg</td><td>104</td><td>0.63</td><td>0.11</td><td>0.12</td><td>0.60</td></tr>',
+     '<tr><td>Literature</td><td>Mg</td><td>104</td><td>0.63</td><td>0.11</td><td>0.12</td><td>0.60</td></tr>'
+     '<tr><td>LiTraj</td><td>Li</td><td>1,674</td><td>0.62</td><td>0.49</td><td>0.35</td><td>0.60</td></tr>'),
+    ('frozen on the discovery subset in that round', 'frozen on the discovery subset at that stage'),
+    ('S4 of ref. 10', 'ref. 10, its Table S4'),
+    ('(S4; n = 100', '(ref. 10, its Table S4; n = 100'),
+]
+for a, b in FIXES:
+    assert a in s, a
+    s = s.replace(a, b)
 
 refs = '<h2>References</h2><div class="refs">' + ''.join(f'<p>({i}) {NPJREF[n]}</p>' for i, n in enumerate(order, 1)) + '</div>'
 s = s.replace('</body>', refs + '</body>')

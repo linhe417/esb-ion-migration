@@ -53,7 +53,7 @@ Across families, the correlation of ESB with conductivity is largely an artifact
 \section{Transition-State Location: Details}
 \label{si:ts}
 
-\paragraph{Protocol and data.} The analysis was specified in protocol \texttt{tsgeom54} (dated 2026-12-12, committed before computation) and run with \texttt{analysis/src/tsgeom54.py}. The UMA-NEB files were downloaded again from figshare on 2026-12-12; their MD5 checksums are identical to those of the first download. The implementation reproduces the ESB value of every one of the 3,179 paths exactly. No UMA path has its highest-energy image at an end point, so no path was excluded. An earlier descriptive check (round 17b, 2026-11-12, coarser $11 \times 181$ grid, all paths) had reported median total distances of 0.42--0.58~\AA{} for the ESB point and 0.48--0.65~\AA{} for the hop midpoint; the lateral and path-deviation tests are new.
+\paragraph{Protocol and data.} The analysis was specified in protocol \texttt{tsgeom54} (dated 2026-12-12, committed before computation) and run with \texttt{analysis/src/tsgeom54.py}. The UMA-NEB files were downloaded again from figshare on 2026-12-12; their MD5 checksums are identical to those of the first download. The implementation reproduces the ESB value of every one of the 3,179 paths exactly. No UMA path has its highest-energy image at an end point, so no path was excluded. An earlier descriptive check (2026-11-12, coarser $11 \times 181$ grid, all paths) had reported median total distances of 0.42--0.58~\AA{} for the ESB point and 0.48--0.65~\AA{} for the hop midpoint; the lateral and path-deviation tests are new.
 
 \begin{table}[h]
 \caption{Transition-State Location on the UMA Paths\textsuperscript{\emph{a}}}
@@ -162,7 +162,7 @@ data & test & registered criterion & outcome & verdict \\
 UMA held-out & ESB vs screening $\dd$ & AUC-PR gain $\geq 5$ and positive $\Delta\rho$ interval in $\geq 3$ ions & 4 of 4 ions & passed \\
 UMA held-out & $\dd$ at the ESB transition state; rank combination & positive $\Delta\rho$ interval in $\geq 3$ ions; combination better than ESB & Li only; no ion & not passed \\
 UMA confirmation & cation Coulomb term beyond $\dd$ & partial $\rho > 0$ and AUC-PR gain $\geq 2$ in $\geq 3$ ions & 4 of 4 ions & passed \\
-S4 percolation & $\EESthree$ vs $\dd_{\mathrm{3D}}$ (100 structures) & positive $\Delta\rho$ interval & $+0.08$ [$-0.11$, 0.25] & not passed \\
+UMA-NEB 3D percolation & $\EESthree$ vs $\dd_{\mathrm{3D}}$ (100 structures) & positive $\Delta\rho$ interval & $+0.08$ [$-0.11$, 0.25] & not passed \\
 Kahle FPMD & $|\rho|$ with $\log D$(1000~K) vs $\dd_{\mathrm{3D}}$ & positive difference interval & $-0.02$ [$-0.13$, 0.11] & not passed \\
 LiTraj (I) & ESB vs $\dd$ at the DFT transition state & positive $\Delta\rho$ interval & $+0.12$ [0.07, 0.17] & passed \\
 LiTraj (I) & rank combination vs $\dd$ at the DFT transition state & positive $\Delta\rho$ interval & $+0.11$ [0.07, 0.15] & passed \\
