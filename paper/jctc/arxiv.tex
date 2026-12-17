@@ -1,0 +1,365 @@
+%% ESB manuscript, arXiv preprint version (generated from manuscript.tex; single-spaced, SI appended).
+%% Build: pdflatex manuscript && bibtex manuscript && pdflatex manuscript && pdflatex manuscript
+\documentclass[journal=jctcce,manuscript=article]{achemso}
+
+\usepackage[version=4]{mhchem}
+\usepackage{amsmath,amssymb}
+\usepackage{graphicx}
+\usepackage{booktabs}
+\usepackage{tabularx}
+\usepackage{array}
+\usepackage{enumitem}
+\usepackage{url}
+\usepackage[hyphens]{xurl}
+\allowdisplaybreaks
+\AtBeginDocument{\setstretch{1.15}}
+
+\newcommand{\dd}{\Delta d}
+\newcommand{\EES}{\Delta E_{\mathrm{ES}}}
+\newcommand{\EESthree}{\Delta E_{\mathrm{ES,3D}}}
+\newcommand{\Eel}{E_{\mathrm{el}}}
+\newcommand{\Est}{E_{\mathrm{st}}}
+\newcommand{\deq}{d_{\mathrm{eq}}}
+\newcommand{\Cmax}{C_{\max}}
+\newcommand{\xIS}{\mathbf{x}_{\mathrm{IS}}}
+\newcommand{\xFS}{\mathbf{x}_{\mathrm{FS}}}
+\newcommand{\xTS}{\mathbf{x}_{\mathrm{TS}}}
+\newcommand{\ci}[1]{[#1]}
+
+%% Title-page e-mail line: both authors; the asterisk (corresponding author) stays on J.Y. only.
+\makeatletter
+\renewcommand*\acs@email@list{{\def\UrlFont{\sf}\url{j.yuwono@unsw.edu.au} (J.Y., corresponding author)\\ \url{z5619405@ad.unsw.edu.au} (L.Z., first author)}}
+\makeatother
+\author{Linhe Zheng}
+\affiliation[UNSW Sydney]{UNSW Sydney, Sydney, NSW 2052, Australia}
+\author{Jodie Yuwono}
+\email{j.yuwono@unsw.edu.au}
+\affiliation[UNSW Sydney]{UNSW Sydney, Sydney, NSW 2052, Australia}
+
+\title{An Electrostatic--Steric Barrier for Ranking Ion-Migration Paths in Inorganic Solids without Nudged Elastic Band Calculations}
+
+\abbreviations{BVSE, CI-NEB, DFT, ESB, NEB}
+\keywords{ion migration, nudged elastic band, descriptor, solid electrolytes, bond valence, active learning}
+
+\begin{document}
+
+
+\begin{abstract}
+Nudged elastic band (NEB) calculations are too costly to run for every hop in a screen, and NEB-free geometric descriptors keep only the most compressed contact at the bottleneck. We introduce the electrostatic--steric barrier (ESB), a surrogate energy of the mobile ion in the frozen host that adds screened repulsion from framework cations to the squared contractions of all neighbor distances, and locate the bottleneck of each hop by a plane-wise minimax search. The squared form predicts that barriers rise with the number of simultaneously compressed contacts. ESB takes about 4 s for 560 hops. With both parameters frozen before testing, ESB ranked 1,681 DFT-NEB barriers of Li hops with Spearman $\rho = 0.62$, against 0.50 for the contraction descriptor $\Delta d$ at the DFT transition state, and 424 literature barriers for Li, Na, K and Mg with $\rho = 0.41$, against 0.18 for NEB-free $\Delta d$. It outperformed an NEB-free bond-valence barrier on two of three test sets, though not the bond-valence NEB barrier, and the multiplicity prediction held on all three. Its bottleneck lay laterally closer to the NEB transition state than the straight line, but as an initial band it did not accelerate NEB. Active learning with an ESB prior needed 40--59\% fewer NEB calculations than random order to find 90\% of fast paths, and 14--18\% fewer than the same learner without ESB; within a single material, ESB did no better than hop length. ESB is weak for sulfides and fails for Mg structure-level barriers. It is thus a fast prior for assigning NEB calculations across materials, not a predictor of conductivity.
+\end{abstract}
+
+%% =====================================================================
+\section{Introduction}
+
+Solid-state batteries require inorganic conductors in which \ce{Li+}, \ce{Na+}, \ce{K+} or \ce{Mg^2+} ions move quickly,\cite{bachman,famprikis} and computational screening ranks thousands of candidate structures by descriptors computed from the crystal structure.\cite{sendek,muy,zhang,mp} For an individual migration path, the decisive quantity is the activation barrier: the energy of the first-order saddle point on the path relative to its end sites. This barrier is obtained accurately by locating the minimum energy path with the climbing-image nudged elastic band (CI-NEB) method.\cite{henkelman,henkelman_tangent,sheppard} Each NEB calculation, however, relaxes a chain of images with many force evaluations, and a density functional theory (DFT) NEB calculation costs tens to hundreds of CPU-core hours per path. Even with machine-learned interatomic potentials, it is impractical to run one for every hop of every candidate. Design principles such as body-centered-cubic anion frameworks,\cite{wang} concerted migration\cite{he} and high-entropy site-energy overlap\cite{zeng} explain particular families but are not evaluated per path.
+
+Two complementary efforts address this cost. The first reduces the cost of each NEB calculation, through improved initial paths\cite{smidstrup} or surrogate models of the potential energy surface that are refined during the optimization.\cite{garridotorres,koistinen} The second avoids the NEB calculation altogether by ranking paths with a proxy evaluated in the frozen host. Bond-valence site-energy (BVSE) landscapes add a Morse-type bond term to a screened Coulomb repulsion between the mobile ion and the other cations\cite{adams2009,brown,softbv,adams2011,avdeev} and take the barrier from a percolation analysis\cite{nakayama,xiao} or from an NEB on the landscape; related approaches use the DFT electrostatic potential or charge density of the host,\cite{france,zimmermann,rong2016,kahle2018} and composition-level descriptors follow scaling relations within material classes.\cite{sotoudeh} Geometric descriptors are simpler still. The distance contraction $\dd$ of Saravanan et al.\cite{saravanan} is the largest reduction of a neighbor distance of the mobile ion at the transition state relative to its end sites. It transfers across Li, Na, K and Mg chemistries, but its benchmark accuracy is obtained with transition states from NEB calculations with a machine-learned potential,\cite{uma} and used as a hard filter it can discard good conductors: in the screen reported below, a structure-level threshold of $\dd = 0.65$~\AA{} rejects the ordered approximant of the argyrodite \ce{Li6PS5Cl},\cite{deiseroth} a known superionic conductor.
+
+Most geometric descriptors, however, still describe the bottleneck by one extreme distance. Written as $\max_j c_j$, where $c_j$ is the contraction of the distance to neighbor $j$, $\dd$ discards every other contact compressed at the same time, and it does not distinguish an approached anion from a highly charged cation (Figure~\ref{fig:workflow}, panel 2; Supporting Information Figure~S8a--c). Short-range repulsion, by contrast, is additive over contacts. A descriptor that keeps only the largest contraction therefore discards information that the physics says should matter. What is missing is a barrier proxy that needs only the crystal structure, keeps every compressed contact and distinguishes which atoms are being approached.
+
+We instead write a surrogate energy for the mobile ion in the frozen host and take the barrier from its bottleneck. We call this surrogate the electrostatic--steric barrier (ESB). It adds a screened Coulomb repulsion from framework cations to the sum of squared neighbor contractions, referenced to the distances at the relaxed end sites, and locates the transition state of each hop by a minimax search over cross-sections of the hop. The individual ingredients---a screened Coulomb kernel, a harmonic short-range penalty and a plane-wise path search---are established. The contribution is their organization into a parameter-light barrier proxy whose functional form follows from a second-order expansion, and a prediction derived from that expansion that can be tested without fitting. The two parameters of ESB were fixed on development data, its complete specification was written down, with a checksum, before any independent test, and every confirmatory analysis was specified in a dated protocol before it was run.\cite{nosek}
+
+We ask five questions. Does the path search locate the bottleneck found by NEB, and is the ESB path a useful initial guess for NEB? Does ESB rank DFT-NEB barriers better than $\dd$, including $\dd$ evaluated at the DFT transition state? Does it outperform a bond-valence barrier evaluated on exactly the same path grid? Does the multiplicity effect predicted by the expansion appear in the data? And does ESB reduce the number of NEB calculations needed to find fast paths? We distinguish locating the bottleneck, ranking single-hop barriers, assigning NEB calculations and predicting macroscopic conductivity, because none implies the others. Section~\ref{sec:theory} derives the surrogate energy and the path search, Section~\ref{sec:comp} describes the data sets, reference descriptors and evaluation protocol, Section~\ref{sec:results} reports the tests, and Section~\ref{sec:concl} summarizes the scope of the evidence.
+
+%% =====================================================================
+\section{Theory}
+\label{sec:theory}
+
+Figure~\ref{fig:workflow} summarizes the method. ESB takes the crystal structure, formal charges and the two end sites of a hop, defines a surrogate energy of the mobile ion in the frozen host (eqs~\ref{eq:E} and \ref{eq:parts}), and locates the bottleneck of the hop by a minimax search over seven planes across the hop (eq~\ref{eq:minimax}). The highest plane minimum gives the barrier $\EES$, its position gives the predicted transition state $\xTS$, and the plane minima give an approximate path.
+
+\begin{figure}
+\centering
+\includegraphics[width=\textwidth]{fig_workflow.png}
+\caption{The ESB workflow. (1) Input: crystal structure, formal charges and the two end sites $x_0$ and $x_1$ of a hop. (2) Surrogate energy of the mobile ion (blue) in the frozen host: screened Coulomb repulsion from the framework cations (orange) plus the squared contractions $c_j$ of all neighbor distances relative to the end sites (blue bars). (3) The energy is evaluated on 81 points in each of seven planes perpendicular to the hop; the lowest point of each plane is found, and the highest of these minima (star) is the bottleneck. (4) Outputs and their uses, tested in Section~\ref{sec:results}.}
+\label{fig:workflow}
+\end{figure}
+
+\subsection{Surrogate Energy of the Mobile Ion}
+
+ESB scores a vacancy hop of a mobile ion $m$ from its site $\xIS$ to an empty neighboring site $\xFS$. A probe ion is moved through the frozen framework of the end-point structure, and at each probe position $\mathbf{x}$ the surrogate energy is
+\begin{equation}
+E(\mathbf{x}) = \Eel(\mathbf{x}) + \lambda\,\Est(\mathbf{x})
+\label{eq:E}
+\end{equation}
+with
+\begin{equation}
+\Eel(\mathbf{x}) = q_m \sum_{j \in \mathrm{cations}} q_j\,\frac{\operatorname{erfc}(r_j/\ell)}{r_j},
+\qquad
+\Est(\mathbf{x}) = \sum_j \max\!\left(0,\, d_{\mathrm{eq},j} - r_j\right)^2 .
+\label{eq:parts}
+\end{equation}
+Here $r_j = |\mathbf{x} - \mathbf{x}_j|$ is the distance from the probe to framework atom $j$, $q_m$ and $q_j$ are formal charges, $\ell$ is a screening length and $\lambda$ is the steric weight. The electrostatic part counts every nearby cation with its formal charge, screened to short range by the erfc kernel of Ewald and Wolf summation.\cite{wolf} The steric part penalizes approach closer than the equilibrium distance $d_{\mathrm{eq},j}$, which takes one value per element and is measured at the end sites of the same structure. Energies are expressed in units of $e^2/(4\pi\varepsilon_0 \cdot 1~\text{\AA}) = 14.40$~eV, and $\lambda$ in the same unit per \AA$^2$. Because the framework does not relax and anion attraction is omitted, $E$ is a ranking score rather than an energy in eV.
+
+\subsection{Second-Order Origin of the Steric Term}
+
+The squared form of $\Est$ follows from the short-range repulsion. Suppose the mobile ion interacts with neighbor $j$ through a pair potential $\phi_j(r)$ composed of a Coulomb term and a Born--Mayer repulsion.\cite{born} Expanding about the end-site distance $d_{\mathrm{eq},j}$ and writing $c_j = d_{\mathrm{eq},j} - r_j$ for the contraction,
+\begin{equation}
+\phi_j(r_j) = \phi_j(d_{\mathrm{eq},j}) - \phi_j'(d_{\mathrm{eq},j})\,c_j + \tfrac{1}{2} k_j c_j^2 + O(c_j^3),
+\qquad k_j = \phi_j''(d_{\mathrm{eq},j}).
+\label{eq:expansion}
+\end{equation}
+Here $k_j$ is the curvature of the pair potential at the end-site distance (Figure~S8d). Because the end site is at mechanical equilibrium, the first-order terms summed over all neighbors cancel. Because pair contributions add, the leading steric penalty is
+\begin{equation}
+\Delta E_{\mathrm{st}} \approx \sum_j \tfrac{1}{2} k_j c_j^2 ,
+\label{eq:harmonic}
+\end{equation}
+which reduces to $\lambda \Est$ for a common stiffness. The expansion is of leading order only, since the bottleneck lies far from the end site. It nevertheless fixes two properties of the descriptor. First, the references must be equilibrium distances of the actual structure, so that ESB is meaningful only for relaxed structures; references from ionic-radius sums\cite{shannon} are not equilibrium distances of the structure. Second, a descriptor that keeps only $\max_j c_j$ cannot register several contacts compressed together.
+
+\subsection{Plane-Wise Minimax Search for the Bottleneck}
+
+The straight hop is cut by seven planes perpendicular to the hop direction at fractions $1/8, \dots, 7/8$. On each plane $P_k$, $E$ is minimized over a fixed grid of probe positions, and the bottleneck is the plane with the highest of these minima:
+\begin{equation}
+\xTS = \operatorname*{arg\,min}_{\mathbf{x} \in P_{k^\star}} E(\mathbf{x}),
+\qquad
+k^\star = \operatorname*{arg\,max}_{k} \; \min_{\mathbf{x} \in P_k} E(\mathbf{x}).
+\label{eq:minimax}
+\end{equation}
+Any continuous path between the end sites crosses every plane. With exact minimization over whole planes, the max--min value of eq~\ref{eq:minimax} would therefore be a lower bound on the highest energy along the best path; on the finite grid it is an approximation obtained without an elastic band. The barrier is
+\begin{equation}
+\EES = E(\xTS) - \tfrac{1}{2}\left[E(\xIS) + E(\xFS)\right],
+\label{eq:barrier}
+\end{equation}
+the kinetically resolved form used for barriers and descriptors.\cite{vanderven,saravanan}
+
+\subsection{Structure-Level Barrier}
+
+To rank structures, hops are sorted by $\EES$ and added one by one to a periodic union--find structure of the mobile-ion sites, which stores the lattice offset between each site and its cluster root. A hop that closes a loop with a nonzero net offset adds a lattice vector to its cluster, and the network is three-dimensional once these vectors span rank 3. The structure-level barrier $\EESthree$ is the barrier of the hop at which this first happens; structures that do not percolate with hops up to 7~\AA{} are flagged. In the random-barrier model, this percolation barrier is the activation energy only in its low-temperature limit.\cite{dyre}
+
+\subsection{A Testable Prediction: Bond Multiplicity}
+
+Equation~\ref{eq:harmonic} implies that, among paths with the same largest contraction $\Cmax = \max_j c_j$, the barrier must rise with the number of contacts compressed at the same time. We measure this number at the ESB transition state by
+\begin{equation}
+m = \frac{\sum_j c_j^2}{\Cmax^2},
+\label{eq:multiplicity}
+\end{equation}
+a quantity with no fitted parameter. For a single compressed contact $m = 1$; for $n$ equally compressed contacts $m = n$. The prediction is that the partial rank correlation of the barrier with $m$ at fixed $\Cmax$ is positive. This prediction was written down after the steric ladder of Section~\ref{sec:contacts} had shown that squaring is the decisive step, so it is new in the quantity tested rather than blind to that finding.
+
+%% =====================================================================
+\section{Computational Details}
+\label{sec:comp}
+
+\subsection{Data Sets}
+
+Table~\ref{tab:data} summarizes the eight public data sets, in the order in which each was first evaluated with the frozen descriptor. No file was edited, and every filter below was fixed before the corresponding descriptor was evaluated. Supporting Information Table S28 lists every file with its size and SHA-256 checksum or Git commit, and Table S29 gives the sample size and resampling unit of every analysis.
+
+\begin{table}
+\caption{Data Sets and Their Roles\textsuperscript{\emph{a}}}
+\label{tab:data}
+\small\setstretch{1}
+\begin{tabularx}{\textwidth}{>{\raggedright\arraybackslash}p{2.6cm}>{\raggedright\arraybackslash}X>{\raggedright\arraybackslash}p{2.7cm}>{\raggedright\arraybackslash}p{3.3cm}>{\raggedright\arraybackslash}p{2.6cm}}
+\toprule
+data set & source & target & used & role (order) \\
+\midrule
+UMA-NEB, development & Saravanan et al.;\cite{saravanan} figshare, CC BY 4.0 & UMA CI-NEB barrier & 1,999 paths, 295 structures & parameter selection \\
+UMA-NEB, held-out & same & same & 1,180 paths, 87 structures & held-out test (1) \\
+Kahle FPMD & Kahle et al.;\cite{kahle2020} Materials Cloud, CC BY 4.0 & DFT-MD $D_{\mathrm{Li}}$ (1000~K) & 121 structures (85 with $D > 0$) & transport test (2) \\
+LiTraj nebDFT2k & Dembitskiy et al.;\cite{litraj} MIT & DFT (PBE) CI-NEB barrier & 1,681 Li hops, 867 structures & independent test I (3) \\
+LiTraj BVEL13k & Dembitskiy et al.;\cite{litraj} MIT & BVSE percolation barrier & 1,834 structures & screening pool (4) \\
+literature DFT-NEB & Devi et al.;\cite{devi} Zenodo, CC BY 4.0 & published DFT-NEB barrier & 424 barriers (Li 173, Na 108, Mg 107, K 36) & independent test II (5) \\
+USMNet & Liu et al.;\cite{usmnet} GitHub, Apache-2.0 & measured $\sigma$(RT), $E_a$ & 163 records & experimental scope (6) \\
+OBELiX & Therrien et al.;\cite{obelix} GitHub, CC BY 4.0 & measured $\sigma$(RT) & 285 records & disorder baseline (7) \\
+\bottomrule
+\end{tabularx}
+
+\textsuperscript{\emph{a}}The ESB parameters were selected on the development split only and frozen before the held-out split was evaluated; the specification was fixed, with a checksum, before tests I and II and the screen.
+\end{table}
+
+\paragraph{UMA-NEB barriers (development and held-out test).} The figshare record of ref~\citenum{saravanan} (version 1, 17 June 2026; doi:10.6084/m9.figshare.32221506) contains the seven CI-NEB images, and the energy of every image, of 3,195 paths in 383 ICSD structures computed with the UMA machine-learned potential.\cite{uma} According to ref~\citenum{saravanan}, compounds with one mobile-ion species (Li, Na, K or Mg) and one anion species were taken from the ICSD (October 2024 release), excluding binary compounds; disordered structures were ordered by choosing the lowest-energy of 10,000 random configurations under the M3GNet potential,\cite{m3gnet} and only frameworks whose mobile-ion sites percolate in two or three dimensions were kept. End points were relaxed with the UMA-sm-OMat24 model to forces below 0.01~eV~\AA$^{-1}$, five intermediate images were interpolated linearly and optimized by CI-NEB to 0.05~eV~\AA$^{-1}$, and runs with framework displacements above 1~\AA, an end image above its neighbor or uneven image spacing were discarded by the authors. One structure listed under both Li and Na (ICSD 391258, 8 paths) was excluded. The migrating atom of a path is the atom of the mobile species that moves furthest between the first and last image. Of the registered exclusions (barrier above 4~eV, hop longer than 7~\AA, migrating atom closer than 0.8~\AA{} to any atom in an intermediate image), only the last applied, to 8 Li paths, leaving 3,179 paths in 382 structures: Li 1,198 paths in 175 structures, K 808 in 102, Na 622 in 67 and Mg 551 in 38. The target is the kinetically resolved barrier $E_{\mathrm{KRA}} = E_{\mathrm{TS}} - (E_{\mathrm{IS}} + E_{\mathrm{FS}})/2$,\cite{vanderven} with $E_{\mathrm{TS}}$ the highest image energy (0.01--3.06~eV, median 0.85~eV). For asymmetric hops the published $E_{\mathrm{KRA}}$ differs from ours, so comparisons with the authors' descriptor values are restricted to the 209 structures whose barrier sets agree (the discovery subset, 822 paths). The structures were split into a development split (295 structures, 1,999 paths: the discovery subset and a random half of the remaining structures) and a held-out split (87 structures, 1,180 paths: Li 472, Na 286, K 291, Mg 131). Over the 182 DFT-NEB reference paths of ref~\citenum{saravanan}, the UMA barriers agree with DFT at $\rho = 0.83$.
+
+\paragraph{LiTraj DFT-NEB barriers (independent test I).} The nebDFT2k set of LiTraj\cite{litraj} contains DFT (PBE) CI-NEB barriers and trajectories for 1,681 Li vacancy hops in 867 Materials Project\cite{mp} structures from 277 chemical systems: 1,443 hops in 760 oxides, 83 in 39 sulfides, 77 in 45 halides, 54 in 9 nitrides and 24 in 14 mixed-anion compounds. Each initial path was a linear interpolation between the two Li sites, preconditioned by a BVSE-NEB optimization and then optimized by CI-NEB with DFT; 1,253 trajectories have five images and 428 have seven. We use the published DFT barrier (0.01--6.67~eV, median 0.54~eV) without recomputation and the published BVSE-NEB barrier of the same hops. ESB uses only the first and last frames of the initial, pre-DFT path, so the framework is the unrelaxed host. All 1,681 hops were used.
+
+\paragraph{Literature DFT-NEB barriers (independent test II).} The compilation of Devi et al.\cite{devi} (Zenodo doi:10.5281/zenodo.17240095, version V\_1.0) contains 621 DFT-NEB barriers from published battery studies, each with the relaxed initial and final structures of the hop. Devi et al.\ took the barrier reported in each study, keeping only studies that state the functional, the number of images and the supercell, and rebuilt and relaxed every structure with GGA in VASP 6.1.2 (520~eV cutoff, forces below 0.03~eV~\AA$^{-1}$, at least 8~\AA{} between periodic images of the migrating ion). ESB is therefore computed on rebuilt structures, whereas each barrier comes from the original study. We excluded 13 entries (9 in which other atoms move by 1.5~\AA{} or more, 3 in which the migrating atom is not an intercalant, 1 whose destination is occupied) and, because the specification defines charges and cutoffs only for Li, Na, K and Mg, 184 entries for other ions. The test set has 424 barriers (Li 173, Na 108, Mg 107, K 36; 275 compositions; 0.00--8.77~eV, median 0.49~eV; 377 GGA, 37 GGA+$U$, 10 LDA). Of these, 412 come from 70 publications; the other 12 carry the citation entry ``SELF'', which the source does not explain.
+
+\paragraph{Screening pool, diffusion and experimental sets.} The BVEL13k set of LiTraj\cite{litraj} lists BVSE percolation barriers, computed by its authors with BVlain,\cite{bvlain} for 12,807 ordered Li-containing Materials Project structures. Before any descriptor was computed, we removed compounds with redox-active transition metals (10,484 removed), cells with more than 100 atoms (34) and cells with fewer than two Li (455), leaving 1,834 structures. From the Materials Cloud archive of Kahle et al.\cite{kahle2020} we extracted 122 relaxed starting structures and Li tracer diffusion coefficients from Born--Oppenheimer molecular dynamics (PBE, 1000~K and, for diffusive structures, 750, 600 and 500~K); 121 structures have a value at 1000~K, 85 of them with $D > 0$. The experimental sets, used only to delimit the scope of the descriptor, are 163 room-temperature conductivities from USMNet\cite{usmnet} (commit 0ffadbc; ordered CIFs supplied by its authors, Li contacts below 1.5~\AA{} repaired without using any conductivity; eight doping series with 70 compositions) and 285 records from OBELiX\cite{obelix} (commit 4eaac88); their curation is described in Supporting Information Section S14. Neither experimental set was used to develop ESB.
+
+\subsection{Frozen ESB Specification}
+\label{sec:spec}
+
+The input is an ordered crystal structure with integer occupancies, or the initial and final images of an NEB calculation, and the mobile species $m \in \{\mathrm{Li}, \mathrm{Na}, \mathrm{K}, \mathrm{Mg}\}$.
+\begin{enumerate}[leftmargin=*,itemsep=2pt]
+\item \emph{Charges.} Formal oxidation states are the first charge-balanced assignment of pymatgen's \texttt{oxi\_state\_guesses},\cite{pymatgen} computed with an exact dynamic-programming re-implementation that returns the same assignment; if none is found, each element takes its most common oxidation state. O, S, Se, Te, N, F, Cl, Br and I are anions; every other element, including other mobile ions, is a cation. $q_m = 1$ for Li, Na and K and 2 for Mg.
+\item \emph{Hops.} For NEB data, $\xIS$ and $\xFS$ are the positions, in the initial and final images, of the mobile ion that moves furthest. For crystal structures, every pair of mobile-ion sites up to 7~\AA{} apart, including periodic images, is a hop; symmetry-equivalent hops (spglib,\cite{spglib} tolerance 0.01~\AA) are computed once.
+\item \emph{Framework.} The migrating ion, and in a crystal structure also the ion on the destination site, are removed (vacancy mechanism). All other atoms keep their positions. Atoms, with periodic images, within $L/2 + 8$~\AA{} of the hop midpoint are kept ($L$, hop length).
+\item \emph{References.} For each element $e$, $d_{\mathrm{eq},e}$ is the mean of the distances from $\xIS$ and from $\xFS$ to all atoms of $e$ within the first-neighbor cutoff $r_c(m,e)$ of ref~\citenum{saravanan}. Elements without a cutoff or without a neighbor inside it do not enter $\Est$.
+\item \emph{Path grid.} With $\mathbf{u}$ the hop direction, $\mathbf{e}_1 = \mathbf{u}\times\mathbf{a}/|\mathbf{u}\times\mathbf{a}|$ ($\mathbf{a}$ the Cartesian $x$ axis, or the $y$ axis if $|u_x| \geq 0.9$) and $\mathbf{e}_2 = \mathbf{u}\times\mathbf{e}_1$, each of the seven planes carries 81 points: the straight-line point and the offsets $r(\cos\theta\,\mathbf{e}_1 + \sin\theta\,\mathbf{e}_2)$ with $r = 0.15, 0.30, \dots, 1.50$~\AA{} and $\theta = 0^\circ, 45^\circ, \dots, 315^\circ$. With the end sites, one hop requires 569 evaluations of eq~\ref{eq:E}.
+\item \emph{Transition state, barrier and structure level} as in eqs~\ref{eq:minimax} and \ref{eq:barrier} and the percolation rule above.
+\end{enumerate}
+The screening length and steric weight were selected on the UMA development split from 48 combinations: $\ell \in \{1.5, 2, 3\}$~\AA, end-site or ionic-radius references, and $\lambda \in \{0, 0.1, 0.3, 1,$ $3, 10, 30, \infty\}$ and frozen at $\ell = 1.5$~\AA{} and $\lambda = 0.1$.
+
+\paragraph{Numerical checks.} The local cutoff of step 3 is exact for the steric part (no first-neighbor cutoff exceeds 5.0~\AA, while every omitted atom is more than 6.5~\AA{} from every grid point) and omits less than $1.4 \times 10^{-10}$ per unit charge of the electrostatic part. For the UMA paths, our implementation generated periodic images only for the 26 neighboring cells, which leaves out some atoms within this radius in 536 of the 3,179 paths; recomputing them with complete images changes $\EES$ by at most 0.008 ($\rho$ between versions above 0.99999), and all other sets were computed with complete images. The $7 \times 81$ grid reproduces an earlier grid of 11 planes $\times$ 181 points with $\rho = 0.998$ over all UMA paths. The earlier grid was used for the held-out evaluation, which was run before the specification was frozen; with the final grid, every verdict of that evaluation is unchanged. Because the 81 points are not rotationally symmetric about $\mathbf{u}$, $\EES$ depends weakly on the orientation of the input cell (median range of $\EESthree$ 0.009 over five orientations of 159 structures).
+
+\subsection{Reference Descriptors}
+
+\paragraph{Distance contraction.} With $c_j(\mathbf{x}) = \max(0, d_{\mathrm{eq},j} - r_j(\mathbf{x}))$, $\dd(\mathbf{x}) = \max_e (d_{\mathrm{eq},e} - r_{e,\min}(\mathbf{x}))$ is the largest contraction over elements $e$, taken for the nearest atom of each element. Five forms are used. (a) NEB-TS $\dd$: the values of ref~\citenum{saravanan}, computed by the authors at the highest-energy UMA-NEB image. (b) Straight-path $\dd_{\mathrm{lin}}$: the ion is placed at 21 equally spaced points on the straight line between its sites in the initial NEB image, and $\dd_{\mathrm{lin}}$ is the largest $\dd$ over these points; on the literature set, 49 points are used with the references of step 4. (c) Screening $\dd$: the NEB-free code of ref~\citenum{saravanan} interpolates each hop into seven images, displaces the ion in each image perpendicular to the hop to minimize the largest contraction among neighbors within 5~\AA, and evaluates $\dd$ at the image of largest contraction. We used a bitwise-exact port of this code that is about 400 times faster and matched its hops to NEB paths by initial site and hop vector to within 0.3~\AA{} (842 of 1,180 held-out paths and 413 of 424 literature entries). (d) Structure-level $\dd_{\mathrm{3D}}$: hops up to 7~\AA{} are added in order of increasing $\dd$ until the mobile-ion sites percolate in three dimensions. (e) $\dd$ at the DFT-NEB transition state (LiTraj): the migrating ion is placed at its position in the highest-energy image of the DFT trajectory and every other atom at its position in the first frame of the initial path, with the references of step 4. Form (e) approximates the authors' definition, which uses the relaxed transition-state image.
+
+\paragraph{Bond-valence barriers.} The BVSE-NEB barriers of LiTraj and the BVSE percolation barriers of BVEL13k are used as published.\cite{litraj} For USMNet we computed the BVSE three-dimensional percolation barrier with BVlain 0.25.1\cite{bvlain} (0.2~\AA{} grid, 10~\AA{} cutoff). The NEB-free bond-valence path barrier (BVSE-path) uses the energy of BVlain with its defaults: for a probe ion at $\mathbf{x}$,
+\begin{equation}
+\begin{split}
+E_{\mathrm{BV}}(\mathbf{x}) = {} & \sum_{j \in \mathrm{anions}} \tfrac{1}{2} D_0 \left[\left(e^{\alpha (r_{\min} - r_j)} - 1\right)^2 - 1\right] \\
+& + \sum_{j \in \mathrm{cations}} 14.4\,\frac{q_m q_j}{\sqrt{n_m n_j}}\,\frac{\operatorname{erfc}\!\left(r_j / [f(r_{c,m} + r_{c,j})]\right)}{r_j}\ \mathrm{eV},
+\end{split}
+\label{eq:bvse}
+\end{equation}
+summed over the 100 nearest framework atoms within 10~\AA. Here $(r_{\min}, \alpha, D_0)$ are the softBV pair parameters,\cite{softbv} $n$ are principal quantum numbers, $r_c$ are covalent radii from ASE\cite{ase} and $f = 0.74$. As in BVlain, all atoms of the mobile species are removed from the framework, and the charges are those of step 1. $E_{\mathrm{BV}}$ is evaluated at exactly the 569 points of the ESB path search, and the barrier is formed as in eqs~\ref{eq:minimax} and \ref{eq:barrier}, so that ESB and BVSE-path differ only in their energy function. Our point-wise implementation reproduces BVlain's own grid energies to within $5 \times 10^{-13}$~eV on three test structures. Hops containing an anion without a pair parameter receive no value (12 literature entries).
+
+\subsection{Evaluation Protocol}
+
+Each confirmatory analysis was specified, with its data, statistic, resampling scheme and decision rule, in a dated protocol file written before the computation was run; results were appended to the same file afterward.\cite{nosek} The frozen ESB specification (parameters, references, path grid, charge assignment, combination rule and checksums of the code) was written down, with its own checksum, before independent tests I and II and the screen. Table~S33 lists every registered test with its outcome; analyses not specified in advance are labeled post hoc. The protocols were not lodged with an external registry; they are deposited with the code, and their timing rests on the dates recorded in the files, because the history of the public repository was consolidated before submission and does not provide independent timestamps. Table~S33 lists 25 registered tests: 12 passed or found ESB better, 10 did not pass, 2 were ties and 1 was mixed. We did not adjust the intervals for multiplicity, because each test addresses a separate question with its own criterion and the failed tests are reported alongside the passed ones. Under a normal approximation, widening the 95\% intervals to Bonferroni-corrected intervals for 25 tests (99.8\%) leaves the intervals of the main comparisons above zero (ESB against $\dd$ on LiTraj and the literature set, against BVSE-path on the UMA held-out split and LiTraj, and against random order within materials), whereas the multiplicity intervals on LiTraj and the literature set would then include zero.
+
+All ESB values use only end-point structures and formal charges; no NEB image or energy enters any NEB-free descriptor. The parameters were chosen only on the UMA development split, and the data sets were first evaluated with the frozen descriptor in the order of Table~\ref{tab:data}. Seventeen literature entries share a composition with UMA development structures, and 226 of the 1,834 screening structures also appear in nebDFT2k. LiTraj and the literature set were later reused in exploratory analyses, so results labeled post hoc on these sets are not independent evidence.
+
+\subsection{Statistics}
+
+Every statistic is computed within each mobile ion, and pooled values are
+\begin{equation}
+\rho_{\mathrm{pool}} = \frac{\sum_i n_i \rho_i}{\sum_i n_i}
+\end{equation}
+over ions $i$ with $n_i$ paths, where $\rho$ is Spearman's rank correlation. Macro AUC-PR scores the classification of low-barrier paths (below 0.5~eV for Li, Na and K and 1.5~eV for Mg, as in ref~\citenum{saravanan}) as $50 \times [\mathrm{AP(low)} + \mathrm{AP(high)}]$, where AP is the average precision; a random ranking scores 50. A partial Spearman correlation $\rho(x, y \mid z)$ is the Pearson correlation of the residuals of the ranks of $x$ and of $y$ after least-squares regression on an intercept and the ranks of the controls $z$. Intervals are 95\% percentile intervals of a cluster bootstrap\cite{davison} that resamples whole structures (UMA), materials (LiTraj), compositions (literature set) or families (experimental sets), with 2,000 or 5,000 draws; proportions carry Wilson intervals.\cite{wilson}
+
+\subsection{Active-Learning Simulation}
+
+NEB campaigns were simulated offline. Each NEB calculation reveals one known barrier; fast paths are those below 0.3~eV (LiTraj 372 of 1,681; UMA held-out Li 67 of 472). Because the ESB parameters were selected on UMA development structures, the UMA pool is restricted to the held-out structures. Static strategies order paths by hop length, BVSE-NEB barrier (LiTraj only) or $\EES$. The active-learning strategy starts with the 20 lowest-$\EES$ paths and repeatedly fits a random forest\cite{breiman} of 200 trees (minimum leaf size 3, half of the features tried at each split) to the revealed barriers, taking as the next batch of 20 the paths with the lowest mean minus one standard deviation of the tree predictions, a lower confidence bound;\cite{lookman} ten seeds were run. Its features are $\EES$ and its parts and variants, hop length and chemistry indicators, and $\dd$ descriptors. The control uses the same learner without any ESB-derived feature and a random first batch, and random order is the mean of 200 permutations. The registered outcome is the number of calculations, counted to the end of the batch, needed to find 90\% of the fast paths.
+
+\subsection{Transition-State Location}
+
+To test the path search geometrically, we compared the ESB bottleneck point $\xTS$ with the position $\mathbf{x}_{\mathrm{NEB}}$ of the migrating ion in the highest-energy CI-NEB image of each UMA path (registered before computation). With $\mathbf{P} = \mathbf{I} - \mathbf{u}\mathbf{u}^{\mathsf{T}}$ the projector onto the plane perpendicular to the hop, the lateral error of ESB is $e_{\mathrm{lat}} = |\mathbf{P}(\xTS - \mathbf{x}_{\mathrm{NEB}})|$, and that of the straight line is the offset $h = |\mathbf{P}(\mathbf{x}_{\mathrm{NEB}} - \xIS)|$ of the NEB transition state from the line. The path deviation is the distance of the migrating ion in each of the five interior NEB images from the ESB polyline ($\xIS$, the seven plane minimizers and $\xFS$) or from the straight segment, averaged over the images. Because seven images resolve the along-hop position of the transition state only to about $L/6$, the lateral comparison is primary. Statistics are medians of per-path paired differences with 2,000 structure-bootstrap draws and one-sided paired Wilcoxon tests.
+
+\subsection{NEB Initialization}
+
+To test the ESB path as an initial guess for a force-based calculation, we ran CI-NEB calculations from two initial bands for 60 held-out UMA paths (15 per ion, drawn at random among paths with at most 160 atoms before any calculation). The UMA model is not available in our computing environment, so all calculations of this test use the pretrained universal potential CHGNet;\cite{chgnet} the comparison is between initial paths under one potential. End points were relaxed at fixed cell (FIRE,\cite{fire} 0.02~eV~\AA$^{-1}$). The reference band was the IDPP interpolation\cite{smidstrup} with five intermediate images. The ESB band is the same IDPP band with the migrating ion of image $i$ moved to the ESB polyline at axial fraction $i/6$, computed on the relaxed initial end point. Both bands were optimized with the improved-tangent\cite{henkelman_tangent} climbing-image NEB in ASE\cite{ase} (spring constant 0.1~eV~\AA$^{-2}$, FIRE, convergence at 0.05~eV~\AA$^{-1}$, at most 400 steps). The registered outcome is the paired difference in the number of optimizer steps, with unconverged runs counted as 400.
+
+\subsection{Implementation and Cost}
+
+For the median of three USMNet structures, ESB takes 4.0~s for all 560 hops up to 7~\AA{} on one laptop CPU core, 1.4--2.9 times faster than our accelerated port of the $\dd$ code and 1--115 times faster than BVSE with BVlain (Supporting Information Note S8); BVSE-path takes a median of 0.05--0.10~s per hop. ESB requires no NEB, machine-learned potential or DFT calculation. For comparison, the CHGNet CI-NEB calculations of the NEB initialization test (cells of 47--159 atoms, five intermediate images, 0.64~s per force call on one core, median 58 optimizer steps) took 16.1 core-hours for 120 calculations including end-point relaxations, about 8 core-minutes per calculation and roughly $10^4$--$10^5$ times the cost of ESB per hop (about 7~ms). The BVSE-NEB barrier requires the bond-valence landscape, which BVlain computes 1--115 times more slowly than ESB per structure, followed by an NEB on that landscape for every hop. ESB is therefore cheap enough to rank every hop of a large pool before any machine-learned or DFT NEB calculation; it decides which hops to compute rather than replacing the calculation. All code is Python with NumPy, SciPy, pandas, scikit-learn, pymatgen,\cite{pymatgen} spglib\cite{spglib} and ASE.\cite{ase}
+
+%% =====================================================================
+\section{Results and Discussion}
+\label{sec:results}
+
+We evaluate ESB in tests of increasing independence from its development data. We first follow the computation for one hop and test whether the path search locates the NEB bottleneck and provides a useful initial band for NEB. We then compare ESB with $\dd$ and with a bond-valence barrier on three sets of NEB barriers: the held-out UMA split, DFT-NEB barriers of Li hops from LiTraj, and published DFT-NEB barriers for four ions. We next test the multiplicity prediction of eq~\ref{eq:multiplicity} and separate the roles of the two energy terms. Finally, we ask whether ESB reduces the number of NEB calculations in a screening campaign, and we use measured conductivities to delimit its scope. Together, these tests assess accuracy, transfer across ions and the limits of a frozen-host descriptor.
+
+\subsection{Worked Example}
+
+Figure~S8e,f follows the computation for a Li vacancy hop in \ce{Li6BeZrF12} (ICSD 18004; hop length 3.07~\AA, UMA-NEB barrier 0.41~eV). The straight line passes close to a fluoride ion, and the lowest crossing of the bottleneck plane lies 0.60~\AA{} off the line. The optimized path gives $\EES = 0.104$, about half the straight-path value of 0.215. For scale, a single contraction of 0.3~\AA{} contributes $\lambda c^2 = 0.009$ to $E$ at the frozen weight.
+
+\subsection{ESB Locates the Lateral Position of the NEB Bottleneck}
+
+We next asked whether the minimax search of eq~\ref{eq:minimax} finds the bottleneck that a force-based NEB calculation finds, not only a barrier that ranks well. On the 1,180 held-out UMA paths, the NEB transition state lies a median of 0.42~\AA{} off the straight line, and 66\% of paths are displaced by at least 0.30~\AA. For scale, 0.42~\AA{} is about a fifth of a typical Li--O bond length. The ESB bottleneck point reduced the median lateral error from 0.42 to 0.29~\AA{} (median paired difference $+0.047$~\AA{} [0.004, 0.090]; one-sided Wilcoxon $p = 9 \times 10^{-20}$; Figure~\ref{fig:tsneb}a). The gain is concentrated where the route bends: for the 785 paths with $h \geq 0.30$~\AA, the error fell from 0.56 to 0.38~\AA{} ($+0.16$~\AA{} [0.13, 0.22]; Figure~\ref{fig:tsneb}b). The whole ESB path also follows the NEB images more closely than the straight segment (mean deviation over the five interior images 0.22 versus 0.32~\AA; $+0.054$~\AA{} [0.033, 0.080]; Figure~\ref{fig:tsneb}c). All three registered criteria were met, and the development split shows the same pattern (Supporting Information Section S15). Within 0.50~\AA, the ESB point captures the lateral position for 74\% of paths, against 60\% for the straight line, and ESB is laterally closer for 59--65\% of paths in every ion. The advantage reverses where the route is nearly straight: for the quintile of paths with $h$ below 0.16~\AA, the straight line is closer (median 0.06 versus 0.15~\AA) (Figure~\ref{fig:tsneb}b), because the ESB grid cannot place a point closer than its first radial step of 0.15~\AA. ESB also has a heavier tail: 2.8\% of paths have an ESB lateral error above 1.5~\AA, against 0.7\% for the straight line (Figure~\ref{fig:tsneb}a).
+
+These results support the claim that the frozen-host surrogate locates the lateral position of the bottleneck. They do not establish its position along the hop: the bottleneck plane selected by ESB correlates only weakly with the fractional position of the NEB transition state (Spearman $\rho = 0.32$), and the total distance to the NEB transition state is only marginally smaller than that of the hop midpoint (0.50 versus 0.58~\AA; median paired difference $+0.009$~\AA{} [0.000, 0.054]). Two limits of the comparison contribute: seven NEB images resolve the along-hop position only to about $L/6$, and the ESB grid has radial steps of 0.15~\AA{} and angular steps of 45$^\circ$. An earlier descriptive check on the coarser development grid had reported the same total errors; the lateral and path tests are new.
+
+Figure~S9 shows three hops in which the NEB route bends by more than 0.8~\AA. In two typical cases, a Li and a K hop, the ESB path bends to the same side as the NEB images and its bottleneck lies laterally closer to the NEB transition state than the straight line (0.61 versus 0.99~\AA{} and 0.44 versus 0.87~\AA; Figure~S9a,b). In the third, a Li hop, ESB places the path on the opposite side of the line from the NEB route (lateral error 1.12 versus 0.61~\AA; Figure~S9c). Such failures make up the heavy tail in Figure~\ref{fig:tsneb}a.
+
+We then asked whether the ESB path shortens a force-based NEB calculation when it is used as the initial band (Computational Details). It did not. Over the 60 registered paths, CHGNet CI-NEB converged in a median of 58 optimizer steps from the ESB band and 57.5 steps from the IDPP band (median paired difference 0 steps [$-1$, 1]; one-sided Wilcoxon $p = 0.46$; Figure~\ref{fig:tsneb}d). The registered verdict is therefore no difference: the ESB band was faster for 24 paths, slower for 28 and equal for 8. The following observations are descriptive only. The ESB band converged within 400 steps more often (58 versus 56 of 60 paths), and four of the five unconverged runs were Mg hops, for which the median count was 91 steps from ESB against 120 from IDPP. When both bands converged, they reached the same saddle to within 0.02~eV for 51 of 55 paths; for the other four, the ESB band reached the lower saddle in every case (by 0.02--0.76~eV). The highest image of both initial bands lay more than 1~eV above the final saddle (median 1.19~eV for ESB, 1.36~eV for IDPP), presumably because the framework atoms, which both bands take from IDPP, are not relaxed around the migrating ion. ESB changes only the route of the migrating ion, so it leaves most of what the optimizer must find unchanged. These results support ESB as a prior for the route of the ion, not as an accelerator of NEB.
+
+\begin{figure}
+\centering
+\includegraphics[width=\textwidth]{fig_tsneb.png}
+\caption{ESB locates the lateral position of the NEB bottleneck but does not accelerate NEB as an initial band. (a) Cumulative distribution of the lateral distance between the predicted and the UMA CI-NEB transition state for the 1,180 held-out paths: ESB bottleneck point and straight line. (b) Median lateral error (lines) and interquartile range (shading) in quintiles of the offset $h$ of the NEB transition state from the straight line. (c) Cumulative distribution of the mean distance of the migrating ion in the five interior NEB images from the ESB path and from the straight segment. (d) Number of CHGNet CI-NEB optimizer steps from the IDPP band and from the ESB band for the 60 registered paths; unconverged runs are shown at 400; the dashed line marks equal cost.}
+\label{fig:tsneb}
+\end{figure}
+
+\subsection{ESB Outperforms $\Delta d$ at the DFT Transition-State Position}
+\label{sec:vsdd}
+
+We first asked whether ESB ranks barriers better than $\dd$ when both are computed without an NEB. On the 87 held-out UMA structures (1,180 paths), ESB ranked the barriers better than the straight-path $\dd_{\mathrm{lin}}$ in every ion ($\rho$ 0.74--0.79 against 0.45--0.63; Figure~\ref{fig:tests}c), and the registered criterion against the authors' NEB-free screening code was met in all four ions (Supporting Information Note S1). On the development structures for which the authors' NEB-based $\dd$ is available, NEB-free ESB was better for K and indistinguishable for Li, Na and Mg.
+
+The first independent test used 1,681 Li hops in 867 Materials Project structures with DFT CI-NEB barriers from LiTraj, evaluated once with the frozen specification. ESB reached $\rho = 0.62$ [0.57, 0.66] against 0.50 [0.45, 0.55] for $\dd$ evaluated at the DFT transition state, a difference of $+0.12$ [0.07, 0.17] (Figure~\ref{fig:tests}a; bracketed values are 95\% intervals). Here $\dd$ is given the position of the migrating ion at the DFT transition state, whereas ESB must locate the bottleneck itself; both are evaluated in the unrelaxed framework of the initial path. Evaluated instead in the relaxed DFT transition-state structure, with references from the relaxed end images as in its original definition,\cite{saravanan} $\dd$ is weaker ($\rho = 0.39$ [0.33, 0.44]; ESB minus $\dd$ $+0.23$ [0.17, 0.29]; post hoc), so the unrelaxed form used here is the stronger baseline. The advantage is not caused by the 215 hops whose highest-energy image is an end point: on the 1,466 hops with an interior transition state, $\rho$ is 0.64 for ESB and 0.55 for $\dd$ (difference interval [0.05, 0.13], post hoc). ESB led $\dd$ for oxides ($n = 1{,}443$; 0.62 versus 0.51) and halides (0.56 versus 0.28), was level for nitrides (0.70 versus 0.68), and every descriptor was weak for sulfides ($n = 83$; ESB 0.18, $\dd$ 0.14). The third registered comparison failed: the BVSE-NEB barrier published with LiTraj, which requires an NEB on the bond-valence landscape and from which the DFT paths were initialized, is stronger than ESB ($\rho = 0.66$; difference $-0.05$ [$-0.08$, $-0.01$]).
+
+A post hoc disagreement analysis shows what a $\dd$ filter would discard. The threshold $\dd > 0.65$~\AA{} rejects 1,299 of the 1,681 hops. Of the 310 rejected hops that ESB places in its top 30\%, 70\% have DFT barriers below 0.5~eV, against 45\% overall.
+
+Figure~S10 shows the hops behind these correlations. Both descriptors separate the slowest hops from the rest; they differ in the dense middle of the distribution, where most hops lie. On LiTraj, the median DFT barrier stays between 0.42 and 0.49~eV over six deciles of $\dd$ at the DFT transition state (0.6--1.0~\AA), whereas it rises from 0.31~eV in the lowest decile of ESB to 0.58~eV in the sixth (Figure~S10b,e). A $\dd$ threshold placed in this range therefore does little to separate fast from slow hops. On the literature set, the median barrier is flat over the lowest eight deciles of the screening $\dd$ (Figure~S10f). ESB values are in units of $e^2/4\pi\varepsilon_0$\AA{} and are used for ranking only; they are not calibrated barriers.
+
+The second independent test asked whether ESB transfers across ions. The literature compilation provides relaxed end points and published DFT-NEB barriers for 424 hops of Li (173), Na (108), Mg (107) and K (36) in 275 compositions. Without a transition state, the comparison is with the authors' NEB-free screening code, matched for 413 entries. All three registered criteria passed: ESB exceeded the screening $\dd$ (pooled within-ion $\rho$ 0.41 versus 0.18; difference $+0.23$ [0.13, 0.33]), its correlation was positive with an interval above zero for Li, Na and Mg but not for K (0.28 [$-0.07$, 0.57], $n = 36$), and it exceeded hop length ($+0.39$ [0.27, 0.50]). Correlations are lower than on LiTraj, as expected for barriers from heterogeneous DFT settings and chemistries;\cite{ong2011,canepa} on the GGA-only subset ($n = 377$) ESB reaches 0.46.
+
+\begin{figure}
+\centering
+\includegraphics[width=\textwidth]{fig2.png}
+\caption{ESB against $\dd$ and bond-valence barriers on three test sets. (a) Spearman $\rho$ with the 1,681 LiTraj DFT-NEB barriers (independent test I), including the NEB-free bond-valence path barrier (BVSE-path, 1,674 hops with bond-valence parameters); filled symbols need only the crystal structure, open symbols an NEB. Intervals resample materials (5,000 draws). (b) Literature DFT-NEB barriers (independent test II), per ion and pooled within ion: ESB, the NEB-free screening $\dd$ of ref~\citenum{saravanan} and the NEB-free bond-valence path barrier (BVSE-path; 412 entries with bond-valence parameters); intervals resample compositions. (c) UMA held-out split: ESB, the straight-path $\dd_{\mathrm{lin}}$ and BVSE-path; intervals resample structures. ESB values in (c) use the final grid. Intervals in (b) (BVSE-path) and (c) are 2,000-draw cluster-bootstrap intervals of the single descriptor; the registered differences are given in the text.}
+\label{fig:tests}
+\end{figure}
+
+\subsection{ESB Outperforms an NEB-Free Bond-Valence Barrier}
+
+Because ESB and bond-valence landscapes both add electrostatics to a short-range term, the most informative control is a bond-valence barrier obtained in the same way. In a registered test, the BVSE energy of eq~\ref{eq:bvse} was evaluated on exactly the 569 points of the ESB path search, so that the two descriptors differ only in their energy function. On the UMA held-out split, ESB was better ($\rho$ 0.75 versus 0.50; difference $+0.26$ [0.19, 0.32]). On the literature set, the two were tied (0.43 versus 0.40 on the 412 entries with bond-valence parameters; difference $+0.02$ [$-0.09$, 0.14]), with the bond-valence path barrier stronger for Li and Na and ESB stronger for K and Mg (Figure~\ref{fig:tests}b,c). On the literature set each carries information the other lacks (partial $\rho$ 0.26 for ESB given the bond-valence barrier and 0.29 for the reverse). On the LiTraj DFT-NEB barriers, ESB was again better ($\rho$ 0.62 versus 0.49 on the 1,674 hops with bond-valence parameters; difference $+0.13$ [0.08, 0.18]; Figure~\ref{fig:tests}a). By the registered rules, which required ESB to be better on at least two sets and worse on none, ESB outperforms the NEB-free bond-valence barrier. The published BVSE-NEB barrier of LiTraj remains stronger than ESB (0.67), at the cost of an NEB on the bond-valence landscape for every hop; since it exceeds BVSE-path by $+0.18$ [0.14, 0.22], its advantage comes from the NEB on the bond-valence landscape rather than from the bond-valence energy itself. A variant registered as descriptive, which also keeps the other mobile ions as Coulomb repulsors, is stronger on the literature set (0.54) and weaker than ESB on the UMA held-out split (0.70).
+
+\subsection{Simultaneously Compressed Contacts Add Up}
+\label{sec:contacts}
+
+Three analyses locate the information that the steric part adds to $\dd$. First, a controlled ladder evaluates steric forms at the same point, the NEB transition state, with the same unrelaxed framework and references and no electrostatics, changing one ingredient at a time (Figure~\ref{fig:contacts}a). Summing contractions linearly over elements never helped. Squaring the contractions before summing them was the only step that helped significantly on every data set ($+0.05$ to $+0.10$ in $\rho$), and adding all atoms helped on UMA but hardly on LiTraj. A squared sum acts as a soft maximum: the largest contraction still dominates, but secondary contractions are added instead of discarded.
+
+Second, truncating the steric sum to the $k$ nearest atoms of each element shows that most of the gain is already present at $k = 1$ (Figure~\ref{fig:contacts}b). With only the nearest atom of each element, the steric barrier reaches a mean held-out $\rho$ of 0.71 against 0.56 for $\dd_{\mathrm{lin}}$. About 78\% of its gain over $\dd$ comes from squaring and summing over elements, the second neighbor adds about 21\% and more distant neighbors about 2\%; on LiTraj, 77\% of the gain is present at $k = 1$. The registered hypothesis that the remaining information comes almost entirely from the second neighbor held on average but not for Mg, which needs more distant neighbors.
+
+Third, we tested the multiplicity prediction of eq~\ref{eq:multiplicity}, registering the within-ion partial correlation $\rho(\text{barrier}, m \mid \Cmax)$ at the ESB transition state as the statistic and requiring an interval above zero on at least two of the three test sets. The prediction held on all three: 0.30 [0.18, 0.42] on the UMA held-out split, 0.09 [0.03, 0.16] on LiTraj and 0.14 [0.01, 0.24] on the literature set (Figure~\ref{fig:contacts}c,d). On its own, $m$ is unrelated to the barrier ($\rho$ between $-0.05$ and 0.07); it carries information only once the largest contraction is fixed, which is the signature of additivity. The median bottleneck has $m \approx 3$, as expected for an ion crossing a triangular anion window. In a registered follow-up that also controls for the electrostatic part and the hop length, the effect remained on the UMA held-out split (0.24 [0.13, 0.34]) and on LiTraj (0.16 [0.10, 0.22]) but not on the literature set ($-0.01$ [$-0.12$, 0.11]), where $m$ follows the electrostatic part.
+
+These results support additivity of the compressed contacts. They do not establish the relative stiffness of different elements: a refinement that scales the stiffness of each anion contact by $|z_X|/r_0^2$ failed its registered development gate ($\Delta\rho = -0.000$ [$-0.012$, $+0.010$]). The theory therefore fixes the functional form but not the element-specific curvatures. Contacts with framework cations, which have no equilibrium bond, are nevertheless an essential part of the steric term: keeping only anion contacts lowers $\rho$ by 0.11 on the UMA held-out split and by 0.06 on LiTraj.
+
+\begin{figure}
+\centering
+\includegraphics[width=\textwidth]{fig3.png}
+\caption{Simultaneously compressed contacts add up. (a) Change in Spearman $\rho$ when one ingredient of the steric scoring is changed at a time, all forms evaluated at the NEB transition state with the same unrelaxed framework and references (95\% bootstrap intervals; structures for UMA, materials for LiTraj; 2,000 draws). (b) Gain of the steric part over the $\dd$ baseline of each set ($\dd_{\mathrm{lin}}$ on the UMA held-out split, $\dd$ at the DFT-NEB transition state on LiTraj) when the steric sum keeps only the $k$ nearest atoms of each element. (c, d) Registered test of bond multiplicity: paths binned by the quintile of the largest contraction $\Cmax$ at the ESB transition state within each ion and split at the bin median of the number of compressed contacts $m$; points are mean within-ion barrier percentiles with 95\% intervals.}
+\label{fig:contacts}
+\end{figure}
+
+\subsection{The Electrostatic and Steric Parts Capture Complementary Physics}
+
+On the UMA barriers, the steric part alone retained almost all of the performance (held-out $\rho$ 0.74 versus 0.75 for the full ESB), and the electrostatic part alone was weaker (0.61). On the two independent DFT sets the order reversed: electrostatics alone matched or beat the full ESB (LiTraj 0.66 versus 0.62; literature set 0.43 versus 0.42), and the steric part alone was the weakest (Figure~S11a). Both parts therefore carry information that $\dd$ lacks, and their relative weight depends on the data. On DFT barriers, the overall ranking is carried mainly by the electrostatic part; the evidence for the squared steric form rests on the matched controls of Section~\ref{sec:contacts}, which hold the electrostatics fixed, rather than on its weight in the full ESB. A user who ranks DFT-level barriers of oxides could use the electrostatic part alone with little loss. We hypothesize that this reflects differences between the sets in level of theory (machine-learned potential versus DFT), chemistry (86\% of LiTraj hops are in oxides, whereas the literature set is dominated by electrode materials) and selection. The path search improved the full ESB on three of the four sets ($+0.03$ to $+0.08$ in $\rho$) and was neutral on the UMA held-out split ($-0.01$).
+
+A post hoc scan of the steric weight shows a broad plateau (Figure~S11b). With element-specific end-site references, every $\lambda > 0$ gives a mean held-out $\rho$ of 0.72--0.76, whereas references from ionic-radius sums\cite{shannon} give 0.45--0.69. The references, not the exact weight, are therefore essential, as the expansion of eq~\ref{eq:expansion} requires. Weights re-tuned on one data set do not transfer to the others (Figure~S11c): weights tuned on either DFT set lose 0.13--0.14 on UMA, and weights tuned on UMA lose on both DFT sets, so that the frozen specification (mean $\rho$ 0.60 over the three evaluation sets) is better than any single-set optimum (0.57--0.59). A smaller steric weight, $\lambda = 0.03$, would be better than the frozen setting on all three sets at once ($\rho$ 0.76, 0.64 and 0.45); because it was found on the evaluation data, it is a candidate for a revised specification, not a result. Until it has been tested on new data, we recommend the frozen value $\lambda = 0.1$, to which all results reported here refer; because the plateau is broad, rankings change little between $\lambda = 0.03$ and 0.1.
+
+\subsection{ESB Reduces the Cost of NEB Campaigns}
+
+We next tested ESB as a prior for choosing which NEB calculations to run. This benchmark compares complete selection strategies rather than the descriptor alone. Active learning with an ESB prior needed 910 calculations on LiTraj and 180 on the held-out UMA Li paths to find 90\% of the fast paths, 40\% and 59\% fewer than random order and fewer than the same learner without ESB features (1,060 and 220; Figure~S12a,b). Random order needed 1,519 and 435 calculations on average. The learner without ESB features already saved 30\% and 49\%, and the ESB features reduced its count by a further 14\% and 18\% (150 and 40 calculations), so most of the saving comes from the learner and a smaller, consistent part from the ESB prior. The static ESB order alone saved 29\% on LiTraj, narrowly missing the registered 30\%, and 49\% on the held-out UMA Li paths, where it tied with hop length. On LiTraj, the static BVSE-NEB order (1,000) was better than the static ESB order but worse than active learning with the ESB prior. As a static filter, running NEB only on the top half of the ESB ranking of each ion recovers on average 84\% of the low-barrier held-out paths, against 73\% for $\dd_{\mathrm{lin}}$ and 75\% for hop length (Figure~S12c). ESB also tells which hop of a single material to compute first. When the hops of one material are computed in ESB order, the fastest hop (within 0.02~eV of the lowest barrier) is reached after a mean of 13\% of the hops on the held-out UMA set (77 materials, median 11 hops) and 26\% on LiTraj (173 materials, median 4 hops), against 40\% and 43\% in random order (registered paired differences $+0.27$ [0.22, 0.32] and $+0.17$ [0.13, 0.22]); the first ESB guess is already the fastest hop in 53\% and 49\% of the materials, against 19\% and 30\% by chance. Inside one material, ordering by hop length does equally well (intervals containing zero); the advantage of ESB over hop length and $\dd$ comes from ranking hops across materials, which is the situation of a screening campaign. Because ESB costs seconds per structure and a DFT-NEB calculation costs tens to hundreds of CPU-core hours, the cost of the prior is negligible relative to the calculations it saves. ESB is complementary to methods that accelerate each NEB calculation:\cite{smidstrup,garridotorres,koistinen} it reduces the number of calculations, whereas those methods reduce the cost of each.
+
+Applied to the 1,834 Li-containing Materials Project structures of the screening pool, the structure-level ESB is finite for 1,499 structures and ranks known conductors high (best polymorph, percentile of the ranking): \ce{Li3N}\cite{alpen} 0.7\% (first of 1,499), \ce{Li4GeS4} 6.9\%, \ce{Li3PS4} 8.3\%, \ce{Li6PS5Cl}\cite{deiseroth} 9.4\%, \ce{Li7P3S11} 16.5\% and \ce{Li7La3Zr2O12}\cite{murugan} 19.9\%. It correlates with the published BVSE percolation barrier at $\rho = 0.71$. Once percolation is taken into account, $\dd$ and ESB agree on almost all top-ranked structures: only 4 of the 149 structures in the ESB top 10\% would be rejected by the structure-level $\dd$ threshold, among them \ce{Li6PS5Cl} (Supporting Information Note S7). The value of ESB therefore lies in path-level ranking and in assigning NEB calculations rather than in a distinct set of discoveries.
+
+\subsection{Experimental Conductivity Delimits the Scope of ESB}
+
+ESB ranks single-hop barriers, whereas room-temperature conductivity also depends on carrier concentration, disorder, prefactors and microstructure. We therefore used measured conductivities only to delimit the scope of the descriptor (Supporting Information Section S14 and Figure S7). Within eight registered doping series from USMNet (70 compositions), the structure-level ESB ranked the conductivities with a mean within-series $\rho$ of 0.56 (seven of eight series positive; one-sided permutation $p = 0.002$), whereas the BVSE percolation barrier did not ($-0.07$). Across structural families, however, the correlation of ESB with conductivity is largely an artifact of Li disorder: ordered approximants of Li-disordered structures contain unphysical Li--Li contacts below 2~\AA{} (60 of 163 records), and a binary flag for such contacts alone correlates with $\log\sigma$ at $\rho = 0.44$, close to ESB itself (0.48). Among records without clashes, ESB falls to 0.18 ($n = 95$), and it does not track the measured activation energy or the first-principles diffusion coefficients of Kahle et al.\cite{kahle2020} The magnitude of the disorder baseline sets a clear limit: structure-based descriptors and models of experimental conductivity\cite{hargreaves} should be compared against it before a cross-family correlation is interpreted as physical.
+
+\subsection{Scope and Limitations}
+
+Figure~S13 shows where ESB ranks well and where it does not. Within anion classes, ESB matches or exceeds the $\dd$ baseline of each set for oxides, sulfides and nitrides on every set, and it is lower only for halides (0.55 versus 0.64) and mixed-anion compounds (0.65 versus 0.68) on the UMA held-out split. On the two DFT sets, both descriptors are weak for sulfides (ESB $\rho$ 0.18 and 0.13). Within hop-length bins, correlations are lower than on the full sets for hops shorter than 4~\AA{} (0.29--0.61), because hop length itself carries part of the ranking; ESB stays at or above the baseline in every bin. The rank residuals reveal two systematic offsets: on the UMA split, ESB ranks sulfide and halide hops as slower than they are (median $-12$ percentile points), and on LiTraj it ranks nitride hops as faster (median $+26$).
+
+The scope of the present evidence is set by the frozen-host approximation and by the data. ESB is suited to ranking single-hop barriers, assigning NEB calculations and screening from end-point structures. It does not address defect and carrier concentrations, concerted migration or finite-temperature lattice dynamics. Like $\dd$, it fails for Mg structure-level barriers, for which changes in coordination along the path control mobility,\cite{rong2015} and it is weak for sulfides. The electrostatic part is a cation-repulsion proxy with formal charges; it omits anion attraction, dielectric screening and polarization, which may explain the sulfide result, since lattice polarizability is known to shift the activation energy in sulfide argyrodites.\cite{kraft} ESB can become negative when end sites are destabilized by short contacts between mobile ions or on long hops, and it does not model interstitial or interstitialcy mechanisms.
+
+Further limitations concern the data. The development barriers come from a machine-learned potential; $\dd$ at the DFT transition state on LiTraj is evaluated in the unrelaxed framework (in the relaxed framework it is weaker); the literature barriers and the rebuilt structures on which ESB is computed come from different calculations; the cross-ion test rests on heterogeneous barriers and only 36 K entries; and the structure-level barrier is the activation energy of the random-barrier model only in its low-temperature limit.\cite{dyre} The protocols are dated files kept with the project rather than entries in an external registry, so their timing rests on these records.
+
+%% =====================================================================
+\section{Conclusions}
+\label{sec:concl}
+
+ESB recasts NEB-free barrier ranking as finding the bottleneck of a surrogate energy in the frozen host, rather than reading off one extreme distance. The bottleneck it finds is physical in a geometric sense: it lies laterally closer to the NEB transition state than the straight line, and the ESB path follows the NEB images more closely, although the position along the hop is poorly resolved. Used as the initial band of a CI-NEB calculation, however, the ESB path did not reduce the number of optimizer steps relative to IDPP interpolation, presumably because the framework relaxation that the optimizer must find lies outside a frozen-host surrogate. Its steric term is the second-order expansion of short-range repulsion about the relaxed end sites, and its electrostatic term records by whom the ion is squeezed. With both parameters frozen before testing, ESB ranked DFT-NEB barriers better than $\dd$ evaluated at the DFT transition state ($\rho$ 0.62 versus 0.50 on 1,681 Li hops), transferred across Li, Na and Mg (0.41 versus 0.18 for NEB-free $\dd$ on 424 literature barriers), and outperformed an NEB-free bond-valence barrier evaluated on the same path grid on two of three test sets, tying on the third. The prediction that barriers rise with the number of simultaneously compressed contacts at fixed largest contraction held on all three test sets, and on two of three when the electrostatic part and hop length were also controlled. Active learning with an ESB prior reduced the number of NEB calculations needed to find 90\% of fast paths by 40--59\% relative to random order; most of this saving comes from the learner, and the ESB features reduced the calculations of the same learner without them by a further 14--18\%. Inside a single material, computing hops in ESB order reached the fastest hop after 13--26\% of the hops, against about 40\% in random order, although ordering by hop length did as well. On DFT barriers, the electrostatic part carried most of the ranking, ESB was weak for sulfides, and the bond-valence NEB barrier remained stronger on LiTraj at the cost of an NEB per hop.
+
+The matched controls isolate what each ingredient contributes. The steric ladder shows that squaring contractions before adding them is the decisive step, the truncation analysis shows that most of the gain comes from the nearest atom of each element, and the bond-valence comparison on an identical path grid shows that ESB's structure-referenced short-range term performs as well as fitted pair parameters. More broadly, any descriptor that keeps only the most extreme interatomic distance discards additive short-range repulsion, and a squared sum over contacts referenced to the end-site distances of the same structure recovers it at no extra cost.
+
+Three changes suggested by the post hoc analyses---a smaller steric weight, truncation of the steric sum after the two strongest contacts, and a connected path search on a finer grid---are candidates for a revised specification. Each will be frozen and registered before it is tested once, together with the current version and $\dd$, on DFT-NEB barriers not used in this work. In its present form, ESB is a fast, physically grounded prior for migration-barrier calculations rather than a predictor of macroscopic conductivity.
+
+%% =====================================================================
+\begin{acknowledgement}
+This work received no specific funding. We thank the authors of the data sets in Table~\ref{tab:data} for making their data public.
+\end{acknowledgement}
+
+\begin{suppinfo}
+The Supporting Information is appended to this preprint (pages S-1 to S-35). It contains Notes S1--S13, including the comparison with the NEB-free screening code (Note S1), the residual electrostatic screen (Note S4), the screen of the BVEL13k pool (Note S7), timing benchmarks (Note S8), details of the tests that did not pass (Note S11), results across conditions (Note S12) and data files, checksums and sample sizes (Note S13); Sections S14--S16 on experimental conductivities, transition-state location and NEB initialization; Section S17 with further figures of the results (Figures S8--S13) and the summary of all registered tests (Table S33); Tables S1--S33, including file checksums (Table S28) and the sample size of every analysis (Table S29); and Figures S1--S13 (PDF).
+\end{suppinfo}
+
+\section*{Data and Software Availability}
+All data analyzed are public: UMA-NEB structures and energies (figshare, \url{https://doi.org/10.6084/m9.figshare.32221506}, CC BY 4.0) and the supplementary tables of ref~\citenum{saravanan}; LiTraj nebDFT2k and BVEL13k (\url{https://github.com/AIRI-Institute/LiTraj}, MIT); the literature DFT-NEB compilation (Zenodo, \url{https://doi.org/10.5281/zenodo.17240095}, CC BY 4.0); the Kahle et al.\ molecular-dynamics archive (Materials Cloud, \url{https://doi.org/10.24435/materialscloud:vg-ya}, CC BY 4.0); USMNet (\url{https://github.com/menghaoyoung/USMNet}, commit 0ffadbc, Apache-2.0); and OBELiX (\url{https://github.com/NRC-Mila/OBELiX}, commit 4eaac88, CC BY 4.0). The reference implementation of ESB, with a command-line tool that computes $\EES$ for every hop and $\EESthree$ from a CIF file, the specification with its checksum, all dated protocols, the descriptor values and result tables, and the scripts that produce every number, table and figure are available at \url{https://github.com/linhe417/esb-ion-migration} under the MIT license.
+
+\section*{Author Information}
+\paragraph{Corresponding Author.} Jodie Yuwono -- UNSW Sydney, Sydney, NSW 2052, Australia;\newline E-mail: j.yuwono@unsw.edu.au
+\paragraph{Author.} Linhe Zheng -- UNSW Sydney, Sydney, NSW 2052, Australia;\newline E-mail: z5619405@ad.unsw.edu.au
+
+\section*{Author Contributions}
+L.Z. conceived the study, designed the analyses, wrote the software, analyzed the data and wrote the manuscript. J.Y. supervised the project and revised the manuscript.
+
+\section*{Notes}
+The authors declare no competing financial interest.
+
+\section*{Use of AI Assistance}
+An AI assistant (Claude, Anthropic) was used to write analysis code and to edit the text; the authors take full responsibility for the content.
+
+\bibliography{esb_jctc}
+
+\end{document}
